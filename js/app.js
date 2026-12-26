@@ -2,9 +2,11 @@ import { loadAll } from './data.js';
 import { S } from './store.js';
 import { h, leave } from './ui.js';
 import * as V from './views.js';
+import { isApp, startApp } from './native.js';
 
 const main = document.getElementById('main');
 document.documentElement.dataset.theme = S.theme;
+startApp();
 const ROUTES = { '': V.home, learn: (q, a) => a ? V.lessonView(a) : V.learn(), practice: V.practice, quiz: V.quiz, cards: V.cards, calls: (q, a) => a ? V.call(a) : V.calls(), drills: (q, a) => V.drills(a), exam: V.exam, ref: (q, a) => V.ref(a), search: V.search, plan: V.plan, progress: V.progress, more: V.more };
 let cur = null, first = true;
 function route() {
@@ -19,4 +21,4 @@ function route() {
 addEventListener('keydown', e => { if (/INPUT|SELECT|TEXTAREA/.test(e.target.tagName) && e.target.type !== 'radio') return; cur?._key?.(e); });
 addEventListener('hashchange', route);
 loadAll().then(route).catch(e => { console.error(e); main.replaceChildren(h('div.page', null, h('h1', null, 'The study files did not load'), h('p', null, 'Check your connection and reload the page.'), h('button.btn', { type: 'button', onclick: () => location.reload() }, 'Reload'))); });
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { });
+if (!isApp && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { });

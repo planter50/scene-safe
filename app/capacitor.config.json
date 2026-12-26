@@ -1,0 +1,10 @@
+{
+  "appId": "io.github.planter50.scenesafe",
+  "appName": "Scene Safe",
+  "webDir": "www",
+  "backgroundColor": "#14213a",
+  "plugins": {
+    "SystemBars": { "insetsHandling": "css", "style": "DARK", "initialViewportFitValueHint": "cover" },
+    "LocalNotifications": { "smallIcon": "ic_stat_tag", "iconColor": "#1d4fb8" }
+  }
+}

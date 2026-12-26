@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#14213A</color>
+    <color name="colorPrimary">#14213A</color>
+    <color name="colorPrimaryDark">#14213A</color>
+    <color name="colorAccent">#1D4FB8</color>
+</resources>

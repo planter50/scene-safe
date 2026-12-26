@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Scene Safe</string>
+    <string name="title_activity_main">Scene Safe</string>
+    <string name="package_name">io.github.planter50.scenesafe</string>
+    <string name="custom_url_scheme">io.github.planter50.scenesafe</string>
+</resources>

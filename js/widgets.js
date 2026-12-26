@@ -4,6 +4,7 @@ import { answerBox } from './quizui.js';
 import { generate } from './gen.js';
 import { rng, newSeed, shuffle } from './rng.js';
 import { S, save, recordAnswer } from './store.js';
+import { buzz } from './native.js';
 
 // --- sound ---
 let ctx = null;
@@ -164,7 +165,7 @@ export function stream(names, title, { full = false } = {}) {
   const next = focus => {
     const q = generate(names[Math.floor(Math.random() * names.length)]); const go = h('button.btn', { type: 'button', disabled: true, onclick: () => grade() }, 'Check');
     const a = answerBox(q, ok => go.disabled = !ok), fb = h('div.fb', { 'aria-live': 'polite' }); let done = false;
-    const grade = () => { if (done) return next(true); done = true; const ok = a.ok(); a.reveal(); n++; if (ok) { run++; right++; } else run = 0; const nb = best(key, run); recordAnswer(q, ok); fb.className = 'fb ' + (ok ? 'good' : 'bad'); fill(fb, h('strong', null, ok ? 'Correct. ' : 'Not quite. '), q.why); go.textContent = 'Next patient'; go.disabled = false; upd(nb); };
+    const grade = () => { if (done) return next(true); done = true; const ok = a.ok(); a.reveal(); n++; if (ok) { run++; right++; } else run = 0; const nb = best(key, run); recordAnswer(q, ok); buzz(ok ? 'good' : 'bad'); fb.className = 'fb ' + (ok ? 'good' : 'bad'); fill(fb, h('strong', null, ok ? 'Correct. ' : 'Not quite. '), q.why); go.textContent = 'Next patient'; go.disabled = false; upd(nb); };
     fill(body, h('p.stem', null, q.stem), a.el, fb, h('div.row', null, go)); if (focus) body.querySelector('button')?.focus({ preventScroll: true });
   };
   const upd = () => score.textContent = n ? `${right} of ${n} correct. Streak ${run}, best ${S.drills[key] || 0}.` : `Best streak: ${S.drills[key] || 0}`;
@@ -176,12 +177,12 @@ export function cprDrill(small) {
   let taps = [], met = null; const N = 30, bar = h('div.rate', { 'aria-hidden': 'true' }, h('i.zone'), h('i.pin')), o = h('output.big', null, '0'), msg = h('p.verdict', { 'aria-live': 'polite' }, `Tap ${N} compressions at 100 to 120 a minute. Space bar works too.`);
   const pad = h('button.press', { type: 'button', 'aria-label': 'Compress' }, h('span', null, 'Push'));
   const hit = () => {
-    const t = performance.now(); if (taps.length && t - taps.at(-1) > 2500) taps = []; taps.push(t); pad.classList.remove('down'); void pad.offsetWidth; pad.classList.add('down');
+    const t = performance.now(); buzz('medium'); if (taps.length && t - taps.at(-1) > 2500) taps = []; taps.push(t); pad.classList.remove('down'); void pad.offsetWidth; pad.classList.add('down');
     if (taps.length > 2) { const last = taps.slice(-6), bpm = 6e4 * (last.length - 1) / (last.at(-1) - last[0]); o.textContent = Math.round(bpm); bar.lastChild.style.left = Math.max(0, Math.min(100, (bpm - 60) / 120 * 100)) + '%'; msg.textContent = bpm < 98 ? 'Faster' : bpm > 122 ? 'Slower' : 'Good rate'; } else msg.textContent = 'Keep going';
     if (taps.length === N) { const iv = taps.slice(1).map((x, i) => 6e4 / (x - taps[i])), pct = Math.round(100 * iv.filter(b => b >= 96 && b <= 125).length / iv.length), avg = Math.round(6e4 * (N - 1) / (taps.at(-1) - taps[0])); best('cpr', pct); say(`Done. Average ${avg}. ${pct} percent on target.`); msg.textContent = `30 compressions at an average of ${avg} a minute, ${pct}% on target. Now give 2 breaths and go again. Best: ${S.drills.cpr}%.`; taps = []; }
   };
   pad.addEventListener('pointerdown', e => { e.preventDefault(); pad.focus({ preventScroll: true }); hit(); }); pad.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); hit(); } else if (e.key === ' ') e.preventDefault(); });
-  const mb = h('button.btn.quiet', { type: 'button', onclick: () => { if (met) { clearInterval(met); met = null; mb.textContent = 'Play a 110 beat'; } else { met = setInterval(() => beep(700, .05, .15, 'square'), 6e4 / 110); mb.textContent = 'Stop the beat'; } } }, 'Play a 110 beat'); onLeave(() => clearInterval(met));
+  const mb = h('button.btn.quiet', { type: 'button', onclick: () => { if (met) { clearInterval(met); met = null; mb.textContent = 'Play a 110 beat'; } else { met = setInterval(() => { beep(700, .05, .15, 'square'); buzz('light'); }, 6e4 / 110); mb.textContent = 'Stop the beat'; } } }, 'Play a 110 beat'); onLeave(() => clearInterval(met));
   return panel(small ? 'Find the rhythm' : 'Compression rate trainer', h('div.cpr', null, pad, h('div', null, h('div.total', null, o, h('span', null, 'a minute')), bar, h('div.scale', { 'aria-hidden': 'true' }, h('span', null, '60'), h('span', null, '100 to 120'), h('span', null, '180')), msg)), h('div.row', null, mb));
 }
 
@@ -193,7 +194,7 @@ export function bpDrill() {
   const set = b => { needle.style.transform = `rotate(${-140 + (p + b) / 300 * 280}deg)`; };
   const fresh = () => { const r = rng(newSeed()), k = r.int(0, 3); sys = [r.int(104, 134), r.int(76, 96), r.int(150, 196), r.int(110, 128)][k]; dia = Math.round((sys * (k === 3 ? .78 : r.int(58, 68) / 100)) / 2) * 2; sys = Math.round(sys / 2) * 2; hr = [r.int(64, 92), r.int(112, 136), r.int(60, 88), r.int(108, 126)][k]; p = 0; dropping = inflating = done = false; si.value = di.value = ''; msg.textContent = 'Pump the cuff to about 200, then open the valve and listen. The first beat is systolic. The last beat is diastolic.'; set(0); };
   const loop = t => { const dt = Math.min(.05, (t - last) / 1000 || 0); last = t; let b = 0; if (inflating) p = Math.min(290, p + 95 * dt); else if (dropping) { p = Math.max(0, p - (+slow.value) * dt); if (p <= 0) dropping = false; }
-    if (dropping && t > nextBeat) { nextBeat = t + 6e4 / hr; if (p < sys && p > dia) { const mid = 1 - Math.abs((p - (sys + dia) / 2) / (sys - dia)) * .9; thump(.35 + mid * .6); if (eye) { ear.classList.remove('hit'); void ear.offsetWidth; ear.classList.add('hit'); } b = 2; } }
+    if (dropping && t > nextBeat) { nextBeat = t + 6e4 / hr; if (p < sys && p > dia) { const mid = 1 - Math.abs((p - (sys + dia) / 2) / (sys - dia)) * .9; thump(.35 + mid * .6); buzz('light'); if (eye) { ear.classList.remove('hit'); void ear.offsetWidth; ear.classList.add('hit'); } b = 2; } }
     set(b); if (inflating || dropping) raf = requestAnimationFrame(loop); else raf = 0; };
   const run = () => { if (!raf) { last = performance.now(); raf = requestAnimationFrame(loop); } };
   const slow = h('input', { type: 'range', min: 2, max: 10, value: 5, 'aria-label': 'How fast the pressure falls' });
