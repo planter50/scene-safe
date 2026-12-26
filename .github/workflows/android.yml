@@ -4,7 +4,9 @@ on:
     branches: [main, android-app]
     paths: ['app/**', 'js/**', 'css/**', 'data/**', 'fonts/**', 'icons/**', '*.html', '.github/workflows/android.yml']
   workflow_dispatch:
-concurrency: { group: android-${{ github.ref }}, cancel-in-progress: true }
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
 permissions: { contents: read }
 jobs:
   build:
