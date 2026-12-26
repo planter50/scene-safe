@@ -17,7 +17,7 @@ async function connect() {
 const cmd = (method, params = {}) => new Promise((r, j) => { const i = ++id; const t = setTimeout(() => j(new Error('timeout ' + method)), 20000); wait4[i] = m => { clearTimeout(t); r(m.result); }; ws.send(JSON.stringify({ id: i, method, params })); });
 const js = async x => { const r = await cmd('Runtime.evaluate', { expression: `(async()=>{${x}})()`, awaitPromise: true, returnByValue: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description); return r.result.value; };
 const go = async p => { await js(`location.hash='#/${p}'`); await wait(700); };
-const start = async () => { adb(`shell am start -W -n ${ACT}`); await connect(); for (let i = 0; i < 40; i++) { if (await js(`return !!document.querySelector('.bigtag')`)) return; await wait(500); } throw new Error('home did not load'); };
+const start = async () => { adb(`shell am start -W -n ${ACT}`); await connect(); if (await js(`await new Promise(r=>setTimeout(r,2500));return !Array.prototype.at`)) { shot('01-old'); check('an old browser engine gets a clear message', (await js(`return document.querySelector('h1').textContent`)).includes('needs an update')); console.log(bad ? 'failed' : 'All device checks passed'); process.exit(bad); } for (let i = 0; i < 40; i++) { if (await js(`return !!document.querySelector('.bigtag')`)) return; await wait(500); } throw new Error('home did not load'); };
 
 adb('install -r scene-safe-test.apk'); adb('shell svc wifi disable'); adb('shell svc data disable'); // offline from the first launch
 try {

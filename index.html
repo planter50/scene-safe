@@ -40,6 +40,12 @@
   <a href="#/more" data-nav="more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>More</a>
 </nav>
 <div id="toast" aria-hidden="true"></div><div id="live" class="sr" aria-live="polite"></div>
+<script>
+// Plain old JavaScript on purpose: tells people with a very old browser what to do.
+if (!Array.prototype.at || !window.CSS || !CSS.supports('aspect-ratio', '1')) {
+  document.getElementById('main').innerHTML = '<div class="page"><h1>Your browser needs an update</h1><p>Scene Safe cannot run in this version. On Android, update <strong>Android System WebView</strong> and <strong>Chrome</strong> in the Play Store. On other devices, update your browser or your system software. Then open Scene Safe again.</p></div>';
+}
+</script>
 <script type="module" src="js/app.js"></script>
 </body>
 </html>
