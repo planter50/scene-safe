@@ -56,4 +56,10 @@ Check your changes with `node tests/validate.mjs`.
 
 There is nothing to build. Start any web server in this folder, for example `python3 -m http.server`, and open the address it prints.
 
+## Android app
+
+The `app/` folder wraps the same website files in a native Android app with [Capacitor](https://capacitorjs.com/). It adds daily reminders, vibration, read-aloud and backups through the share menu. Everything is packed inside, so it works offline.
+
+Every change to `main` builds a test APK, checks it on Android emulators and updates the [android-test release](https://github.com/planter50/scene-safe/releases/tag/android-test). The test key in this repo is public and is for test builds only. A store release needs its own private key.
+
 Fonts: Overpass and Atkinson Hyperlegible, SIL Open Font License (see `fonts/LICENSES.txt`).
