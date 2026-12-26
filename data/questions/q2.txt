@@ -1,0 +1,337 @@
+@scene
+
+sc1 What is your first priority on any call?
+= Your own safety
+- The patient's airway
+- Finding out the chief complaint
+- Calling for a second ambulance
+: You cannot help if you become a patient.
+
+sc2 You arrive at a crash and see a power line lying across the car. The driver is awake. What should you do?
+= Tell the driver to stay in the car and call the utility company
+- Tell the driver to climb out carefully without touching the ground
+- Move the line with a dry wooden pole
+- Open the passenger door and pull him out
+: Assume that every line is live. Stay well back until the utility company confirms that the power is off.
+
+sc2 You are treating a woman at home when her boyfriend comes in shouting and holding a bat. What should you do?
+= Leave right away and call police
+- Ask him to put it down and keep treating
+- Stand between him and the patient
+- Try to take the bat with your partner's help
+: Retreat first. Leaving because of danger is not abandonment.
+
+sc2 You are first on the scene of a bus crash with about 20 injured. After sizing up the scene, what is your next step?
+= Request more resources
+- Begin CPR on the first patient without a pulse
+- Transport the most severely injured
+- Start treating the closest patient
+: Call for help early. A single crew cannot manage 20 patients, and extra units take time to arrive.
+
+sc2 Several office workers report burning eyes and coughing after a strange smell. What is your best first action?
+= Stay outside, upwind, and request a hazmat team
+- Enter wearing gloves and a surgical mask
+- Go in quickly to find the source
+- Bring everyone to your ambulance
+: Multiple patients with the same symptoms suggest a hazard in the air.
+
+sc1 Which item is part of the scene size-up?
+= Determining the number of patients
+- Measuring the blood pressure
+- Taking a SAMPLE history
+- Checking for a carotid pulse
+: The scene size-up covers PPE, safety, mechanism or nature of illness, number of patients and resources.
+
+sc2 Where should you park the ambulance when you arrive first at a highway crash?
+= Where it shields the scene from oncoming traffic
+- Directly beside the damaged vehicles for quick loading
+- On the opposite side of the highway
+- Downhill from any leaking fluid
+: The first vehicle protects the work area. Never park downhill or downwind of a leak.
+
+sc2 You find an unresponsive man in a closed garage with a car engine running. What is your first action?
+= Stay out until the area is safe to enter with proper protection
+- Rush in and drag him out
+- Go in with an N95 mask, turn off the engine and assess him there
+- Enter while holding your breath
+: Carbon monoxide will drop you too. Fire crews with breathing apparatus should remove him, unless opening the area makes it clearly safe.
+
+sc3 A single-car crash has a driver with chest pain and no visible injuries. There are no skid marks. What should you consider?
+= A medical event may have caused the crash
+- The brakes must have failed
+- The seat belt caused the pain, so nothing else is wrong
+- The driver was speeding
+: No attempt to brake suggests that the driver lost consciousness or had a medical problem first. Assess for both.
+
+sc1 How should you stand when you knock on the door of a residence?
+= To the side of the door
+- Directly in front of the door
+- Behind your partner
+- With your back to the door
+: Standing to the side keeps you out of the line of fire and out of the way of a door opening suddenly.
+
+sc2 Put the parts of the scene size-up in the order they are usually taught.
++ Take standard precautions
++ Confirm that the scene is safe
++ Determine the mechanism of injury or nature of illness
++ Count the patients
++ Request additional resources
+: PPE goes on before you arrive, then you work outward from your own safety.
+
+sc3 You are called to a home for a sick person. A crying child answers the door, and you see syringes on the table and hear yelling upstairs. What should you do?
+= Back out and wait for police
+- Go upstairs to find the patient
+- Collect the syringes for safety
+- Question the child about the parents
+: Conflict and drug use make the scene unsafe. Retreat, taking the child to safety if you can do so without risk.
+
+sc2 Which TWO findings suggest a high-risk mechanism of injury?
+= Ejection from the vehicle
+= Death of another passenger in the same car
+- A cracked tail light
+- A deployed airbag with no intrusion
+- A flat tire
+: Ejection and a death in the same compartment mean very high energy.
+
+sc2 Match each scene to the resource you need most.
+[Law enforcement] Domestic violence in progress
+[Fire and rescue] Driver pinned under the dashboard
+[Utility company] Smell of gas in a basement
+: A gas smell also needs the fire department. Evacuate and avoid anything that can spark.
+
+@primary
+
+pa1 What do you use to describe a patient who opens her eyes only when you pinch her shoulder?
+= Responsive to pain
+- Alert
+- Responsive to verbal
+- Unresponsive
+: The P in AVPU.
+
+pa2 A man is lying at the bottom of a ladder. He is unresponsive and makes snoring sounds. What should you do first?
+= Open the airway with a jaw thrust
+- Apply a cervical collar
+- Insert a nasal cannula
+- Open the airway with a head tilt-chin lift
+: Snoring means that the tongue is blocking the airway. A fall raises concern for the spine, so use the jaw thrust.
+
+pa2 A woman was stabbed in the thigh. Bright red blood is spurting from the wound. She is talking. What is your first action?
+= Control the bleeding
+- Open her airway
+- Give oxygen
+- Check her blood pressure
+: She is talking, so her airway is open for now. Spurting arterial blood can kill within minutes.
+
+pa2 An alert man is breathing 24 times a minute with good chest rise and an SpO2 of 89%. What does he need?
+= Supplemental oxygen
+- BVM ventilation
+- An oral airway
+- Suction
+: He is moving air well, so his ventilation is adequate. The problem is oxygenation.
+
+pa2 An unresponsive woman has no visible chest rise. You have opened the airway. What is your next step?
+= Check for breathing and a pulse for up to 10 seconds
+- Apply a non-rebreather mask
+- Take a blood pressure
+- Look for medical alert jewelry or a medication list
+: You must find out whether she is in cardiac arrest. Check both at once.
+
+pa1 Which finding tells you that a patient's airway is open?
+= The patient is speaking clearly
+- The patient's skin is warm
+- The patient has a strong pulse
+- The patient's eyes are open
+: Clear speech needs an open airway and moving air.
+
+pa2 Which patient has the highest priority for transport?
+= A woman with pale, sweaty skin and a weak, fast pulse
+- A man with a deformed wrist and a strong pulse
+- A woman with back pain for three weeks
+- A child with an earache and a fever of 101 F
+: These are signs of shock. The others are stable.
+
+pa2 What is indicated by pale, cool, moist skin?
+= Poor perfusion
+- Fever
+- Liver failure
+- Allergic reaction
+: The body shifts blood away from the skin in shock, and sympathetic stimulation causes sweating.
+
+pa3 A man was thrown from a motorcycle. He is unresponsive, has gurgling breaths, and blood is coming from his mouth. Which step comes first?
+= Suction the airway
+- Give oxygen by non-rebreather mask
+- Apply a pelvic binder
+- Begin BVM ventilation
+: Clear the blood before you ventilate, or you will push it into his lungs. Hold his head in line while you do this.
+
+pa2 Which TWO findings show that breathing is inadequate?
+= Shallow chest rise
+= Cyanosis with confusion
+- A rate of 16 a minute
+- Speaking in full sentences
+- Equal breath sounds
+: Adequate breathing has a normal rate, good depth and normal mental status.
+
+pa3 A 50-year-old man is pulseless and not breathing. In what order do you treat him?
++ Begin chest compressions
++ Open the airway
++ Give 2 breaths
++ Attach the AED when it arrives
+: In cardiac arrest the order is CAB. If the AED is already beside you, apply it without delay while someone does compressions.
+
+pa2 You are unsure whether an unresponsive adult has a pulse after 10 seconds. What should you do?
+= Start CPR
+- Check for another 30 seconds
+- Check a radial pulse
+- Give oxygen and recheck in 2 minutes
+: The harm of compressions on a beating heart is small. The harm of waiting is death.
+
+pa1 What does a "general impression" include?
+= How sick the patient looks from a distance
+- A full set of vital signs
+- The patient's past history and medications
+- The transport destination
+: It is your first look at age, position, color, work of breathing and level of distress.
+
+pa3 A patient responds to your voice, knows her name, but does not know the date or where she is. How do you report her status?
+= Alert and oriented to person only
+- Unresponsive
+- Alert and fully oriented (x4)
+- Responsive to pain
+: She knows person only (x1). If her eyes opened only when you spoke, you would report verbal on AVPU.
+
+pa3 You are treating a man with a respiratory rate of 34 and shallow breaths. He is becoming sleepy and his lips are blue. What is the best treatment?
+= Assist his breathing with a BVM
+- Non-rebreather mask at 15 L/min
+- Nasal cannula at 6 L/min
+- Coach him to slow down
+: Fast and shallow with falling mental status is respiratory failure.
+
+pa2 Match the sound to the action it calls for.
+[Suction] Gurgling
+[Reposition the airway] Snoring
+[Prepare for upper airway obstruction] Stridor
+: Each sound tells you where the problem is.
+
+pa2 Put these steps in order for an unresponsive trauma patient with massive leg bleeding.
++ Control the leg bleeding
++ Open the airway with a jaw thrust
++ Assess and support breathing
++ Check pulse and skin
++ Decide on transport
+: Exsanguinating bleeding first, then airway, breathing, circulation.
+
+pa3 A 28-year-old says that she cannot breathe. She is leaning forward with her hands on her knees and speaks two words at a time. What does this tell you?
+= She has severe respiratory distress
+- She is breathing adequately
+- She is having a panic attack
+- She has an upper airway obstruction from a foreign body
+: Tripod position and two-word sentences show severe distress. Do not assume anxiety.
+
+pa1 In a responsive adult, which pulse do you check first?
+= Radial
+- Carotid
+- Femoral
+- Brachial
+: Use the radial in a responsive adult and the carotid in an unresponsive one.
+
+@secondary
+
+sa2 Your patient is a responsive man with chest pain and no immediate life threats. What do you do after the primary assessment?
+= Take a focused history
+- Do a rapid full-body exam
+- Splint his chest
+- Repeat the scene size-up
+: A responsive medical patient's history gives the most useful information.
+
+sa1 In OPQRST, what does the P stand for?
+= Provocation or palliation
+- Past medical history
+- Pain score
+- Pulse
+: What makes it worse or better?
+
+sa1 "Does the pain go anywhere else?" covers which part of OPQRST?
+= Region and radiation
+- Quality of the pain
+- Onset
+- Severity on a scale
+: The R covers where the pain is and where it spreads.
+
+sa2 You hear a high-pitched whistling on exhalation in both lungs. What is this sound?
+= Wheezing
+- Stridor
+- Crackles
+- Rhonchi
+: Wheezing comes from narrowed lower airways, as in asthma.
+
+sa2 A patient opens his eyes to voice, is confused, and follows commands. What is his GCS?
+= 13
+- 15
+- 11
+- 9
+: Eyes 3 + verbal 4 + motor 6 = 13.
+
+sa3 A patient opens her eyes to pain, makes only sounds, and withdraws from pain. What is her GCS?
+= 8
+- 6
+- 10
+- 12
+: Eyes 2 + verbal 2 + motor 4 = 8. At 8 or less, expect to manage the airway.
+
+sa1 What does DCAP-BTLS help you remember?
+= Signs of injury to look and feel for
+- The steps of patient history
+- The order of the primary assessment
+- Signs of a stroke
+: Deformities, contusions, abrasions, punctures, burns, tenderness, lacerations, swelling.
+
+sa2 Which patient needs a rapid full-body exam before a detailed history?
+= An unresponsive woman found on the floor
+- An alert man with an ankle sprain
+- An alert woman with chest pain
+- An alert man with asthma
+: She cannot tell you what is wrong, so your hands have to find it.
+
+sa2 You note that part of a patient's chest moves in when he inhales and out when he exhales. What is this called?
+= Paradoxical motion
+- Tracheal deviation
+- Subcutaneous emphysema
+- Kussmaul breathing
+: This is flail chest.
+
+sa2 How should you palpate the abdomen of a patient with right lower pain?
+= Begin with the quadrant farthest from the pain
+- Begin with the painful area
+- Press only on the painful area
+- Avoid touching the abdomen until the hospital
+: If you start with the painful spot, muscles tighten and the rest of the exam is less useful.
+
+tx2 You gave a stable patient oxygen and his SpO2 rose from 90% to 96%. When should you recheck his vital signs?
+= In 15 minutes, or sooner if he changes
+- Only at the hospital
+- In 30 minutes, if he asks for it
+- Every 2 minutes
+: Every 15 minutes for a stable patient, and always after a treatment or change.
+
+sa2 What does "pertinent negative" mean?
+= An expected finding that the patient does not have
+- A symptom that is not important to the complaint
+- A poor outcome
+- A vital sign below normal
+: Example: a patient with chest pain who denies shortness of breath.
+
+sa3 Match each finding to its likely cause.
+[Fluid in the alveoli] Crackles
+[Narrowed bronchioles] Wheezes
+[Upper airway swelling] Stridor
+[Collapsed lung] Absent sounds on one side
+: Location and pitch point to the problem.
+
+sa2 Which TWO questions belong to the SAMPLE history?
+= "When did you last eat?"
+= "Are you allergic to anything?"
+- "What is your insurance company?"
+- "What does the pain feel like?"
+- "How much do you weigh?"
+: Quality of pain is OPQRST. Allergies and last oral intake are the A and the L.

@@ -1,0 +1,479 @@
+# exam | The NREMT exam
+> What the test looks like now, how it is scored, and how to walk in ready.
+## What to expect
+| | |
+| Format | Computer adaptive test, taken at a Pearson VUE center or with online proctoring |
+| Length | 70 to 120 questions, including 10 unscored pilot questions you cannot identify |
+| Time | 2 hours |
+| Scoring | Scale of 100 to 1500. **950 passes** |
+| Fee | $104 when last checked in December 2026 |
+| Retakes | Wait 15 days. Six attempts in total. After three failed attempts, you must complete remedial training first |
+The test plan changed on **April 7, 2025**. Study guides that list "Airway, Cardiology, Trauma, Medical, Operations" as the five sections describe the old exam.
+## The five domains
+[widget:domains]
+| Domain | Share of the exam | What it covers |
+| Scene size-up and safety | 15 to 19% | Hazards, PPE, triage, number of patients, resources |
+| Primary assessment | 39 to 43% | General impression, consciousness, ABCs, life threats, baseline vitals, priority |
+| Secondary assessment | 5 to 9% | History, focused exam, reassessment |
+| Treatment and transport | 20 to 24% | Airway, ventilation, circulation, medications, splinting, special populations, handoff |
+| Operations | 10 to 14% | Equipment, supplies, documentation, wellness |
+Medical topics such as cardiac, trauma and pediatrics run through all five.
+## Question types
+- **Multiple choice:** one correct answer out of four.
+- **Multiple response:** choose two out of five, or three out of six. No partial credit.
+- **Build list:** put steps in order.
+- **Drag and drop:** sort items into categories.
+- **Options table:** mark a choice for each row.
+Every question is scored right or wrong. This site uses all five types so that none of them surprise you.
+## How an adaptive test feels
+The computer picks each question to match your ability. Answer correctly and the next one is harder. Everyone feels as if they are guessing on many questions, and that is how it is designed. You **cannot skip a question or go back**. The test stops once it is 95% certain that you are above or below the passing line, so a short test can be a pass or a fail.
+## Test strategy
+1. Read the last line first, so you know what is being asked: first action, best treatment, or most likely cause.
+2. Picture where you are in the call: scene, primary, secondary, or treatment.
+3. Ask, "Is there an unsafe scene or an unfixed airway, breathing or bleeding problem?" If so, that is usually the answer.
+4. Rule out answers outside the EMT scope: IVs, needle decompression, intubation.
+5. Do not add facts that are not in the question. Assume that you have the equipment and help you need.
+6. Between two good answers, choose the one that must happen **first**.
+7. Go by national standards, not by what your local service does.
+## Who can take it
+You must complete a **state-approved EMT course** within the past two years, have your program director verify it, hold a current **BLS CPR** credential for healthcare providers, and pass a **skills exam** approved by your state. Then you apply for a state license.
+!! This site is a study aid. It cannot replace the course, the skills lab or your local protocols. It is not affiliated with the NREMT.
+
+# meds | Medication cards
+> Everything an EMT commonly gives or assists with. Follow your local protocol for doses and for what you may carry.
+[drug] Oxygen
+Class: Gas
+Use: SpO2 under 94%, respiratory distress, shock, carbon monoxide, serious trauma
+Avoid: No absolute contraindication in an emergency. Keep away from flame
+Dose: Cannula 1 to 6 L/min, non-rebreather 10 to 15 L/min, BVM 15 L/min
+Route: Inhaled
+Watch for: Drying of the nose. Slowed breathing in a few patients with severe COPD
+Remember: Aim for 94% or above. 88 to 92% is typical for COPD
+[drug] Aspirin
+Class: Antiplatelet
+Use: Chest pain suspected to be cardiac
+Avoid: Allergy, active bleeding, recent bleeding ulcer, suspected stroke or aortic dissection
+Dose: 162 to 324 mg
+Route: By mouth, chewed
+Watch for: Stomach upset, bleeding
+Remember: It stops platelets from sticking. It does not treat pain here
+[drug] Nitroglycerin (Nitrostat)
+Class: Vasodilator
+Use: Cardiac chest pain, using the patient's own prescription
+Avoid: Systolic under 100, erectile dysfunction drug in the last 24 to 48 hours, head injury, 3 doses already taken
+Dose: 0.4 mg every 5 minutes, up to 3 doses
+Route: Under the tongue, tablet or spray
+Watch for: Low blood pressure, headache, dizziness
+Remember: Wear gloves. Check blood pressure before and after each dose
+[drug] Epinephrine auto-injector (EpiPen)
+Class: Sympathomimetic
+Use: Anaphylaxis. Severe asthma in some protocols
+Avoid: Nothing rules it out in true anaphylaxis
+Dose: Adult 0.3 mg. Child 15 to 30 kg, 0.15 mg. Repeat in 5 to 15 minutes if needed
+Route: IM, outer middle thigh
+Watch for: Fast heart rate, shaking, anxiety, high blood pressure
+Remember: Give it early. It treats the airway and the blood pressure
+[drug] Albuterol (Ventolin, ProAir)
+Class: Bronchodilator, beta-2 agonist
+Use: Wheezing from asthma, COPD or an allergic reaction
+Avoid: Allergy. Take care with a very fast heart rate or cardiac chest pain
+Dose: Nebulizer 2.5 mg in 3 mL. Inhaler 1 to 2 puffs, or as prescribed
+Route: Inhaled
+Watch for: Fast heart rate, shaking, nervousness
+Remember: Useless if the patient is not moving air. Ventilate first
+[drug] Oral glucose (Insta-Glucose)
+Class: Sugar
+Use: Low blood sugar in a patient who is awake and can swallow
+Avoid: Unresponsive, no gag reflex, unable to swallow
+Dose: One tube, about 15 g
+Route: By mouth, between cheek and gum
+Watch for: Choking, nausea
+Remember: Recheck glucose in about 10 to 15 minutes, then give food
+[drug] Naloxone (Narcan)
+Class: Opioid antagonist
+Use: Suspected opioid overdose with slow or absent breathing
+Avoid: Allergy
+Dose: 2 to 4 mg intranasal. Repeat every 2 to 3 minutes if needed
+Route: Intranasal, or IM auto-injector
+Watch for: Withdrawal, vomiting, agitation, sedation that returns
+Remember: Ventilate first. The goal is breathing, not waking up
+[drug] Activated charcoal
+Class: Adsorbent
+Use: Some swallowed poisons, usually within an hour, on advice from medical control
+Avoid: Reduced alertness, acids, alkalis, petroleum products
+Dose: 1 g per kg. Usually 25 to 50 g for an adult
+Route: By mouth
+Watch for: Vomiting, aspiration, black stool
+Remember: Many systems no longer use it, and it is not on the 2019 national list of EMT medications
+[drug] Nerve agent antidote kit (DuoDote)
+Class: Atropine and pralidoxime
+Use: Nerve agent or organophosphate poisoning with signs
+Avoid: Do not use without signs of exposure
+Dose: One auto-injector holds atropine 2.1 mg and pralidoxime 600 mg. Up to 3 for severe signs
+Route: IM, outer thigh
+Watch for: Dry mouth, fast heart rate, wide pupils
+Remember: Decontaminate and protect yourself first
+[drug] Acetaminophen (Tylenol)
+Class: Analgesic, fever reducer
+Use: Mild to moderate pain or fever, if your protocol allows
+Avoid: Allergy, severe liver disease, a dose taken in the last 4 hours
+Dose: Per protocol
+Route: By mouth
+Watch for: Liver damage with overdose
+Remember: Ask about cold medicines, which often contain it
+[drug] Ibuprofen (Advil, Motrin)
+Class: Anti-inflammatory (NSAID)
+Use: Mild to moderate pain or fever, if your protocol allows
+Avoid: Bleeding, ulcers, kidney disease, pregnancy, blood thinners, under 6 months old
+Dose: Per protocol
+Route: By mouth
+Watch for: Stomach upset, bleeding
+Remember: Do not use it as a substitute for aspirin in chest pain
+
+# vitals | Vital signs and numbers
+> The numbers to have ready without thinking.
+## By age
+| Age | Heart rate | Breaths per minute | Systolic BP |
+| Newborn | 100 to 180 | 30 to 60 | 50 to 70 |
+| Infant | 100 to 160 | 25 to 50 | 70 to 95 |
+| Toddler (1 to 3) | 90 to 150 | 20 to 30 | 80 to 100 |
+| Preschool (3 to 6) | 80 to 140 | 20 to 25 | 80 to 100 |
+| School age (6 to 12) | 70 to 120 | 15 to 20 | 80 to 110 |
+| Adolescent | 60 to 100 | 12 to 20 | 100 to 120 |
+| Adult | 60 to 100 | 12 to 20 | 90 to 140 |
+Lowest acceptable systolic, ages 1 to 10: **70 + (2 x age)**.
+## Quick numbers
+| Item | Number |
+| SpO2 goal | 94% or above, or 88 to 92% in many COPD protocols |
+| Blood glucose | About 70 to 120 mg/dL |
+| Capillary refill | 2 seconds or less |
+| Adult blood volume | 5 to 6 L, about 70 mL per kg |
+| Suction limits | Adult 15 s, child 10 s, infant 5 s |
+| Pulse check | 10 seconds at most |
+| Reassess | Unstable every 5 minutes, stable every 15 |
+| Scene time in critical trauma | 10 minutes or less |
+| Oxygen cylinder residual | 200 psi |
+| Severe head injury | GCS 8 or less |
+| Status epilepticus | Seizure over 5 minutes |
+| Blood loss at a normal birth | Up to 500 mL |
+| Landing zone | 100 by 100 feet |
+## CPR and ventilation
+| | Adult | Child | Infant | Newborn |
+| Compression rate | 100 to 120 | 100 to 120 | 100 to 120 | 90 (with 30 breaths) |
+| Depth | 2 to 2.4 in | About 2 in | About 1.5 in | One third of the chest |
+| Ratio, one rescuer | 30:2 | 30:2 | 30:2 | 3:1 |
+| Ratio, two rescuers | 30:2 | 15:2 | 15:2 | 3:1 |
+| Ventilation with a pulse | Every 6 s | Every 2 to 3 s | Every 2 to 3 s | 30 to 60 a minute |
+
+# mnemonics | Memory aids
+> Short hooks for long lists. Tap to reveal.
+[cards]
+XABC :: Exsanguination (massive bleeding), airway, breathing, circulation. The order of trauma priorities.
+AVPU :: Alert, verbal, pain, unresponsive.
+SAMPLE :: Signs and symptoms, allergies, medications, past history, last oral intake, events.
+OPQRST :: Onset, provocation, quality, region and radiation, severity, time.
+DCAP-BTLS :: Deformities, contusions, abrasions, punctures, burns, tenderness, lacerations, swelling.
+PMS :: Pulse, motor, sensation. Before and after every splint.
+AEIOU-TIPS :: Causes of altered mental status: alcohol, epilepsy, insulin, opiates, uremia, trauma, infection, poisoning, stroke.
+BE-FAST :: Balance, eyes, face, arms, speech, time.
+SLUDGEM :: Salivation, lacrimation, urination, defecation, GI cramps, emesis, miosis. Nerve agents and organophosphates.
+PAT :: Pediatric assessment triangle: appearance, work of breathing, circulation to skin.
+TICLS :: Tone, interactiveness, consolability, look, speech or cry.
+APGAR :: Appearance, pulse, grimace, activity, respirations.
+Cushing's triad :: High blood pressure, slow pulse, irregular breathing. Rising skull pressure.
+Beck's triad :: Low blood pressure, JVD, muffled heart sounds. Cardiac tamponade.
+30, 2, can do :: START triage: respirations over 30, capillary refill over 2 seconds, can follow commands.
+DOPE :: Dislodged, obstructed, pneumothorax, equipment. Trouble with a tracheostomy or ventilator.
+6 Ps :: Pain, pallor, paresthesia, paralysis, pulselessness, pressure or coolness. Poor limb circulation.
+C3, 4, 5 keep the diaphragm alive :: A cord injury at these levels can stop breathing.
+Hot and dry, sugar high. Cold and clammy, need some candy :: Skin signs in diabetes.
+Hot as a hare, blind as a bat, dry as a bone, red as a beet, mad as a hatter :: Anticholinergic poisoning.
+GEMS :: Geriatric patient, environment, medical assessment, social assessment.
+CBRNE :: Chemical, biological, radiological, nuclear, explosive.
+MIST :: Mechanism, injuries, signs, treatment. A quick trauma handoff.
+SBAR :: Situation, background, assessment, recommendation.
+
+# skills | Skill practice checklists
+> Say each step out loud while you do it. These are practice sheets written for this site. Get the official sheets for your exam from your instructor or state.
+[checklist] Trauma patient assessment
+Take standard precautions
+State that the scene is safe
+Determine the mechanism of injury
+Determine the number of patients
+Request additional help if needed
+Consider spinal motion restriction
+Form a general impression
+Check responsiveness (AVPU) and find life threats
+* Control major bleeding
+* Open and assess the airway
+* Assess breathing and give the right oxygen or ventilation
+Check pulse, skin color, temperature and condition
+* Decide on patient priority and transport
+Take baseline vital signs
+Attempt a SAMPLE history
+Examine the head, eyes, ears, nose and mouth
+Examine the neck, including the trachea and jugular veins
+Look, feel and listen to the chest
+Examine the abdomen and pelvis
+Examine each leg and arm, with pulse, movement and sensation
+Examine the back
+Treat the injuries found
+State how often you will reassess
+[checklist] Medical patient assessment
+Take standard precautions
+State that the scene is safe
+Determine the nature of illness and number of patients
+Request ALS if needed
+Form a general impression
+Check responsiveness and chief complaint
+* Assess airway and breathing, and start the right oxygen or ventilation
+* Assess circulation: bleeding, pulse, skin
+* Identify priority and decide on transport
+Ask OPQRST
+Ask SAMPLE
+Perform a focused exam of the affected body system
+Take vital signs
+State your field impression
+Give the right treatment
+Reassess at the right interval
+Give a verbal report
+[checklist] BVM ventilation of an adult without breathing but with a pulse
+Take standard precautions
+Check responsiveness
+Check breathing and pulse for no more than 10 seconds
+Open the airway
+Suction if there is fluid
+Insert an oral airway after checking for a gag reflex
+* Ventilate within 30 seconds
+Seal the mask and give each breath over 1 second with visible chest rise
+Ventilate once every 6 seconds
+Attach oxygen at 15 L/min
+Recheck the pulse about every 2 minutes
+* Do not stop ventilating for more than 30 seconds
+[checklist] Oxygen by non-rebreather mask
+Gather the cylinder, regulator and mask
+Check the cylinder and crack the valve
+Attach the regulator, open the valve and check for leaks
+Read the pressure
+Attach the mask and set the flow to 10 to 15 L/min
+* Fill the reservoir bag before placing the mask
+Fit the mask to the face
+Explain what you are doing
+To stop: take the mask off, turn off the regulator, bleed the pressure
+[checklist] Cardiac arrest and AED
+Take standard precautions and confirm scene safety
+Check responsiveness
+Check breathing and pulse together for no more than 10 seconds
+Request ALS and an AED
+* Begin compressions right away
+Give 2 minutes of CPR at the correct rate and depth, with full recoil
+Turn on the AED and attach the pads during compressions
+* Clear everyone before analysis
+* Clear everyone before the shock
+* Resume compressions immediately after the shock
+Switch compressors every 2 minutes
+[checklist] Bleeding control and shock
+Take standard precautions
+* Apply direct pressure
+* Apply a tourniquet if bleeding continues
+Tighten until bleeding stops and the distal pulse is gone
+Note the time
+Lay the patient flat
+* Give high-flow oxygen
+* Prevent heat loss
+State the need for immediate transport
+[checklist] Spinal motion restriction, supine patient
+Take standard precautions
+* Have a helper hold the head in line
+* Check pulse, movement and sensation in each limb
+Size and apply the collar
+Position the device
+* Move the patient without twisting the spine
+Fill gaps with padding
+Secure the torso
+* Secure the head after the torso
+Secure the legs and arms
+* Recheck pulse, movement and sensation
+[checklist] Long bone splinting
+Take standard precautions
+Stabilize the limb by hand
+* Check pulse, movement and sensation
+Measure the splint
+Apply the splint
+Immobilize the joint above and the joint below
+Secure the whole limb
+Place the hand or foot in a position of function
+* Recheck pulse, movement and sensation
+[checklist] Epinephrine auto-injector
+Take standard precautions
+Confirm signs of anaphylaxis
+Check the medication, expiration date and clarity
+Ask about allergies and doses already given
+Remove the safety cap
+Clean the site if time allows
+* Press firmly into the outer thigh
+Hold for the time that the maker directs
+Dispose of it in a sharps container
+* Reassess the patient and record the time
+
+# glossary | Glossary
+> Terms and abbreviations that appear in class, in protocols and on the exam.
+[glossary]
+Aerobic metabolism :: Making energy with oxygen.
+Agonal breathing :: Occasional gasps in a dying patient. Not effective breathing.
+AMS :: Altered mental status.
+Anaerobic metabolism :: Making energy without oxygen, which produces acid.
+Angina :: Chest pain from too little oxygen reaching the heart.
+Aphasia :: Trouble speaking or understanding speech.
+Apnea :: No breathing.
+Ascites :: Fluid in the abdomen, often from liver disease.
+Aspiration :: Fluid or solids entering the lungs.
+Asystole :: No electrical activity in the heart. Flat line.
+Ataxia :: Poor coordination, stumbling.
+Atelectasis :: Collapsed alveoli.
+Bradycardia :: Heart rate under 60 in an adult.
+BSI :: Body substance isolation. Older term for standard precautions.
+BVM :: Bag-valve mask.
+Cardiac output :: Blood pumped per minute. Heart rate x stroke volume.
+Chief complaint :: The main reason the patient called, in their own words.
+CPAP :: Continuous positive airway pressure.
+Crepitus :: Grating of bones or crackling of air under the skin.
+Cricoid :: Ring of cartilage below the larynx.
+CSF :: Cerebrospinal fluid.
+CVA :: Cerebrovascular accident. A stroke.
+Cyanosis :: Blue skin or lips from low oxygen.
+Diaphoresis :: Heavy sweating.
+Diplopia :: Double vision.
+Distal :: Farther from the trunk.
+Dyspnea :: Difficulty breathing.
+Dysphagia :: Difficulty swallowing.
+Ecchymosis :: Bruising.
+Edema :: Swelling from fluid.
+Embolus :: A clot or other material that travels and blocks a vessel.
+Emesis :: Vomit.
+Epistaxis :: Nosebleed.
+ETA :: Estimated time of arrival.
+Eupnea :: Normal breathing.
+Exsanguination :: Fatal blood loss.
+Fontanelle :: Soft spot on an infant's skull.
+Gastric distention :: Air in the stomach, often from ventilating too hard or fast.
+GCS :: Glasgow Coma Scale, 3 to 15.
+Hematemesis :: Vomiting blood.
+Hematuria :: Blood in the urine.
+Hemoptysis :: Coughing up blood.
+Hemothorax :: Blood in the pleural space.
+Hypercapnia :: Too much carbon dioxide in the blood.
+Hyperglycemia :: High blood sugar.
+Hypoglycemia :: Low blood sugar.
+Hypoperfusion :: Shock.
+Hypotension :: Low blood pressure.
+Hypovolemia :: Low blood volume.
+Hypoxia :: Too little oxygen in the tissues.
+Hypoxemia :: Too little oxygen in the blood.
+Icterus :: Yellow skin or eyes. Jaundice.
+IM, IN, IO, IV, PO, SL :: Intramuscular, intranasal, intraosseous, intravenous, by mouth, sublingual.
+Infarction :: Tissue death from lost blood supply.
+Ischemia :: Reduced blood supply to tissue.
+JVD :: Jugular vein distention. Swollen neck veins.
+Kussmaul breathing :: Deep, fast breathing in ketoacidosis.
+KVO or TKO :: Keep vein open. A slow IV drip.
+Laceration :: A cut.
+Lividity :: Pooling of blood after death.
+LOC :: Level of consciousness, or loss of consciousness.
+Melena :: Black, tarry stool.
+Miosis :: Small pupils.
+MOI :: Mechanism of injury.
+Mydriasis :: Wide pupils.
+NOI :: Nature of illness.
+NRB :: Non-rebreather mask.
+Orthopnea :: Shortness of breath when lying flat.
+Orthostatic hypotension :: Drop in blood pressure on standing.
+Palpate :: Examine by touch.
+Paradoxical motion :: Chest segment moving opposite to the rest.
+Paresthesia :: Tingling or pins and needles.
+Patent :: Open, as in a patent airway.
+PCR :: Patient care report.
+PEA :: Pulseless electrical activity. Organized rhythm with no pulse.
+Perfusion :: Blood flow that delivers oxygen to tissue.
+PERRL :: Pupils equal, round, reactive to light.
+Petechiae :: Tiny red or purple dots under the skin.
+Pleuritic pain :: Sharp pain that worsens with breathing.
+PND :: Paroxysmal nocturnal dyspnea. Waking at night short of breath.
+Pneumothorax :: Air in the pleural space.
+Postictal :: The recovery period after a seizure.
+Priapism :: Persistent erection. A sign of spinal cord injury.
+Proximal :: Closer to the trunk.
+Pulse pressure :: Systolic minus diastolic.
+Pulsus paradoxus :: Systolic drop of more than 10 mmHg during inhalation.
+Purulent :: Containing pus.
+Rales :: Crackles.
+ROSC :: Return of spontaneous circulation.
+Sclera :: White of the eye.
+SMR :: Spinal motion restriction.
+Sputum :: Mucus from the lungs.
+STEMI :: ST-elevation myocardial infarction. A severe heart attack seen on ECG.
+Stridor :: High-pitched sound from upper airway narrowing.
+Stroke volume :: Blood pumped with each beat.
+Subcutaneous emphysema :: Air under the skin that crackles when touched.
+Syncope :: Fainting.
+Tachycardia :: Heart rate over 100 in an adult.
+Tachypnea :: Fast breathing.
+Thrombus :: A clot that stays where it formed.
+Tidal volume :: Air moved in one breath, about 500 mL in an adult.
+Tracheal deviation :: Trachea shifted to one side. Late sign of tension pneumothorax.
+Triage :: Sorting patients by priority.
+Turgor :: Skin elasticity. Poor in dehydration.
+Urticaria :: Hives.
+Varices :: Swollen veins, often in the esophagus.
+Vasoconstriction :: Vessels narrowing.
+Vasodilation :: Vessels widening.
+VF, VT :: Ventricular fibrillation, ventricular tachycardia.
+Xiphoid process :: The tip at the bottom of the breastbone.
+
+# bridge | From CLS and first aid to EMT
+> For soldiers, scouts and anyone with prior training: what carries over, what changes, and what to unlearn.
+## What carries over
+- Tourniquets, wound packing and pressure times
+- Nasal airway sizing and insertion
+- Vented chest seals and burping them
+- Preventing hypothermia in trauma patients
+- Fast evacuation of patients who need surgery
+- From scouting: splinting, heat and cold injuries, recognizing shock, water rescue order
+## What changes
+| You learned | As an EMT |
+| **MARCH** order | **XABC**. Massive bleeding still comes first, then airway, breathing, circulation |
+| Care under fire: suppress and move | **Do not enter** until the scene is safe |
+| **Needle decompression** (CLS) | **Outside the EMT scope**. Burp the seal, ventilate, call ALS |
+| Casualty card (DD 1380) | Full patient care report, a legal document |
+| 9-line and MIST report | Radio report and verbal handoff at the hospital |
+| Consent is rarely an issue | **Consent and refusals** apply on every call |
+| Mostly young, fit trauma patients | Mostly **medical** patients, many over 65 with several conditions |
+| First aid: treat for shock by raising the legs | Lay the patient **flat** and keep them warm |
+| First aid: elevation and pressure points for bleeding | **Direct pressure, then tourniquet** |
+| CPR before October 2025: abdominal thrusts only for choking adults | **5 back blows, then 5 abdominal thrusts** |
+## Where to spend your time
+Trauma will feel familiar. Most calls, and much of the exam, are **medical**. If you have a military or scouting background, put extra time into these topics:
+1. Primary assessment, in the exact order
+2. Cardiac, respiratory, stroke and diabetes
+3. Medications, with doses and contraindications
+4. Pregnancy, childbirth and children
+5. Consent, refusals and documentation
+6. Oxygen devices and BVM ventilation
+
+# resources | Free official resources
+> Go to the source. These are free unless noted.
+[links]
+NREMT EMT certification :: https://nremt.org/Handbooks/EMT/Cognitive-Exam :: Official candidate handbook: exam format, scoring and retake rules.
+NREMT EMT test plan :: https://nremt.org/getmedia/4cb170ab-35fa-4ec0-a76c-634847005bc4/EMT-Test-Plan_Public :: The official content outline and item types.
+EMR and EMT exam changes and sample items :: https://nremt.org/Document/BLS-Certification-Examinations :: Try the official interactive sample questions. Do this at least once before test day.
+2025 AHA adult basic life support :: https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support :: The full CPR guideline with evidence.
+National EMS Scope of Practice Model :: https://ems.gov/national-ems-scope-of-practice-model :: What each level may do nationally.
+National Model EMS Clinical Guidelines :: https://nasemso.org/ :: NASEMSO publishes model protocols that many states adapt. Also lists every state EMS office.
+Field triage guideline :: https://www.facs.org/quality-programs/trauma/systems/field-triage-guidelines/ :: The 2021 red and yellow criteria from the American College of Surgeons.
+Emergency Response Guidebook :: https://www.phmsa.dot.gov/training/hazmat/erg/emergency-response-guidebook-erg :: Free PDF and phone app.
+FEMA IS-100 and IS-700 :: https://training.fema.gov/is/ :: Free online ICS and NIMS courses. Many EMT programs and agencies require them.
+OpenStax Anatomy and Physiology :: https://openstax.org/details/books/anatomy-and-physiology-2e :: A complete free college textbook.
+## Worth paying for or borrowing
+Your EMT course will assign a textbook. Use the one that your program chooses, since its tests follow it. Libraries often carry the major EMT textbooks. Older editions do not include the 2025 CPR changes.
+## Where this site gets its facts
+The lessons follow the NREMT EMT test plan (2025), the AHA guidelines for CPR and ECC (2025), the National EMS Scope of Practice Model (2019, with 2021 change notices) and the National Guideline for the Field Triage of Injured Patients (2021), together with standard EMT teaching. Practice questions were written for this site. They are not real NREMT questions, and the content has not been reviewed by a medical director. If something disagrees with your instructor, textbook or local protocol, **go with them** and please report it.

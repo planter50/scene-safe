@@ -1,0 +1,416 @@
+@airway
+
+pa2 How do you choose the correct size of oral airway?
+= Measure from the corner of the mouth to the earlobe
+- Measure from the tip of the nose to the earlobe
+- Match it to the patient's little finger
+- Use the largest one that fits
+: From the nostril to the earlobe is how you size a nasal airway.
+
+pa2 You insert an oral airway and the patient gags. What should you do?
+= Remove it and be ready to suction
+- Hold it in place until the gagging stops
+- Tape it down
+- Push it in farther
+: A gag reflex means that an OPA can cause vomiting. Consider an NPA.
+
+pa2 For how long may you suction an adult at one time?
+= 15 seconds
+- 30 seconds
+- 5 seconds
+- 45 seconds
+: Suction removes oxygen along with the fluid. The limits are 15 seconds for adults, 10 for children and 5 for infants.
+
+pa2 When should you apply suction with a rigid catheter?
+= While withdrawing it
+- While inserting it
+- Before it enters the mouth
+- During both insertion and withdrawal for 30 seconds
+: Insert without suction, then suction on the way out.
+
+pa2 A 45-year-old at a restaurant is clutching his throat and cannot speak or cough. He is conscious. What do you do?
+= Give 5 back blows, then 5 abdominal thrusts, and repeat
+- Encourage him to keep coughing
+- Do a blind finger sweep, then give 2 rescue breaths
+- Begin chest compressions right away
+: Under the 2025 AHA guidelines, adults with severe choking get cycles of 5 back blows and 5 abdominal thrusts.
+
+pa2 A choking 8-month-old has a silent cough and blue lips but is responsive. What do you do?
+= 5 back blows, then 5 chest thrusts
+- 5 back blows, then 5 abdominal thrusts
+- Abdominal thrusts only
+- A blind finger sweep
+: Abdominal thrusts can injure an infant's liver. Use the heel of one hand for the chest thrusts.
+
+pa2 A man who was choking becomes unresponsive. What is your next step?
+= Lower him to the ground and begin CPR
+- Continue abdominal thrusts while he is on the floor
+- Check for a pulse for 30 seconds
+- Give 5 back blows
+: Start with compressions, and look in the mouth each time before giving breaths.
+
+pa3 An unresponsive man has vomit pouring from his mouth, faster than your suction can clear. No trauma is suspected. What should you do?
+= Roll him onto his side and clear his mouth
+- Keep suctioning for 60 seconds at a time
+- Ventilate with a BVM
+- Insert an oral airway
+: Gravity is the fastest suction. Then go back to suctioning and ventilating.
+
+pa2 Which finding is a reason to avoid a nasal airway?
+= Clear fluid draining from the nose after a head injury
+- A gag reflex
+- Clenched teeth in a patient who is having a seizure
+- A history of seizures
+: Clear fluid may be CSF, which suggests a skull base fracture.
+
+pa2 How should you position the head of a small child to open the airway?
+= Neutral, with padding under the shoulders
+- Fully extended backward, as for an adult
+- Flexed toward the chest
+- Turned to one side
+: Overextension can kink a young child's soft airway, and the large head flexes the neck.
+
+pa1 What most often blocks the airway of an unresponsive patient?
+= The tongue
+- Food
+- Swelling
+- Dentures
+: Muscles relax and the tongue falls back.
+
+pa3 You try a jaw thrust on an unresponsive crash victim, but you cannot open the airway. What should you do?
+= Use a head tilt-chin lift
+- Keep trying the jaw thrust until ALS arrives
+- Apply a collar and give oxygen
+- Insert an oral airway without opening the airway
+: A patient without an airway dies. The airway outranks a possible spine injury.
+
+tx2 Put the steps for inserting a nasal airway in order.
++ Measure from the nostril to the earlobe
++ Lubricate the airway
++ Insert with the bevel toward the septum
++ Advance gently until the flange rests on the nostril
+: If you meet resistance, stop and try the other nostril.
+
+tx2 Match each patient to the best adjunct.
+[Oral airway] Unresponsive with no gag reflex, being ventilated
+[Nasal airway] Sleepy after an overdose, gag reflex present
+[No adjunct] Alert and talking
+: The gag reflex is the main thing to check.
+
+@vent
+
+pa2 What is the correct rate of BVM ventilation for an adult with a pulse who is not breathing?
+= 1 breath every 6 seconds
+- 1 breath every 3 seconds
+- 1 breath every 10 seconds
+- 1 breath every 2 seconds
+: That is 10 breaths a minute.
+
+pa2 How often should you ventilate a 5-year-old who has a pulse but is not breathing?
+= Every 2 to 3 seconds
+- Every 6 seconds
+- Every 8 to 10 seconds
+- Every 1 second
+: Infants and children get 20 to 30 breaths a minute.
+
+pa1 What is the best sign that BVM ventilation is working?
+= The chest rises with each breath
+- The bag refills quickly
+- Oxygen can be heard flowing
+- The stomach rises
+: A rising stomach means that air is going down the wrong way.
+
+tx2 At what flow rate do you run a non-rebreather mask?
+= 10 to 15 L/min
+- 1 to 6 L/min
+- 6 to 8 L/min
+- 25 L/min
+: The flow must be high enough to keep the reservoir bag from collapsing.
+
+tx2 Which patient is a good candidate for CPAP?
+= Alert man with crackles, SpO2 86% and BP 164/90
+- Unresponsive woman breathing 6 times a minute
+- Vomiting man with SpO2 88%
+- Woman with chest trauma and BP 84/50
+: CPAP needs an alert patient who can breathe, protect the airway and hold a blood pressure.
+
+tx2 Which TWO are contraindications to CPAP?
+= Systolic pressure of 80
+= Unable to follow commands
+- History of heart failure
+- SpO2 of 88%
+- Respiratory rate of 30
+: CPAP raises pressure in the chest, which can lower blood pressure. The patient also has to cooperate.
+
+tx3 You are squeezing the BVM and feel increasing resistance. The left side of the chest has no breath sounds after blunt trauma. What do you suspect?
+= Tension pneumothorax
+- A leaking mask seal
+- Gastric distention only
+- Pulmonary edema
+: Harder bagging and one silent side after trauma suggest trapped air. Request ALS and transport immediately.
+
+pa2 What is the danger of ventilating a patient too fast?
+= Less blood returns to the heart
+- Oxygen in the blood falls to zero
+- The airway swells
+- The lungs lose all their moisture
+: High chest pressure squeezes the large veins. It also fills the stomach and causes vomiting.
+
+tx2 A stable patient with COPD has an SpO2 of 90% and says he feels normal. What is the best plan?
+= Monitor him, since this may be his normal level
+- Give 15 L/min by non-rebreather
+- Ventilate with a BVM
+- Apply CPAP right away to prevent failure
+: Many patients with COPD live at 88 to 92%. If he were in distress, you would give oxygen and never hold it back.
+
+pa3 A woman with severe asthma is breathing 8 times a minute, is drowsy, and has an SpO2 of 78% on a non-rebreather. What do you do?
+= Ventilate with a BVM
+- Increase the mask to 25 L/min
+- Help her use her inhaler
+- Switch to a nasal cannula
+: She has tired out. Oxygen cannot reach the alveoli if she is not moving air.
+
+op2 What is the safe residual pressure at which you should change an oxygen cylinder?
+= 200 psi
+- 50 psi
+- 1,000 psi
+- 2,000 psi
+: Change it at 200 psi so that a patient never runs out.
+
+pa3 Your BVM patient's chest is not rising. Put your corrections in a sensible order.
++ Reposition the head and airway
++ Reseal the mask
++ Look for and clear an obstruction
++ Insert an airway adjunct if not already in place
++ Switch to another ventilation method or device
+: Start with the fastest and most common fix.
+
+tx2 How do you ventilate a patient who has a stoma?
+= Seal a small mask over the stoma
+- Seal an adult mask over the mouth only
+- Insert an oral airway into the stoma
+- Plug the stoma and use a nasal cannula
+: Air enters at the neck. If it leaks from the mouth and nose, close them.
+
+pa2 Which is the most effective way to ventilate a patient with a BVM?
+= Two rescuers, one holding the mask and one squeezing the bag
+- One rescuer holding the mask with one hand and squeezing with the other
+- One rescuer without an airway adjunct
+- Two rescuers squeezing the bag together
+: A two-handed seal leaks far less.
+
+tx2 Classify each patient by what they need.
+<Oxygen only> Alert, breathing 22 with good depth, SpO2 90% | Pale and sweaty with good air movement
+<BVM ventilation> Breathing 5 a minute | Breathing 40, shallow and confused
+: Ask whether they are moving enough air. If not, breathe for them.
+
+@cpr
+
+pa1 What is the correct compression rate for all ages?
+= 100 to 120 a minute
+- 80 to 100 a minute
+- 60 to 80 a minute
+- 130 to 150 a minute
+: Slower does not move enough blood. Faster does not let the heart fill.
+
+pa1 How deep should you compress an adult's chest?
+= At least 2 inches, but no more than 2.4
+- 1 to 1.5 inches
+- At least 3 inches
+- About one half of the chest depth each time
+: Too shallow does not circulate blood. Too deep causes injuries.
+
+pa2 What is the ratio of compressions to breaths for a child with two rescuers?
+= 15:2
+- 30:2
+- 5:1
+- 3:1
+: Children and infants get 15:2 with two rescuers and 30:2 with one. Newborns get 3:1.
+
+pa2 Which technique is recommended for infant compressions?
+= Two thumbs with the hands encircling the chest
+- Two fingers just below the nipple line
+- Two hands stacked as for an adult
+- One thumb on the upper abdomen
+: The 2025 AHA guidelines recommend two thumbs encircling or the heel of one hand. The two-finger method was dropped.
+
+pa2 The AED says "no shock advised" and the patient has no pulse. What do you do?
+= Resume CPR
+- Turn off the AED
+- Move the pads and analyze again
+- Give rescue breaths only
+: No shock advised does not mean the patient is alive. Go back to compressions.
+
+pa2 Your patient in cardiac arrest has a nitroglycerin patch on his right upper chest. What do you do before applying AED pads?
+= Remove the patch with gloves and wipe the skin
+- Place the AED pad directly over the patch
+- Skip the AED
+- Cut the patch in half
+: The patch can block the shock and burn the skin. Gloves keep the drug off you.
+
+pa2 How often should rescuers switch the person doing compressions?
+= Every 2 minutes
+- Every 5 minutes
+- Every 30 seconds
+- Only when exhausted
+: Quality falls before you feel tired.
+
+pa2 A 6-year-old has a pulse of 48 and mottled skin in spite of good ventilation. What should you do?
+= Begin chest compressions
+- Continue ventilation only
+- Apply the AED and shock
+- Recheck in 5 minutes
+: A pulse below 60 with poor perfusion after ventilation in a child is treated like cardiac arrest.
+
+pa2 Which TWO rhythms can an AED shock?
+= Ventricular fibrillation
+= Pulseless ventricular tachycardia
+- Asystole
+- Pulseless electrical activity
+- Normal sinus rhythm
+: Asystole and PEA need CPR and treatment of the cause.
+
+pa3 You are alone and find an unresponsive adult who is not breathing and has no pulse. Your phone is in your pocket. What is your first action?
+= Call for help on speaker and begin compressions
+- Give 2 minutes of CPR first and then call for help
+- Give 2 breaths first
+- Leave to look for an AED
+: Activate help first for an adult and start compressions with almost no delay.
+
+pa3 A woman who is 34 weeks pregnant is in cardiac arrest. What change should you make to CPR?
+= Push the uterus to the left by hand
+- Compress on the upper abdomen
+- Do compressions with her lying on her side
+- Withhold the AED
+: This takes pressure off the vena cava. AED use and hand position are the same as usual.
+
+pa3 A man collapsed after using fentanyl. He has a pulse but breathes only 3 times a minute. What is the priority?
+= Ventilate with a BVM
+- Begin chest compressions
+- Attach the AED
+- Give naloxone and wait
+: He has a pulse, so he is in respiratory arrest. Ventilation comes first, then naloxone.
+
+pa2 What does "allow full recoil" mean during CPR?
+= Let the chest come all the way up between compressions
+- Lift your hands completely off the chest each time
+- Pause for 10 seconds every minute
+- Let the patient breathe out fully
+: The heart fills with blood during recoil. Leaning on the chest prevents it.
+
+tx2 After three shocks your patient has a pulse but is not breathing. What should you do?
+= Ventilate at 10 breaths a minute and transport
+- Resume compressions for 2 more minutes
+- Remove the AED pads
+- Ventilate at 30 breaths a minute
+: Leave the pads on in case he arrests again, and do not over-ventilate.
+
+pa3 A swimmer is pulled from a lake with no breathing and no pulse. How does this change your approach?
+= Ventilation is especially important, so begin with breaths
+- Use compressions only
+- Do abdominal thrusts to clear water before you begin CPR
+- Do not use an AED because the patient is wet
+: Drowning is an oxygen problem. Dry the chest and use the AED normally.
+
+pa2 Put these AED steps in order.
++ Turn on the AED
++ Attach the pads to the bare chest
++ Clear the patient for analysis
++ Deliver the shock if advised
++ Resume compressions
+: Turning it on first starts the voice prompts.
+
+@shock
+
+pa2 Which finding is an early sign of shock?
+= Anxiety and a fast pulse
+- Low blood pressure
+- Absent radial pulses
+- Unresponsiveness
+: Pressure falls only after the body can no longer compensate.
+
+pa2 A patient has a pulse of 130, BP 78/40, and is confused. Which stage of shock is this?
+= Decompensated
+- Compensated
+- Early
+- Neurogenic
+: Falling pressure plus altered mental state means that compensation has failed.
+
+pa2 Which type of shock is caused by a tension pneumothorax?
+= Obstructive
+- Hypovolemic
+- Cardiogenic
+- Distributive
+: Pressure in the chest blocks blood from returning to the heart.
+
+pa2 A man has BP 84/50, pulse 60, and warm dry skin after a diving accident. Which type of shock does he have?
+= Neurogenic
+- Hypovolemic
+- Obstructive
+- Septic
+: Damage to the cord removes the sympathetic signals that would speed up the heart and tighten vessels.
+
+tx2 How should you position most patients with signs of shock?
+= Lying flat
+- Sitting upright
+- With the head lower than the feet
+- Face down
+: Supine is standard. The Trendelenburg position is no longer recommended.
+
+tx2 Why must you keep a trauma patient in shock warm?
+= Cold blood does not clot well
+- Warmth raises the oxygen level of the air
+- It lowers the heart rate
+- It prevents infection
+: Hypothermia, acidosis and poor clotting feed one another.
+
+pa3 A nursing home resident has a fever of 102.6 F, a pulse of 118, respirations of 26, BP 88/50, and warm flushed skin. What do you suspect?
+= Septic shock
+- Cardiogenic shock
+- Hypovolemic shock from bleeding
+- Anaphylactic shock
+: An infection with wide-open vessels gives warm skin early and low pressure.
+
+pa2 BP is 100/84 in a patient who fell off a roof. What is the pulse pressure, and what does it suggest?
+= 16, suggesting shock
+- 184, suggesting hypertension
+- 16, which is normal
+- 84, suggesting head injury
+: 100 - 84 = 16, which is under 25% of the systolic. Narrow pulse pressure is a warning of blood loss or obstruction.
+
+tx3 A patient with crushing chest pain has crackles, BP 82/54 and cool wet skin. Which treatment is right?
+= Oxygen, position of comfort and rapid transport
+- Assist with his nitroglycerin
+- Lay him flat with his legs raised for shock
+- CPAP at 10 cm H2O
+: This is cardiogenic shock. Nitroglycerin and CPAP could lower his pressure further, and lying flat can worsen his breathing.
+
+pa2 Match each cause to the type of shock.
+[Hypovolemic] Severe diarrhea
+[Cardiogenic] Large heart attack
+[Obstructive] Pulmonary embolism
+[Distributive] Anaphylaxis
+: Fluid, pump, blockage, pipes.
+
+pa2 Which TWO signs suggest that a child is in compensated shock?
+= Capillary refill of 4 seconds
+= Heart rate of 170
+- Systolic pressure of 50 at age 5
+- Unresponsiveness
+- A slow heart rate
+: Children hold their pressure with a fast heart and tight vessels. Low pressure and a slow heart are late.
+
+tx2 Put the treatment for hemorrhagic shock in order.
++ Stop the external bleeding
++ Ensure an open airway and adequate breathing
++ Give high-flow oxygen
++ Cover the patient to keep them warm
++ Transport and reassess every 5 minutes
+: Transport should begin as soon as life threats are handled.
+
+pa2 Why does skin become pale and cool in shock?
+= Vessels in the skin constrict to send blood to vital organs
+- The skin loses its oxygen sensors
+- The heart stops pumping blood to the arms and legs
+- Body temperature rises
+: The sympathetic nervous system protects the brain, heart and lungs first.

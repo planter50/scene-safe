@@ -1,0 +1,606 @@
+@trauma
+
+sc2 Which factor has the greatest effect on the energy of a crash?
+= Speed
+- Weight of the vehicle
+- Age of the driver
+- Type of road
+: Energy rises with the square of velocity. Doubling the speed makes four times the energy.
+
+pa2 A driver who was not belted slid down and under the steering wheel. Which injury should you look for?
+= Femur, knee and hip injuries
+- Scalp laceration
+- Whiplash and a scalp cut
+- Wrist fracture
+: The down-and-under path drives the knees into the dashboard.
+
+tx2 A 30-year-old has a gunshot wound to the abdomen, BP 118/76 and pulse 98. Where should he go?
+= The highest-level trauma center available
+- The closest clinic
+- A hospital he chooses
+- The closest emergency department of any kind
+: A penetrating torso injury is a red criterion, whatever the vital signs.
+
+tx2 A 25-year-old fell 14 feet from a ladder. She is alert with normal vitals and only a sore wrist. How does the field triage guideline class her?
+= Yellow, preferably taken to a trauma center
+- Red, highest-level trauma center only
+- No trauma center needed
+- Black, expectant
+: A fall of more than 10 feet is a yellow mechanism.
+
+tx3 Which TWO findings are red criteria for a 72-year-old who fell?
+= Systolic pressure of 102
+= Unable to follow commands
+- Takes blood thinners
+- Bruise on the hip
+- Heart rate of 88
+: For age 65 and over, a systolic below 110 is red. Blood thinners with a head impact are yellow.
+
+sc2 What is a primary blast injury?
+= Damage from the pressure wave to air-filled organs
+- Wounds from flying debris
+- Injury from being thrown against an object
+- Burns from the fire
+: Ears, lungs and bowel are most at risk.
+
+tx2 What is the goal for scene time with a critical trauma patient?
+= 10 minutes or less
+- 20 to 30 minutes
+- As long as it takes for a full exam
+- 45 minutes
+: Fix life threats, package and go. Splint and take a history on the way.
+
+pa3 A cyclist was hit by a car. She has an open forearm fracture, snoring respirations and does not respond. What do you do first?
+= Open her airway
+- Splint the forearm
+- Cover the open fracture
+- Check blood pressure
+: Do not be distracted by dramatic injuries that are not life threatening.
+
+pa2 A fit 20-year-old in a serious crash has a pulse of 118 and a normal blood pressure. What does this suggest?
+= He may be bleeding internally and compensating
+- He is stable
+- He has a head injury
+- He is probably dehydrated from exercise that day
+: Young adults hold their pressure until a large amount of blood is lost.
+
+sc2 In a rear-end collision, which injury is most common?
+= Neck strain from whiplash
+- Pelvic fracture
+- Flail chest
+- Fracture of the mid-shaft femur
+: The head snaps back and then forward.
+
+tx3 A trauma patient is in shock with a femur fracture, wrist fracture and many cuts. The hospital is 15 minutes away. What is the best plan?
+= Control major bleeding, support ABCs and leave within 10 minutes
+- Apply a traction splint and splint the wrist first
+- Bandage each wound before moving him
+- Do a full detailed exam and dress each wound before you move him
+: Minor injuries can wait. Treat what kills and get moving.
+
+@bleeding
+
+tx1 What is the first step for most external bleeding?
+= Direct pressure
+- Tourniquet
+- Elevation
+- Pressure points
+: Firm direct pressure controls most bleeding. Elevation and pressure points are no longer taught as effective.
+
+tx2 Where should you place a tourniquet for a wound just above the wrist?
+= 2 to 3 inches above the wound
+- Directly over the wound itself
+- Below the wound
+- Over the elbow
+: Never put it over a joint. If you cannot find the wound quickly, go high on the limb.
+
+tx2 A tourniquet is on, but the leg is still bleeding. What is your next step?
+= Tighten it or add a second one above it
+- Loosen it and start again
+- Remove it and use direct pressure
+- Raise the leg
+: A loose tourniquet blocks veins but not arteries, which makes bleeding worse.
+
+op2 What must you record when you apply a tourniquet?
+= The time that it was applied
+- The brand of tourniquet
+- The patient's weight
+- The number of turns
+: The hospital needs to know how long the limb has been without blood.
+
+tx2 Which wound should be packed with gauze instead of using a tourniquet?
+= Deep wound in the armpit
+- Amputation at the ankle
+- Laceration of the forearm
+- Gunshot wound to the calf
+: Junctional areas (neck, armpit, groin) cannot take a tourniquet.
+
+pa2 Dark red blood flows steadily from a wound on the calf. What type of bleeding is this?
+= Venous
+- Arterial
+- Capillary
+- Lymphatic
+: Arterial blood is bright red and spurts.
+
+pa3 A man fell onto a railing an hour ago. He has a rigid abdomen, BP 94/70 and pulse 128, but no visible bleeding. What is happening?
+= Internal bleeding with shock
+- Muscle spasm
+- Neurogenic shock from a cord injury
+- Dehydration
+: A rigid belly with a fast pulse and narrow pulse pressure after trauma means bleeding inside.
+
+tx2 How do you treat a simple nosebleed?
+= Lean forward and pinch the soft part of the nose
+- Lean back and pinch the bridge of the nose
+- Lie flat with ice on the forehead
+- Pack both nostrils with gauze
+: Leaning back sends blood into the stomach and airway.
+
+pa2 Which TWO injuries can cause life-threatening blood loss without any external bleeding?
+= Pelvic fracture
+= Femur fracture
+- Finger fracture
+- Broken nose
+- Ankle sprain
+: The pelvis can hold 2 liters or more, and each thigh more than a liter.
+
+tx2 Put your care for a spurting wrist laceration in order.
++ Put on gloves and eye protection
++ Apply direct pressure
++ Apply a tourniquet if bleeding continues
++ Note the time
++ Treat for shock and transport
+: PPE first, because spurting blood reaches your face.
+
+pa2 How much blood does an average adult have?
+= 5 to 6 liters
+- 2 to 3 liters
+- 8 to 10 liters
+- 12 liters
+: About 70 mL for each kilogram of body weight.
+
+tx1 How long should you hold firm pressure after packing a wound with hemostatic gauze?
+= At least 3 minutes
+- 10 seconds
+- 30 seconds
+- No more than 1 minute
+: The clot needs time to form. Do not lift the gauze to look.
+
+@burns
+
+pa2 An adult has partial thickness burns to the whole front of the chest and abdomen and the whole left arm. What is the percentage?
+= 27%
+- 18%
+- 36%
+- 22.5%
+: Front of the trunk 18 + one arm 9 = 27.
+
+pa2 Which burn has blisters and severe pain?
+= Partial thickness
+- Superficial
+- Full thickness
+- Electrical
+: Superficial burns are red without blisters. Full thickness burns are dry and often painless.
+
+pa3 A man rescued from a burning room has singed nose hairs and a hoarse voice. What is your main concern?
+= His airway may swell shut
+- His burns may become infected
+- He may have a broken nose
+- He may be dehydrated
+: Give high-flow oxygen, move quickly and get ALS.
+
+tx2 How should you dress a large partial thickness burn?
+= Dry sterile dressings
+- Wet towels
+- Burn ointment and gauze
+- Ice packs wrapped in cloth
+: Wet or cold coverings on a large burn cause hypothermia.
+
+tx2 A knife is stuck in a man's thigh. What should you do?
+= Stabilize it in place with bulky dressings
+- Pull it out and apply pressure
+- Push it in to seal the vessel
+- Shorten it by breaking off the handle
+: Pulling it out can restart bleeding and cause more damage.
+
+tx2 In which situation should you remove an impaled object?
+= It is in the cheek and blocking the airway
+- It is in the eye
+- It is in the thigh and still bleeding a little
+- It is in the abdomen
+: Also when it prevents CPR or safe transport. Everything else stays in.
+
+tx2 A woman has loops of bowel coming through a cut in her abdomen. How do you cover them?
+= With a moist sterile dressing and then an occlusive layer
+- With dry gauze only
+- By gently pushing them back in and applying a pressure bandage
+- With dry gauze and an ice pack to limit swelling
+: Keep organs moist and warm, and never replace them.
+
+tx2 How do you care for a finger that has been cut off?
+= Wrap it in sterile gauze, bag it, and place the bag on ice
+- Put it directly on ice
+- Rinse it and put it in a cup of ice water for transport
+- Leave it at the scene
+: Direct ice causes frostbite and ruins the tissue.
+
+tx2 A worker splashed liquid acid in his right eye. How should you flush it?
+= With the right side down, rinsing from the nose side outward
+- With the left side down
+- With the right side up, rinsing toward the nose
+- By covering both eyes and transporting
+: This keeps the chemical out of the good eye. Flush for at least 20 minutes.
+
+pa2 Why is an electrical burn more dangerous than it looks?
+= The current damages tissue deep inside and can affect heart rhythm
+- The skin always becomes infected
+- The burn spreads for days
+- The patient stays electrically charged and can shock rescuers
+: The patient is not charged once the source is off. Monitor closely and have the AED ready.
+
+tx3 A deep cut on the side of the neck is bleeding. What dressing should you use?
+= Occlusive dressing with pressure on the bleeding site
+- Loose dry gauze
+- A tourniquet
+- A pressure wrap that goes all the way around the neck
+: An occlusive layer stops air from being pulled into the vein. Never wrap around the neck.
+
+pa3 What percentage of the body is burned in an infant with burns to the entire head and the entire back?
+= 36%
+- 27%
+- 18%
+- 45%
+: An infant's head is 18% and the back is 18%.
+
+pa2 Which TWO burns should go to a burn center?
+= Burn to both hands
+= Burn that goes all the way around the arm
+- Sunburn on the shoulders
+- Superficial burn on the calf
+- Small blister on the thigh
+: Hands, feet, face, genitals, joints and circumferential burns are special areas.
+
+@headspine
+
+pa2 Which set of vital signs suggests rising pressure in the skull?
+= BP 196/104, pulse 50, irregular breathing
+- BP 84/50, pulse 132, breathing 28 and shallow
+- BP 120/80, pulse 76, breathing 16
+- BP 90/50, pulse 54, breathing 18
+: Cushing's triad is high pressure, slow pulse and irregular breathing.
+
+pa3 A boy was hit on the temple with a bat, passed out, woke up and was talking. Thirty minutes later he is hard to wake. What do you suspect?
+= Epidural hematoma
+- Concussion
+- Subdural hematoma
+- Scalp hematoma
+: The lucid interval is the clue. This is an arterial bleed that gets worse fast.
+
+pa2 An 80-year-old on a blood thinner fell two weeks ago. Her family says that she has become more confused each day. What do you suspect?
+= Subdural hematoma
+- Epidural hematoma
+- Alzheimer disease
+- Concussion
+: Venous bleeding is slow, and an older brain has more room to hide it.
+
+tx2 At what rate do you ventilate an adult with a severe head injury and no signs of herniation?
+= 10 breaths a minute
+- 20 breaths a minute
+- 30 breaths a minute
+- 6 breaths a minute
+: Extra ventilation narrows brain vessels and starves the brain of blood.
+
+pa3 A man with a head injury has a BP of 82/56 and a pulse of 134. What should you do?
+= Look for bleeding somewhere else
+- Assume the head injury explains it
+- Raise his head 45 degrees
+- Hyperventilate him
+: Closed head injuries rarely cause low pressure and a fast pulse in adults.
+
+tx2 Clear fluid is draining from the ear of a patient with a head injury. What should you do?
+= Cover the ear loosely with a sterile dressing
+- Pack the ear tightly
+- Flush the ear with saline
+- Tilt the head to the other side to block the flow
+: Stopping CSF from draining can raise pressure in the skull.
+
+tx2 Which patient needs spinal motion restriction?
+= Fell 12 feet, has neck tenderness and tingling hands
+- Stabbed in the abdomen, alert with no weakness
+- Twisted an ankle on a curb, alert with no neck pain
+- Shot in the thigh, alert and moving everything
+: Blunt mechanism with spine tenderness or nerve signs. Penetrating wounds alone do not need it.
+
+tx2 When you secure a patient to a long board, what do you strap last?
+= The head
+- The chest
+- The hips
+- The legs
+: If the head is secured first and the body slides, the neck bends.
+
+pa2 A diver hit his head and cannot move his arms or legs. What is the most urgent concern?
+= He may not be able to breathe
+- He may have a skull fracture
+- He may lose body heat
+- He may have water in his ears
+: Injury at C3 to C5 can paralyze the diaphragm. Be ready to ventilate.
+
+tx2 When should you check pulse, movement and sensation while applying spinal motion restriction?
+= Before and after
+- Only before
+- Only after
+- Only at the hospital
+: The same rule as for splints. A change has to be found and reported.
+
+tx3 You begin to move a patient's head into line, and he cries out in severe pain. What should you do?
+= Stop and stabilize the head where it is
+- Continue slowly until the head is straight
+- Pull gently on the head
+- Turn the head to the other side
+: Pain, resistance, spasm or new tingling means stop and splint in the position found.
+
+pa2 Bruising behind the ear hours after a head injury is a sign of what?
+= Skull base fracture
+- Concussion
+- Ear infection
+- Epidural hematoma
+: This is Battle's sign. Raccoon eyes point to the same injury.
+
+pa2 Match each patient to the type of problem.
+[Concussion] Brief confusion, headache, repeating questions, normal vitals
+[Rising skull pressure] One wide pupil, vomiting, BP 210/110
+[Spinal cord injury] Warm dry legs, no movement, pulse 56
+: The vital signs separate them.
+
+tx2 In which situation should you remove a football helmet?
+= You cannot manage the airway with it on
+- The patient has neck pain
+- The patient asks you to
+- The helmet fits snugly and the airway is clear
+: If it fits well and you can reach the airway, leave the helmet and shoulder pads in place.
+
+@chest
+
+pa2 What is the first thing to do for a sucking chest wound?
+= Cover it with a gloved hand
+- Give oxygen by nasal cannula
+- Pack it with gauze
+- Take a blood pressure
+: Seal it at once, and then replace your hand with a vented chest seal.
+
+pa3 A stabbing victim has severe trouble breathing, JVD, BP 80/54 and no breath sounds on the left. What do you suspect?
+= Tension pneumothorax
+- Hemothorax
+- Cardiac tamponade
+- Simple pneumothorax
+: JVD with a silent side and shock. In a hemothorax the neck veins are flat, and in tamponade the lungs sound equal.
+
+pa3 A man was stabbed near the breastbone. BP is 84/66, his neck veins bulge, and his lungs are clear and equal. What do you suspect?
+= Cardiac tamponade
+- Tension pneumothorax
+- Flail chest
+- Hemothorax
+: Equal lung sounds separate tamponade from tension pneumothorax.
+
+tx2 A man with a flail chest is breathing 36 times a minute with shallow breaths. What does he need?
+= BVM ventilation
+- Tight tape around the chest
+- Nasal cannula
+- Sandbags on the ribs
+: Positive pressure splints the ribs from the inside.
+
+pa2 A 13-year-old was hit in the chest by a baseball and collapsed. He has no pulse. What should you do?
+= Start CPR and attach the AED
+- Check for rib fractures
+- Give oxygen and transport
+- Give a hard blow to the chest
+: This is commotio cordis. The rhythm is usually ventricular fibrillation, and early shock saves them.
+
+pa2 Left shoulder pain after a blow to the left side suggests injury to what?
+= Spleen
+- Liver
+- Kidney
+- Stomach
+: This is Kehr's sign, caused by blood irritating the diaphragm.
+
+tx2 Your patient with a sealed chest wound becomes more short of breath. What should you do first?
+= Burp the dressing
+- Apply another seal
+- Perform needle decompression
+- Lay him on his uninjured side
+: Let the trapped air out. Needle decompression is outside the EMT scope.
+
+pa2 What injury should you suspect in a patient with a bruise across the lower abdomen from a seat belt?
+= Bowel or other internal injury
+- Femur fracture only
+- Skin injury only
+- Collapsed lung on one side
+: A lap belt that rides above the hips crushes the organs underneath.
+
+tx2 A patient has two broken ribs and is breathing shallowly due to pain. How can you help?
+= Have him hold a pillow against his side
+- Wrap his chest tightly with a wide bandage
+- Tell him not to cough
+- Have him lie on his stomach
+: A pillow supports the ribs without limiting breathing. Shallow breathing leads to pneumonia.
+
+pa2 Which TWO signs point to a hemothorax instead of a tension pneumothorax?
+= Flat neck veins
+= Signs of blood loss with a silent side
+- Bulging neck veins
+- Trachea shifted away
+- Drum-like sound over the chest
+: Blood lost into the chest empties the veins.
+
+pa3 A worker was pinned across the chest by a beam. His face and neck are purple, and his eyes are bloodshot. What is this?
+= Traumatic asphyxia
+- Allergic reaction
+- Heat stroke
+- Carbon monoxide poisoning
+: Sudden pressure forces blood back up into the head and neck.
+
+@ortho
+
+tx1 What should you check both before and after splinting?
+= Pulse, movement and sensation
+- Blood pressure and heart rate
+- Pupils
+- Lung sounds
+: This is how you prove that the splint did not cause harm.
+
+tx2 For which injury is a traction splint indicated?
+= Closed mid-shaft femur fracture
+- Hip fracture
+- Femur fracture with a knee injury
+- Lower leg fracture
+: Injury near the hip, knee, lower leg or pelvis is a contraindication.
+
+sa2 An 84-year-old fell. Her right leg is shorter and turned outward. What do you suspect?
+= Hip fracture
+- Posterior hip dislocation
+- Knee dislocation
+- Ankle fracture
+: Shortened and rotated outward is a fracture. Shortened and rotated inward suggests a posterior dislocation.
+
+tx2 A patient has a severely bent lower leg with no pulse in the foot. What should you do?
+= Try once to straighten it gently
+- Splint it in the position found
+- Apply a tourniquet
+- Raise the leg and wait
+: No distal pulse means the limb is in danger. Stop if you meet resistance.
+
+tx2 How should you splint an injured shoulder?
+= Sling and swathe
+- Traction splint
+- Rigid board along the spine
+- Air splint
+: The sling carries the arm and the swathe holds it to the chest.
+
+sa1 Which injury involves ligaments?
+= Sprain
+- Strain
+- Fracture
+- Contusion
+: Sprain is ligament. Strain is muscle or tendon.
+
+tx2 Which bones and joints do you immobilize for a forearm fracture?
+= The forearm, wrist and elbow
+- Only the forearm
+- The forearm and wrist
+- The forearm, elbow and shoulder
+: For a bone injury, include the joint above and the joint below.
+
+tx3 A patient in shock has an unstable pelvis. What should you do?
+= Apply a pelvic binder and transport
+- Rock the pelvis to confirm the injury
+- Log roll him several times
+- Apply a traction splint
+: Movement restarts bleeding. The binder reduces the space that blood can fill.
+
+sa3 A patient has a tight, swollen lower leg after a crush injury. The pain is severe and gets worse when you move his toes. What do you suspect?
+= Compartment syndrome
+- Deep vein thrombosis
+- Sprain
+- Superficial bruise
+: Pain out of proportion and with stretching are the early signs. The pulse may still be present.
+
+tx2 Put the splinting steps in order.
++ Stabilize the limb by hand
++ Check distal pulse, movement and sensation
++ Apply the splint
++ Recheck distal pulse, movement and sensation
+: If the second check is worse, loosen the splint.
+
+tx2 A bone end is sticking out of a woman's lower leg. How do you treat it?
+= Cover it with a sterile dressing and splint
+- Rinse it and push it back under the skin
+- Rinse it with alcohol
+- Apply a traction splint
+: Control bleeding, protect the bone and tell the hospital if it slips back in.
+
+@environ
+
+tx2 A runner collapses in the heat. He is confused with a temperature of 106 F. What is the best treatment?
+= Immersion in cold water
+- Cool drinks with electrolytes
+- Rest in the shade
+- Warm blankets
+: Altered mental status and high temperature mean heat stroke. Cool first, then transport.
+
+pa2 What separates heat stroke from heat exhaustion?
+= Altered mental status
+- Heavy sweating
+- Nausea
+- Painful muscle cramps
+: Do not rely on dry skin. Exertional heat stroke is often sweaty.
+
+pa2 A lost hiker is no longer shivering and is confused in freezing weather. What does this mean?
+= Severe hypothermia
+- Improvement
+- Mild hypothermia
+- Frostbite only
+: Shivering stops when the body runs out of energy and drops below about 90 F.
+
+tx2 Where should you place heat packs on a hypothermic patient?
+= Neck, armpits and groin
+- Hands and feet
+- Knees and elbows
+- Directly on bare skin of the legs
+: Warm the core first. Wrap the packs so they do not burn the skin.
+
+tx2 How do you treat a frostbitten foot when it might refreeze?
+= Protect it with loose dry dressings and do not rewarm it
+- Rub it with snow
+- Place it in hot water and then walk him to the road
+- Have the patient walk on it
+: Thawing and refreezing does more harm than staying frozen.
+
+tx2 How should you treat a rattlesnake bite on the leg?
+= Keep the patient calm and the leg still at heart level
+- Cut the bite and suck out the venom
+- Apply a tourniquet
+- Pack the leg in ice and raise it above the heart
+: Remove rings and tight items, mark the swelling and transport.
+
+pa3 Four golfers were struck by lightning. Which one do you treat first?
+= The one with no pulse or breathing
+- The one with burns on the feet
+- The one who is confused
+- The one with a broken arm
+: Lightning reverses the usual triage rule, because these arrests often respond to quick CPR.
+
+pa3 A scuba diver surfaced quickly and passed out within two minutes. What do you suspect?
+= Air embolism
+- The bends
+- Drowning only
+- Ear injury
+: Symptoms within minutes point to air embolism. The bends usually takes hours.
+
+pa2 A climber at 13,000 feet is stumbling and confused. What is the most important treatment?
+= Descend
+- Rest at the same altitude
+- Drink water
+- Take aspirin
+: Loss of coordination suggests brain swelling. Going down is the cure.
+
+tx2 A drowning victim is awake and coughing after a rescue. He says he is fine. What should you do?
+= Transport him for evaluation
+- Release him to his family
+- Give abdominal thrusts
+- Have him rest for 30 minutes and then leave
+: Breathing can get worse over the next several hours.
+
+pa2 Match each way of losing heat to its example.
+[Conduction] Lying on cold ground
+[Convection] Standing in a strong wind
+[Evaporation] Wearing wet clothes
+[Radiation] An uncovered head in still cold air
+: Wet clothes also conduct heat away much faster than dry ones, so take them off first.
+
+tx3 Which TWO are right for a patient with severe hypothermia?
+= Handle him gently
+= Remove wet clothing
+- Rub the arms and legs
+- Have him walk to warm up
+- Give him a hot drink while he is confused
+: Rough handling can trigger ventricular fibrillation.

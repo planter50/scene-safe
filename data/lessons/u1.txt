@@ -1,0 +1,308 @@
+# ems | EMS systems and your role
+> Where an EMT fits, who you answer to, and what it takes to get certified.
+## The four levels
+EMS clinicians come in four national levels. Each builds on the one below it.
+| Level | What it adds |
+| EMR (Emergency Medical Responder) | Immediate lifesaving care with minimal equipment until more help arrives: CPR, AED, bleeding control |
+| EMT (Emergency Medical Technician) | Basic care and transport: oxygen, BVM, CPAP, splinting, childbirth, a short list of medications |
+| AEMT (Advanced EMT) | IV and IO access, supraglottic airways, more medications |
+| Paramedic | Advanced assessment, intubation, ECG interpretation, a wide drug list |
+**BLS** (basic life support) is EMR and EMT care. **ALS** (advanced life support) is AEMT and paramedic care. Knowing when to call for ALS is one of the most important decisions an EMT makes.
+## Three words that sound alike
+[cards]
+Certification :: Proof that you met a standard, such as passing the NREMT exam. It shows you know the material. It does not by itself let you work.
+Licensure :: Legal permission from a **state** to practice. The state sets your scope of practice.
+Credentialing :: Permission from a local **medical director** to practice in that system. This is the last gate before you touch a patient.
+Scope of practice :: What you are **allowed** to do, set by the state.
+Standard of care :: How a reasonable EMT with similar training would act in the same situation. It is how your care gets judged.
+## Medical direction
+Every EMT works under a physician **medical director**. Their authority reaches you in two ways.
+- **Online (direct) medical control:** you speak with a physician by phone or radio, in real time.
+- **Offline (indirect) medical control:** written protocols and standing orders, training and chart review.
+If an order seems wrong or unclear, repeat it back, question it, and do not carry out an order you believe will harm the patient or that is outside your scope.
+~ In CLS, your authority comes from the unit's medical personnel and doctrine. As an EMT it comes from a state license plus a physician medical director. CLS skills that are outside the EMT scope, such as needle chest decompression, are **off limits** as a civilian EMT unless your state and medical director specifically allow them.
+## Quality improvement and safety
+**CQI** (continuous quality improvement) is an ongoing review of calls to find and fix problems in the system. It is not meant as punishment. Report your own errors promptly: tell the hospital, tell your supervisor or medical control, and document what happened.
+**Evidence-based medicine** means care changes as research improves. Expect protocols to change through your career.
+?q You have passed the NREMT exam. What else do you need before you can legally work as an EMT?
+= A state license or state certification
+* Nothing, NREMT certification is a license to practice
+* A letter from the nearest emergency department
+* A year of supervised ride time
+: The NREMT certifies that you met a national standard. Only a state can grant legal permission to practice, and your medical director then credentials you locally.
+## The road to certification
+1. Complete a **state-approved EMT course**. The NREMT requires this, and your program director has to verify it.
+2. Hold a current **BLS CPR** credential for healthcare providers.
+3. Pass the **skills exam** your state approves.
+4. Pass the **NREMT cognitive exam**, the computer-based test this site prepares you for.
+5. Apply for a **state license**.
+!! No website or book replaces the course. You cannot sit for the NREMT EMT exam without completing a state-approved course, and hands-on skills have to be learned with an instructor.
+
+# safety | Staying safe, well and uninjured
+> A hurt EMT cannot help anyone. This is the first priority on every call and on many exam questions.
+## Standard precautions
+Treat every patient's blood and body fluids as if they were infectious. That is what **standard precautions** means. Match your PPE to the task.
+| Situation | Minimum PPE |
+| Any patient contact | Gloves |
+| Suctioning, spurting blood, childbirth | Gloves, eye protection, mask, gown |
+| Coughing patient, possible flu or meningitis (droplet) | Gloves, surgical mask, eye protection. Mask the patient too |
+| Possible tuberculosis, measles, chickenpox (airborne) | Fit-tested **N95** or better, gloves. Surgical mask on the patient |
+**Handwashing** is the single most effective way to stop the spread of infection. Wash with soap and water for at least 20 seconds. Alcohol gel does not kill *C. difficile* spores, so use soap and water after contact with diarrhea.
+[sort] Match each disease to its main route of spread
+Bloodborne: Hepatitis B | Hepatitis C | HIV
+Droplet: Influenza | Bacterial meningitis | Pertussis
+Airborne: Tuberculosis | Measles
+: Hepatitis B is the bloodborne disease with a vaccine. Tuberculosis and measles hang in the air, which is why they call for an N95.
+## If you are exposed
+1. Hand off patient care if you can do it safely.
+2. Wash the area with soap and water. Flush eyes or mucous membranes with water for about 20 minutes.
+3. Report to your **designated infection control officer** right away.
+4. Get medical evaluation and follow-up.
+5. Document the exposure.
+Never recap needles. Put sharps straight into a sharps container.
+## Cleaning levels
+- **Cleaning** removes visible dirt.
+- **Disinfection** kills most germs on surfaces, such as the stretcher after each call.
+- **Sterilization** kills everything, including spores.
+## Lifting and moving
+Your back is your career. Use your legs, keep your back straight and locked, keep the weight close, and do not twist.
+[cards]
+Power lift :: Feet shoulder width apart, back locked, lift with the legs. The safest way to lift.
+Power grip :: Palms up, hands about 10 inches apart, all fingers wrapped around the handle.
+Emergency move :: Used when there is immediate danger such as fire, or when you cannot reach a patient who needs lifesaving care. Drag along the **long axis** of the body.
+Urgent move :: Used when the patient has a life threat or the scene is about to get worse. Example: rapid extrication from a car.
+Non-urgent move :: Everything is stable. Take your time and choose the right device.
+Stair chair :: For a patient who can sit up and has no spinal concern, going up or down stairs.
+Carry or push when you can, instead of pulling. Move feet first down stairs and head first up stairs. Call for more help when the weight is more than your team can handle.
+~ A CLS drag or carry is an **emergency move**. You accept the risk to the spine because staying put is worse. In civilian EMS you use one only when the danger is immediate. Otherwise you slow down and package the patient.
+## Stress
+- **Acute stress** comes on during or right after an event.
+- **Delayed stress**, including PTSD, shows up later, sometimes months later.
+- **Cumulative stress** builds up over many calls and leads to burnout.
+Warning signs include irritability, trouble sleeping, isolation, loss of interest and increased alcohol use. Sleep, exercise, time off, and talking with peers or a professional all help. Asking for help is a professional skill.
+?q You are assessing a patient with fever, night sweats, weight loss and bloody sputum. Which PPE matters most for you?
+= A fit-tested N95 respirator
+* A surgical mask
+* A face shield alone
+* A gown and double gloves
+: These are classic signs of tuberculosis, which is airborne. You wear the N95. The patient wears a surgical mask if they can tolerate it.
+
+# legal | Law, ethics and documentation
+> Consent, refusals, confidentiality and the report you write afterwards.
+## Consent
+[cards]
+Expressed consent :: The patient clearly says or shows that you may treat them.
+Informed consent :: The patient understands what you want to do, the risks, the benefits and the alternatives. Needed for expressed consent to be valid.
+Implied consent :: An unresponsive or incapacitated patient is assumed to want lifesaving care.
+Minor consent :: A parent or guardian consents. If none can be reached and it is an emergency, implied consent applies.
+Emancipated minor :: Someone under 18 treated legally as an adult, for example through marriage, military service or a court order. Rules vary by state.
+Involuntary consent :: Treatment authorized by law, such as a mental health hold or a person in custody, usually with police or a court involved.
+## Decision-making capacity
+An adult with capacity can refuse care, even care that would save their life. To have capacity they must be able to understand the information, appreciate the consequences, and communicate a choice. Alcohol, drugs, head injury, low blood sugar, low oxygen or a psychiatric crisis can take capacity away.
+For a refusal:
+1. Assess the patient and their capacity.
+2. Explain what you think is wrong and what could happen without care, including death if that is realistic.
+3. Try again to persuade them, and consider calling medical control.
+4. Tell them they can call back at any time.
+5. Document it all, and get a signature with a witness.
+## Ways to get in legal trouble
+[cards]
+Abandonment :: Ending care without the patient's consent, or without handing off to someone of **equal or higher** training.
+Negligence :: Needs all four parts: **duty** to act, **breach** of duty, **damages**, and **causation** linking the breach to the damages.
+Assault :: Making someone fear immediate harm. Touching is not needed.
+Battery :: Touching someone without consent.
+False imprisonment :: Holding or transporting someone against their will without legal authority.
+Libel :: Written false statement that damages a reputation.
+Slander :: Spoken false statement that damages a reputation.
+## Privacy
+**HIPAA** protects health information. You may share it for treatment, for billing, and where the law requires it. You may not share it with friends, on social media, or with bystanders.
+## Advance directives and death
+- A **DNR** order means no resuscitation if the heart or breathing stops. It does **not** mean do not treat. Give oxygen, comfort and other care.
+- A **POLST or MOLST** form is a medical order that spells out which treatments a seriously ill person wants.
+- If there is any doubt that a DNR is valid, **start resuscitation** and contact medical control.
+Do not start CPR when there are definitive signs of death: **decapitation**, **rigor mortis**, **dependent lividity** or **decomposition**.
+## Mandatory reporting
+You are generally required to report suspected abuse of children, older adults and dependent adults. State law usually adds other cases, such as gunshot wounds. Report what you saw and heard. You do not need proof.
+At a crime scene, make sure police have secured it, touch only what you need, cut around holes in clothing instead of through them, and remember what you moved.
+## The patient care report
+Write the PCR as objectively as possible. Put the patient's words in quotation marks. **If it is not written down, it did not happen.**
+- **Subjective** information is what the patient tells you: "My chest hurts."
+- **Objective** information is what you can see or measure: BP 150/90, pale skin.
+- **Pertinent negatives** are important findings that are absent: "Denies shortness of breath."
+- If you make an error on a paper report, draw **one line** through it, initial it, and write the correction. Never erase.
+?q A 45-year-old man with chest pain is alert, oriented and understands that he could die, but refuses transport. What should you do?
+= Explain the risks, try again to persuade him, consider medical control, and document the refusal
+* Transport him under implied consent
+* Restrain him because he may die
+* Leave immediately because he has refused
+: He has capacity, so he can refuse. Implied consent never overrides a capable adult's refusal. Your job is to make sure the refusal is informed and well documented.
+[sort] Subjective or objective?
+Subjective: "I feel dizzy" | Pain rated 7 out of 10 | Nausea reported by the patient
+Objective: Blood pressure 98/60 | Deformed left forearm | Vomit on the shirt
+: If the patient has to tell you, it is subjective. If you can see, hear, feel or measure it, it is objective.
+
+# comms | Communication and medical terms
+> Talking with patients, giving a clear report, and decoding the vocabulary.
+## Talking with patients
+- Introduce yourself, ask for their name, and use it.
+- Get to eye level. Standing over someone feels threatening.
+- Ask **open-ended** questions first ("What happened today?"), then **closed** ones ("Do you have asthma?").
+- Use plain words. Do not give false reassurance.
+- For a patient with hearing loss, face them and speak clearly at a normal pace. For a blind patient, describe everything before you do it.
+- Use a professional interpreter when you can. Family members can leave out or change details.
+## Radio basics
+Listen before you talk. Press the button and wait one second. Speak in plain English, keep it short, and do not use the patient's name. When medical control gives you an order, **repeat it back word for word**. This is closed-loop communication, and it prevents errors.
+## A report the hospital can use
+[order] Put a radio report in a standard order
+Unit identification and level of care
+Estimated time of arrival
+Patient age and sex
+Chief complaint
+Brief history of the present illness and relevant past history
+Vital signs and exam findings
+Treatment given and the patient's response
+: Lead with who you are and when you will arrive, then paint the picture: who, what, story, findings, treatment, response.
+At the hospital, give a verbal **transfer of care** report to someone of equal or higher training. Do not leave until it is done.
+**SBAR** is another handoff format: Situation, Background, Assessment, Recommendation.
+~ A 9-line MEDEVAC request gets the aircraft to the patient. The civilian radio report is closer to your **MIST** report: mechanism, injuries, signs, treatment. Same habit, new order.
+## Medical terms in pieces
+Most terms are a prefix, a root and a suffix. Learn the pieces and you can decode words you have never seen.
+| Piece | Meaning | Example |
+| brady- / tachy- | slow / fast | bradycardia, tachypnea |
+| hypo- / hyper- | low / high | hypoglycemia, hypertension |
+| a-, an- | without | apnea (no breathing) |
+| dys- | difficult, painful | dyspnea (hard to breathe) |
+| hemi- / para- | half / beside, or both legs in paraplegia | hemiparesis |
+| cardi- / pneum- / nephr- / hepat- | heart / lung, air / kidney / liver | pneumothorax |
+| -itis | inflammation | appendicitis |
+| -emia | blood condition | hypoxemia |
+| -algia | pain | myalgia |
+| -plegia / -paresis | paralysis / weakness | hemiplegia |
+| -uria | urine | hematuria (blood in urine) |
+## Direction words
+All of these assume the **anatomical position**: standing, facing you, palms forward. Right and left are always the **patient's** right and left.
+[cards]
+Anterior and posterior :: Front and back. Ventral and dorsal mean nearly the same.
+Superior and inferior :: Toward the head and toward the feet.
+Medial and lateral :: Toward the midline and away from the midline.
+Proximal and distal :: Closer to the trunk and farther from the trunk. The elbow is proximal to the wrist.
+Supine and prone :: On the back and face down.
+Fowler position :: Sitting up at 45 to 60 degrees. Often best for trouble breathing.
+Recovery position :: On the side, so the airway drains. For unresponsive patients who are breathing well with no spinal injury suspected.
+?q A wound is on the forearm, closer to the elbow than to the wrist. How do you describe it?
+= Proximal forearm
+* Distal forearm
+* Medial forearm
+* Superior wrist
+: Proximal means closer to the trunk. On the forearm, the end near the elbow is proximal.
+
+# anatomy | How the body works
+> The anatomy and physiology you need to understand why treatments work.
+## The one idea that explains most of EMS
+Every cell needs **oxygen** and **glucose**, and has to get rid of **carbon dioxide**. Breathing brings oxygen in, blood carries it, and the heart pushes the blood. When any link fails, cells switch from **aerobic** metabolism (with oxygen) to **anaerobic** metabolism (without), which makes little energy and a lot of acid. Everything you do as an EMT protects this chain.
+**Perfusion** is the delivery of enough oxygenated blood to the tissues. **Shock** is a failure of perfusion.
+## Airway and lungs
+[widget:airwaymap]
+[order] Follow a breath of air down to the lungs
+Nose or mouth
+Pharynx
+Larynx, past the epiglottis
+Trachea
+Bronchi
+Bronchioles
+Alveoli
+: Gas exchange happens only in the alveoli. Oxygen moves into the blood and carbon dioxide moves out.
+- **Inhalation is active.** The diaphragm contracts and moves down, the ribs lift, pressure in the chest drops and air flows in.
+- **Exhalation is normally passive.** A patient who has to work to breathe out has a problem.
+- **Ventilation** is moving air. **Oxygenation** is getting oxygen into the blood. **Respiration** is the gas exchange itself. A patient can fail at one and not the others.
+- **Tidal volume** is the air in one normal breath, about 500 mL in an adult. **Dead space**, about 150 mL, never reaches the alveoli. This is why fast, shallow breathing does not work.
+- The normal drive to breathe comes from rising **carbon dioxide**. Some patients with severe COPD rely more on low oxygen, called hypoxic drive.
+**Minute volume = respiratory rate x tidal volume.** If either one is too low, the patient needs ventilation help.
+## Heart and circulation
+[widget:heart]
+[order] Trace blood through the heart, starting from the body
+Vena cava
+Right atrium
+Right ventricle
+Pulmonary artery
+Lungs
+Pulmonary veins
+Left atrium
+Left ventricle
+Aorta
+: Right side to the lungs, left side to the body. The pulmonary artery is the odd one: an artery carrying oxygen-poor blood.
+- Electrical signals start at the **SA node**, pass through the **AV node**, then the bundle of His and Purkinje fibers.
+- The **coronary arteries** feed the heart muscle itself.
+- **Cardiac output = heart rate x stroke volume.** **Blood pressure** depends on the pump (heart), the fluid (blood) and the pipes (vessels).
+- **Systolic** pressure is when the ventricles squeeze. **Diastolic** is when they relax.
+- Blood parts: **red cells** carry oxygen, **white cells** fight infection, **platelets** clot, **plasma** is the fluid.
+- An average adult has about 5 to 6 liters of blood, roughly 70 mL per kg.
+| Central pulses | Peripheral pulses |
+| Carotid (neck), femoral (groin) | Radial (wrist), brachial (inner upper arm), posterior tibial (ankle), dorsalis pedis (foot) |
+## Nervous system
+- **Central:** brain and spinal cord. **Peripheral:** all the other nerves.
+- **Sympathetic** is fight or flight: fast heart, wide pupils, pale sweaty skin, wide airways. **Parasympathetic** is rest and digest: slow heart, small pupils, active gut.
+- **Cerebrum:** thinking, movement, speech. **Cerebellum:** balance and coordination. **Brainstem:** breathing, heart rate, consciousness.
+## Skeleton
+| Spine section | Bones |
+| Cervical (neck) | 7 |
+| Thoracic (attached to ribs) | 12 |
+| Lumbar (low back) | 5 |
+| Sacral (fused) | 5 |
+| Coccyx (fused) | 4 |
+That is 33 in total. The cervical and lumbar regions move the most and are injured most often. There are 12 pairs of ribs: 7 true, 3 false, 2 floating.
+## Abdomen by quadrant
+[widget:quadrants]
+[sort] Put each organ in its main quadrant
+Right upper: Liver | Gallbladder
+Left upper: Spleen | Most of the stomach
+Right lower: Appendix
+: **Solid organs** (liver, spleen, kidneys) bleed when injured. **Hollow organs** (stomach, intestines, bladder) spill their contents and cause infection and severe pain. The kidneys sit behind the abdominal cavity, in the **retroperitoneal** space.
+## Hormones and glucose
+The **pancreas** makes **insulin**, which lets glucose move from blood into cells, and **glucagon**, which raises blood glucose. The **adrenal glands** release epinephrine.
+?q A patient is breathing 40 times a minute with very shallow breaths. Why is he not getting enough oxygen?
+= Most of each breath only fills dead space and never reaches the alveoli
+* His respiratory rate is too low
+* Fast breathing always raises carbon dioxide in the alveoli
+* His left ventricle cannot pump that quickly
+: With shallow breaths, the air mostly moves in and out of the trachea and bronchi. Rate alone cannot make up for poor volume. He needs help with a BVM.
+
+# lifespan | Vital signs from birth to old age
+> Normal numbers change with age. You need to know what is normal before you can spot what is not.
+## Normal ranges
+Textbooks differ slightly. These are typical teaching ranges.
+| Age | Heart rate | Breaths per minute | Systolic BP |
+| Newborn (birth to 1 month) | 100 to 180 | 30 to 60 | 50 to 70 |
+| Infant (1 month to 1 year) | 100 to 160 | 25 to 50 | 70 to 95 |
+| Toddler (1 to 3) | 90 to 150 | 20 to 30 | 80 to 100 |
+| Preschool (3 to 6) | 80 to 140 | 20 to 25 | 80 to 100 |
+| School age (6 to 12) | 70 to 120 | 15 to 20 | 80 to 110 |
+| Adolescent (12 to 18) | 60 to 100 | 12 to 20 | 100 to 120 |
+| Adult | 60 to 100 | 12 to 20 | 90 to 140 |
+! Younger patients breathe faster, have faster hearts and have lower blood pressures. With age, those trends reverse.
+## The one formula to memorize
+For children 1 to 10, the **lowest acceptable systolic** blood pressure is **70 + (2 x age in years)**. A 4-year-old should be at least 78. Below that is hypotension, a late and dangerous sign.
+[widget:pedsbp]
+## Stages worth knowing
+[cards]
+Infant (to 1 year) :: Breathes mostly through the nose for the first months. Head is a quarter of body length. **Fontanelles** are soft spots: sunken suggests dehydration, bulging suggests pressure in the skull. Stranger anxiety starts around 6 to 9 months.
+Toddler (1 to 3) :: Fears separation and strangers. Assess on a parent's lap, from toe to head.
+Preschool (3 to 6) :: Magical and literal thinking. May believe the illness is a punishment. Use simple words.
+School age (6 to 12) :: Can help tell the story. Explain things honestly and offer simple choices.
+Adolescent (12 to 18) :: Values privacy and body image. Interview away from parents when appropriate.
+Older adult (65 and up) :: Stiffer vessels, less lung reserve, weaker temperature control, more medications and often muted symptoms.
+## Taking accurate vitals
+[widget:pulses]
+- **Pulse:** radial in a responsive adult, carotid in an unresponsive one, **brachial in infants**. Note rate, rhythm and quality.
+- **Respirations:** count without telling the patient, or they will change how they breathe. Note rate, rhythm, depth and effort.
+- **Blood pressure:** the cuff should cover about two thirds of the upper arm. A cuff that is **too small reads falsely high**. One that is too large reads falsely low.
+- **Skin:** color, temperature, condition. In children under 6, **capillary refill** should be 2 seconds or less.
+- **Pupils:** PERRL means pupils equal, round, reactive to light.
+- **SpO2:** 94% or higher is normal. It can be wrong with cold hands, nail polish, poor perfusion or **carbon monoxide poisoning**.
+Recheck vitals every **5 minutes** if unstable and every **15 minutes** if stable.
+?q A 5-year-old has a systolic pressure of 74 after a fall. What does this mean?
+= He is hypotensive, a late sign of shock
+* It is normal for his age
+* It is slightly high for his age
+* The cuff must be too small
+: The minimum is 70 + (2 x 5) = 80. Children hold their pressure until they are about to crash, so this is an emergency.

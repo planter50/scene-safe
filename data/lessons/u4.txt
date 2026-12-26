@@ -1,0 +1,395 @@
+# pharm | Medications an EMT gives
+> A short list you need to know cold. Local protocol always has the final word.
+## Before you give anything
+[order] Give a medication safely
+Get the order, by protocol or from medical control
+Ask about allergies and current medications
+Check the drug, dose, expiration date and clarity
+Confirm the rights with your partner
+Give the medication
+Reassess the patient and document the time and effect
+: Cross-checking out loud with a partner catches most errors.
+**The rights:** right patient, right drug, right dose, right route, right time, right documentation. Many programs add right reason and right response.
+## Vocabulary
+[cards]
+Indication :: The reason to give it.
+Contraindication :: A reason **not** to give it.
+Side effect :: An expected effect other than the one you want.
+Generic name :: The official name, such as naloxone. The exam mostly uses generic names.
+Trade name :: The brand name, such as Narcan.
+Enteral :: Through the gut, such as a pill. Slow.
+Parenteral :: Any other route, such as injection, spray or inhaled. Usually faster.
+Sublingual (SL) :: Under the tongue.
+Intranasal (IN) :: Sprayed into the nose, half in each nostril.
+Intramuscular (IM) :: Into the muscle, such as the outer thigh.
+## The core list
+| Drug | Give it for | Usual dose | Do not give if |
+| **Oxygen** | Hypoxia, respiratory distress, shock | By device, aim for SpO2 94% or above | No absolute contraindication in an emergency. Keep it away from flames |
+| **Aspirin** | Suspected heart attack | **162 to 324 mg chewed** | Allergy, active bleeding, recent bleeding ulcer |
+| **Nitroglycerin** (patient's own) | Chest pain suspected to be cardiac | **0.4 mg SL**, every 5 minutes, up to 3 doses | Systolic **under 100**, erectile dysfunction drug in the last **24 to 48 hours**, head injury |
+| **Oral glucose** | Low blood sugar, awake and able to swallow | One tube, about 15 g | Cannot swallow or protect the airway |
+| **Epinephrine auto-injector** | Anaphylaxis | Adult **0.3 mg**, child **0.15 mg**, IM in the outer thigh | None in true anaphylaxis |
+| **Albuterol** (inhaler or nebulizer) | Wheezing from asthma, COPD, allergic reaction | Inhaler: 1 to 2 puffs or as prescribed. Nebulizer: 2.5 mg | Allergy. Use caution with a very fast heart rate |
+| **Naloxone** | Opioid overdose with poor breathing | **2 to 4 mg IN**, may repeat in 2 to 3 minutes | Allergy. May cause withdrawal, vomiting, agitation |
+| **Activated charcoal** (some systems) | Certain recent swallowed poisons | 1 g per kg | Reduced alertness, acids, alkalis, petroleum products |
+| **Acetaminophen, ibuprofen** (many systems) | Pain or fever | Per protocol | Allergy. No ibuprofen with bleeding risk or kidney disease |
+!! Your state and medical director set the exact doses and which of these you may carry. Learn these for the exam and your local protocol for the street.
+## How they work, in one line each
+- **Nitroglycerin** opens blood vessels, which lowers the heart's workload **and** blood pressure. Recheck pressure after **every** dose. Expect a headache.
+- **Aspirin** keeps platelets from sticking, so the clot stops growing.
+- **Epinephrine** tightens vessels and opens airways. Expect a fast pulse, shaking and anxiety.
+- **Albuterol** relaxes the muscle around the bronchioles. Expect a fast pulse and shaking.
+- **Naloxone** knocks opioids off their receptors. It can wear off before the opioid does.
+## Epinephrine auto-injector steps
+[order] Use an epinephrine auto-injector
+Remove the safety cap
+Place the tip against the outer middle thigh
+Push firmly until it clicks
+Hold in place for as long as the maker directs
+Remove it and rub the area
+Dispose of it in a sharps container
+: It can go through clothing. The hold is about 3 seconds for current devices and up to 10 for older ones.
+[widget:medcheck]
+?q A 62-year-old with chest pain has his own nitroglycerin. BP is 92/60. What should you do about the nitroglycerin?
+= Withhold it because his systolic pressure is too low
+* Give one tablet and recheck in 5 minutes
+* Give half a tablet
+* Have him swallow the tablet instead
+: Nitroglycerin lowers blood pressure. With a systolic under 100, it could drop him into shock.
+
+# resp | Respiratory emergencies
+> Distress is working hard to breathe. Failure is losing. Your job is to tell them apart quickly.
+## Distress or failure?
+[sort] Sort the findings
+Respiratory distress: Speaking in short phrases | Tripod position | Fast breathing with good air movement
+Respiratory failure: Sleepy and confused | Slow or shallow breathing | Breath sounds almost gone | Cyanosis that oxygen does not fix
+: Distress gets oxygen, position and medication. Failure gets a **BVM**. A tired patient who becomes calm and quiet is getting worse, not better.
+## The conditions
+[cards]
+Asthma :: Spasm, swelling and mucus in the bronchioles. **Wheezing**, tight chest. Triggered by allergens, exercise, cold. Help with albuterol. **A silent chest is an emergency.**
+COPD: chronic bronchitis :: Long-term productive cough, excess mucus, rhonchi.
+COPD: emphysema :: Destroyed alveoli, air trapping. Thin, barrel chest, pursed-lip breathing.
+Pulmonary edema (heart failure) :: Fluid in the alveoli. **Crackles**, pink frothy sputum, worse lying flat, swollen legs. Sit upright, CPAP.
+Pneumonia :: Fever, productive cough, crackles or rhonchi in one area, sharp chest pain.
+Pulmonary embolism :: A clot in the lung artery. **Sudden** shortness of breath and sharp chest pain with **clear lungs**. Risks: recent surgery, long travel, birth control pills, leg clot.
+Spontaneous pneumothorax :: Sudden sharp pain and shortness of breath, often a tall thin young man or a COPD patient. **Reduced sounds on one side.**
+Croup :: Viral, ages 6 months to 3 years. **Barking cough**, stridor, worse at night. Cool humid air helps.
+Epiglottitis :: Bacterial. High fever, **drooling**, tripod, quiet. Keep calm and **do not look in the mouth**.
+Bronchiolitis (RSV) :: Infants under 2, winter. Wheezing, runny nose, poor feeding.
+Hyperventilation syndrome :: Fast deep breathing with tingling lips and hands. Coach slow breathing. **Never use a paper bag**, and rule out serious causes first.
+[sort] What do you hear?
+Wheezing: Asthma | Anaphylaxis
+Crackles: Heart failure
+Stridor: Croup | Swallowed toy stuck in the throat
+Absent on one side: Pneumothorax
+Clear: Pulmonary embolism
+: Severe breathing trouble with clear lungs should make you think of a pulmonary embolism.
+## General treatment
+1. Position of comfort, usually sitting up.
+2. Oxygen, titrated to 94% or above.
+3. BVM if breathing is inadequate.
+4. CPAP for the right patient.
+5. Assist with an inhaler or give a nebulizer as protocol allows.
+6. Keep the patient calm and transport.
+## Helping with an inhaler
+[order] Assist with a metered-dose inhaler
+Check that it is the patient's own and not expired
+Shake the inhaler
+Have the patient breathe out fully
+Press while they breathe in slowly
+Have them hold their breath as long as comfortable
+Reassess breathing and lung sounds
+: A spacer makes it work better, because less medicine lands in the mouth.
+?q A child has had an asthma attack for an hour. She was wheezing loudly. Now she is drowsy, and you hear almost nothing in her lungs. What does this mean?
+= She is in respiratory failure and needs ventilation
+* The attack is resolving
+* She needs another puff from her inhaler and observation
+* She has fallen asleep because it is late
+: No wheezing with drowsiness means she is moving too little air to make a sound. Ventilate with a BVM.
+
+# cardiac | Cardiac emergencies
+> Chest pain, heart failure and the patients who do not read the textbook.
+## Acute coronary syndrome
+Fatty plaque narrows the coronary arteries (**atherosclerosis**). When the heart needs more oxygen than it gets, tissue suffers (**ischemia**). If blood flow stops completely, it dies (**infarction**).
+| | Stable angina | Heart attack (AMI) |
+| Onset | With exertion or stress | Any time, even at rest |
+| Length | 3 to 15 minutes | More than 15 minutes, does not go away |
+| Relief | Rest or nitroglycerin | Little or no relief |
+| Damage | None permanent | Heart muscle dies |
+**Unstable angina** comes at rest or is getting more frequent. In the field, treat it as a heart attack.
+**Classic signs:** pressure or squeezing in the chest, spreading to the left arm, jaw or back, sweating, nausea, shortness of breath, a feeling of doom.
+**Atypical presentations** are common in **women, older adults and people with diabetes:** fatigue, upper belly pain, shortness of breath, weakness, no pain at all.
+[order] Treat a patient with suspected heart attack, BP 142/88
+Keep the patient at rest in a position of comfort
+Check SpO2 and give oxygen only if it is low or there is distress
+Give aspirin if no contraindications
+Acquire and transmit a 12-lead ECG if equipped
+Assist with the patient's own nitroglycerin
+Recheck blood pressure and pain
+Transport to a hospital that can do cardiac catheterization
+: Systems vary in the exact order, but aspirin and an early 12-lead come fast. Never let the patient walk to the ambulance.
+!! Before nitroglycerin, ask everyone, regardless of sex, about drugs such as sildenafil (Viagra), vardenafil or tadalafil (Cialis). They are also prescribed for pulmonary hypertension.
+## Heart failure
+The pump cannot keep up and fluid backs up.
+- **Left-sided** backs up into the **lungs**: crackles, pink froth, worse lying down, waking at night short of breath.
+- **Right-sided** backs up into the **body**: swollen ankles, JVD, enlarged liver. The most common cause is left-sided failure.
+Treatment: sit upright with legs down, oxygen, **CPAP**, assist with nitroglycerin if pressure allows.
+## Other emergencies
+[cards]
+Cardiogenic shock :: The heart is too damaged to pump. Low pressure, crackles, pale and sweaty. Oxygen, rapid transport, no nitroglycerin.
+Aortic aneurysm or dissection :: Sudden **tearing or ripping** pain, often to the back between the shoulder blades. Different pressures in each arm. Do not delay transport.
+Hypertensive emergency :: Usually systolic over 180 with symptoms: severe headache, ringing ears, nosebleed, confusion. Head up, transport.
+Cardiac tamponade :: Blood around the heart. **Beck's triad:** low pressure, JVD, muffled heart sounds.
+Implanted defibrillator (ICD) :: Shocks the patient by itself. Treat normally and place AED pads away from it.
+LVAD :: A pump that assists the left ventricle. The patient may have **no palpable pulse**. Look at mental state and skin, call the LVAD coordinator, bring the spare batteries.
+## ECG basics for an EMT
+You acquire and transmit, you do not diagnose. The **P wave** is the atria firing, the **QRS** is the ventricles firing, and the **T wave** is the ventricles resetting. Good skin prep and a still patient give a clean tracing.
+?q A 71-year-old woman with diabetes has felt weak, nauseated and short of breath for two hours. She has no chest pain. What should you suspect?
+= A heart attack
+* Influenza
+* A panic attack
+* Indigestion
+: Older women with diabetes often have heart attacks without chest pain. Treat the possibility.
+
+# neuro | Stroke, seizure and altered mental status
+> Time is brain. Note the clock before anything else.
+## Stroke
+- **Ischemic** stroke (about 87%): a clot blocks an artery. Clot-dissolving drugs work only within a short window, usually up to **4.5 hours**. Clot removal can be done later in some patients.
+- **Hemorrhagic** stroke: a vessel bursts. Sudden, **"worst headache of my life"**, high pressure, rapid decline.
+- **TIA:** stroke symptoms that go away on their own. It is a warning. Transport.
+**BE-FAST:** **B**alance, **E**yes, **F**ace droop, **A**rm drift, **S**peech, **T**ime.
+The **Cincinnati** scale uses face, arm and speech. One abnormal finding gives about a 72% chance of stroke.
+[widget:stroke]
+The most important question is **"When was the patient last known well?"** If they woke up with symptoms, the time is when they went to bed.
+[order] Care for a suspected stroke
+Protect the airway and breathing
+Do a stroke scale and find the last known well time
+Check blood glucose
+Notify the stroke center early
+Transport with the head positioned per protocol
+: Always check glucose, because **low blood sugar can look exactly like a stroke**. Give nothing by mouth and no aspirin.
+A left-brain stroke affects the **right** side of the body, and often speech.
+## Seizures
+[cards]
+Generalized tonic-clonic :: The whole body stiffens, then jerks. The patient is unresponsive and may lose bladder control.
+Absence :: Brief staring, usually a child.
+Focal :: One part of the body, or a change in awareness.
+Status epilepticus :: A seizure lasting **more than 5 minutes**, or repeated seizures without waking between them. Life threatening. Call ALS.
+Postictal state :: After the seizure: confused, tired, sometimes combative. Slowly improves over 5 to 30 minutes.
+Febrile seizure :: Ages 6 months to 5 years with a rapid fever. Usually short and harmless, but transport.
+**During:** move objects away, protect the head, do not restrain, **put nothing in the mouth**. **After:** suction, side position, oxygen, BVM if needed, check glucose, look for injuries.
+## Altered mental status: AEIOU-TIPS
+[cards]
+A :: Alcohol, acidosis
+E :: Epilepsy, electrolytes, environment
+I :: Insulin (sugar high or low)
+O :: Opiates, overdose, lack of oxygen
+U :: Uremia (kidney failure)
+T :: Trauma, temperature
+I (second) :: Infection
+P :: Poisoning, psychiatric
+S :: Stroke, shock, seizure, syncope
+**Every** altered patient gets an airway check and a **glucose check**.
+**Syncope** (fainting) is a brief loss of consciousness from low blood flow to the brain, with a quick recovery. A slow recovery suggests a seizure.
+?q A woman found confused with right-sided weakness was last seen normal by her husband at 10 pm. He found her at 6 am. What onset time do you report?
+= Last known well at 10 pm
+* Onset at 6 am
+* Onset unknown, with no time given
+* Onset at 2 am, the midpoint
+: Always report the last known well time. The hospital uses it to decide whether treatment is safe.
+
+# endo | Diabetes and blood disorders
+> Sugar is fuel. Too little kills quickly, too much kills slowly.
+## How it works
+**Insulin** moves glucose from blood into cells. In **type 1** diabetes the body makes little or none, so patients need insulin. In **type 2** the body resists insulin. It is treated with diet, pills and sometimes insulin.
+Normal blood glucose is about **70 to 120 mg/dL**. Many protocols treat when it is under 60 or 70 **with symptoms**.
+## Low or high?
+| | Hypoglycemia | Hyperglycemia and DKA |
+| Glucose | Under 60 to 70 | Often over 300 |
+| Onset | **Minutes** | **Hours to days** |
+| Skin | **Pale, cool, sweaty** | **Warm, dry** |
+| Breathing | Normal or shallow | **Deep and fast (Kussmaul)** in DKA |
+| Breath odor | Normal | **Fruity** (acetone) in DKA |
+| Thirst and urine | Normal | Very thirsty, urinates a lot |
+| Mental state | Irritable, confused, seizure, coma | Slow change to drowsy |
+| Usual cause | Took insulin and skipped a meal, or exercised hard | Missed insulin, infection |
+[sort] Which one is it?
+Hypoglycemia: Sweaty and combative | Took insulin but did not eat | Sudden onset
+Hyperglycemia: Fruity breath | Deep rapid breathing | Very thirsty for two days | Warm dry skin
+: If you cannot test glucose and the patient can swallow, giving sugar is safe. It helps low sugar and does little harm in high sugar.
+**DKA** mostly affects type 1. **HHNS** mostly affects older type 2 patients: extremely high glucose and dehydration without the fruity breath or Kussmaul breathing.
+## Treating low sugar
+[order] Treat an awake diabetic with a glucose of 48
+Confirm the patient can swallow and protect the airway
+Give oral glucose between the cheek and gum
+Recheck mental status and glucose
+Give a longer-lasting snack if they improve
+: Unresponsive or cannot swallow? **Nothing by mouth.** Protect the airway, call ALS for IV glucose or glucagon and transport.
+## Blood disorders
+[cards]
+Sickle cell disease :: Red cells take a crescent shape and block small vessels. **Severe pain** crises, chest syndrome, stroke, infection risk. Give oxygen if hypoxic, keep warm, take the pain seriously.
+Hemophilia :: Missing clotting factor. Small injuries bleed for a long time, often into joints. Any head injury is serious.
+Deep vein thrombosis (DVT) :: Clot in a leg vein. Swollen, warm, painful calf. Can travel to the lung as a pulmonary embolism.
+Blood thinners :: Warfarin, apixaban, rivaroxaban, clopidogrel. **Any head injury needs transport.**
+?q A diabetic is unresponsive with snoring breaths and a glucose of 32. What do you do about the glucose?
+= Open and manage the airway, and request ALS
+* Place oral glucose under the tongue
+* Pour orange juice slowly into the mouth
+* Wait for the patient to wake up
+: Anything in the mouth of an unresponsive patient can end up in the lungs.
+
+# allergy | Allergic reactions and anaphylaxis
+> One drug fixes this, and delay is what kills.
+## Reaction or anaphylaxis?
+An allergic reaction is an exaggerated immune response to an **allergen**: foods, stings, medications, latex. The body releases **histamine** and other chemicals. Vessels widen and leak, airways tighten.
+| Mild reaction | Anaphylaxis |
+| Hives, itching, in one area | Hives **plus** trouble breathing, or low pressure, or persistent vomiting |
+| Normal breathing | Wheezing, **stridor**, hoarse voice, tight throat |
+| Normal pressure | Shock |
+| Alert | Anxious, then sleepy |
+Think of anaphylaxis when **two or more body systems** are involved after a likely exposure: skin, breathing, circulation, gut. About one in ten patients never gets hives.
+[sort] Mild reaction or anaphylaxis?
+Mild local reaction: Itchy hives on one arm, breathing normally | Swelling around a sting site only
+Anaphylaxis: Hives with wheezing | Lip and tongue swelling with a hoarse voice | Vomiting and BP 80/50 after eating shrimp
+: Voice change and stridor mean the airway is closing. Do not wait for the blood pressure to fall.
+## Treatment
+[order] Treat a patient in anaphylaxis
+Remove the trigger if you can
+Give epinephrine IM in the outer thigh
+Give high-flow oxygen and support ventilation
+Lay the patient flat if breathing allows
+Transport and call for ALS
+Consider a second epinephrine dose after 5 to 15 minutes if there is no improvement
+: Epinephrine comes first. Antihistamines such as diphenhydramine treat itching and do not save lives.
+| Patient | Auto-injector dose |
+| Adult or child about 30 kg (66 lb) and over | 0.3 mg |
+| Child about 15 to 30 kg (33 to 66 lb) | 0.15 mg |
+**All** patients who get epinephrine go to the hospital. Symptoms can come back hours later, called a **biphasic reaction**.
+**Bee stinger:** get it out quickly. Scraping with a card is the usual method, and speed matters more than technique.
+?q A 30-year-old has hives, wheezing and BP 84/50 after a bee sting. What is the most important treatment?
+= Epinephrine 0.3 mg IM
+* Albuterol by nebulizer
+* Oral diphenhydramine
+* A cold pack on the sting
+: Epinephrine treats the airway and the blood pressure at the same time. Albuterol can help the wheezing afterwards.
+
+# abd | Abdominal, kidney and gynecologic emergencies
+> You do not need to name the diagnosis. You need to know who is sick.
+## Types of pain
+[cards]
+Visceral :: Dull, crampy, hard to locate. From hollow organs being stretched.
+Parietal :: Sharp, constant, in one place. From an irritated lining. The patient lies very still with knees up.
+Referred :: Felt somewhere else. Gallbladder to the right shoulder, spleen to the left shoulder (**Kehr's sign**).
+Tearing :: Suggests the aorta.
+**Peritonitis** is inflammation of the abdominal lining: a rigid belly, pain with movement, fever.
+## Common causes
+[sort] Where does it usually hurt?
+Right upper: Gallbladder inflammation, often after fatty food
+Right lower: Appendicitis, often starting near the navel
+Left lower: Diverticulitis
+Upper middle through to the back: Pancreatitis
+Flank to groin: Kidney stone
+: Location is a clue, not proof. Any of these can be something else.
+- **GI bleeding:** vomiting blood (**hematemesis**), coffee-ground vomit, black tarry stool (**melena**), bright red stool (**hematochezia**). Watch for shock.
+- **Esophageal varices:** swollen veins in liver disease. Massive bleeding. Airway and suction first.
+- **Abdominal aortic aneurysm (AAA):** older man, sudden back or flank pain, maybe a **pulsating mass**. Do not press on it. Transport quickly.
+- **Bowel obstruction:** cramping, swelling, vomiting, no stool.
+## Kidneys and dialysis
+Kidney failure lets fluid, waste and **potassium** build up. A missed dialysis session can cause fluid in the lungs, weakness and a dangerous heart rhythm.
+!! Never take a blood pressure on the arm with a dialysis fistula or shunt. If it bleeds, press directly and firmly.
+## Gynecologic
+- Any woman of childbearing age with belly pain might be pregnant. **Ectopic pregnancy** (a pregnancy outside the uterus) causes sudden one-sided lower pain, a missed period, spotting and shock, usually at 6 to 8 weeks.
+- **PID** is infection of the reproductive organs: lower pain, fever, discharge, and a shuffling walk.
+- **Sexual assault:** treat injuries, protect privacy, offer an EMT of the patient's preferred gender. Discourage washing, changing clothes, or using the toilet, to keep evidence. Do not examine the genitals unless there is life-threatening bleeding.
+## Treatment for abdominal pain
+Position of comfort (often knees bent), oxygen if needed, **nothing by mouth**, watch for vomiting, treat for shock, transport gently. Palpate the painful quadrant **last**.
+?q A 24-year-old woman has sudden sharp left lower abdominal pain, and her last period was 7 weeks ago. BP 88/60, pulse 128. What do you suspect?
+= Ruptured ectopic pregnancy
+* Appendicitis
+* Kidney stone
+* Menstrual cramps
+: Pain, a missed period and shock mean ectopic pregnancy until proven otherwise. Treat for shock and go.
+
+# tox | Poisoning, overdose and substance use
+> Protect yourself, support breathing, and bring the container.
+## Four ways in
+[sort] How did the poison get in?
+Swallowed: Pills | Household cleaner drunk by a toddler
+Inhaled: Carbon monoxide | Chlorine gas
+Injected: Heroin by needle | Bee sting
+Absorbed: Pesticide on the skin | Poison ivy
+: Ask what, how much, when, how, and what has been done so far. Bring the container.
+**Poison Control: 1-800-222-1222**, any time, anywhere in the US. Follow your protocol about calling them or medical control.
+## Toxidromes
+A toxidrome is a pattern of signs that points to a class of drug.
+| Class | Mental state | Pupils | Breathing and vitals | Treatment |
+| **Opioids** (heroin, fentanyl, oxycodone) | Sleepy, unresponsive | **Pinpoint** | **Slow or absent breathing** | Ventilate, then naloxone |
+| **Stimulants** (cocaine, meth) | Agitated, paranoid | Wide | Fast pulse, high BP, hot | Calm, cool, watch for chest pain and seizure |
+| **Sedatives** (benzodiazepines, alcohol) | Sleepy, slurred speech | Normal | Slow breathing | Airway and ventilation |
+| **Cholinergic** (organophosphates, nerve agents) | Confused | **Pinpoint** | **Wet**: drool, tears, wheezing, slow pulse | Decontaminate, suction, antidote kit |
+| **Anticholinergic** (diphenhydramine, jimsonweed) | Confused, picking at the air | Wide | **Dry**, hot, red, fast pulse | Supportive, cool |
+| **Hallucinogens** (LSD, PCP) | Seeing things | Wide | Fast pulse | Calm, safety |
+**SLUDGEM** for cholinergic: **S**alivation, **L**acrimation (tears), **U**rination, **D**efecation, **G**I cramps, **E**mesis, **M**iosis (small pupils) and muscle twitching.
+**Anticholinergic:** hot as a hare, blind as a bat, dry as a bone, red as a beet, mad as a hatter.
+## Opioid overdose
+[order] Treat an opioid overdose with a pulse, breathing 4 a minute
+Make sure the scene is safe and check for needles
+Open the airway
+Ventilate with a BVM and oxygen
+Give naloxone 2 to 4 mg intranasally
+Reassess breathing and repeat naloxone if needed
+Transport and watch for the sedation to return
+: The goal of naloxone is **adequate breathing**, not a wide-awake patient. Breathe for them first.
+## Alcohol
+- Intoxication can hide head injury, low blood sugar and stroke. Assess everyone fully.
+- **Withdrawal** starts within 6 to 24 hours of the last drink: shaking, sweating, anxiety, seizures. **Delirium tremens** at 48 to 96 hours brings confusion, hallucinations and fever, and it can kill.
+## Specific poisons
+[cards]
+Carbon monoxide :: Colorless, odorless. Headache, nausea, dizziness, several people sick. **SpO2 reads falsely normal.** Remove from the source, high-flow oxygen.
+Cyanide :: Smoke from burning plastics. Sudden collapse. May smell of bitter almonds.
+Acetaminophen :: Few symptoms on day one, liver failure days later. Always transport.
+Acids and alkalis :: Burn on the way down. **Never make the patient vomit** and never give charcoal.
+Organophosphates :: Farm pesticides. Remove clothing, wash with water, protect yourself first.
+?q You find a man with pinpoint pupils breathing 4 times a minute. A bystander says he used heroin. You have naloxone ready. What do you do first?
+= Ventilate with a BVM
+* Give naloxone 4 mg intranasally
+* Apply a non-rebreather mask
+* Search him for more drugs
+: He needs oxygen this second. Naloxone takes a few minutes to work, so ventilate while your partner prepares it.
+
+# psych | Behavioral emergencies
+> Safety first, then listen. And always rule out a medical cause.
+## Is it really psychiatric?
+**Always look for a medical cause first**: low glucose, low oxygen, head injury, stroke, infection, drugs or withdrawal. Clues that point to a medical cause: sudden onset, visual rather than auditory hallucinations, abnormal vitals, age over 40 with no history, confusion that comes and goes.
+[cards]
+Psychosis :: Loss of contact with reality. Do not argue with or play along with delusions. Say "I don't hear them, but I understand that you do."
+Depression :: Sadness, hopelessness, sleep and appetite changes, poor concentration.
+Mania :: Little sleep, racing speech, risky behavior.
+Anxiety or panic :: Intense fear, fast breathing, chest tightness. Still rule out heart and lung causes.
+Delirium :: **Sudden** confusion. Has a medical cause. Treat as an emergency.
+Dementia :: **Gradual** decline over months to years.
+## Suicide risk
+Ask directly and calmly. **Asking does not plant the idea.** Take every threat seriously, do not leave the person alone, remove anything dangerous if it is safe to do so, and transport. Risk is higher with a specific plan, access to means, a previous attempt, recent loss, isolation or substance use.
+If you or someone you know is struggling, call or text **988** in the US, any time.
+## De-escalation
+- Stay calm, use a low voice, keep an open posture and a clear exit for both of you.
+- One person talks. Give space, at least an arm's length and preferably more.
+- Tell the truth. Offer real choices. Do not threaten.
+- Watch for warning signs: pacing, clenched fists, loud speech, standing up suddenly.
+## Restraint
+Use restraint only when the patient is a danger to themselves or others and nothing else works, and follow protocol. Involve police and medical control.
+[order] Restrain a patient safely
+Plan with at least four people, one per limb
+Tell the patient what you are doing and why
+Secure all limbs together using soft restraints
+Position face up or on the side
+Check breathing and circulation in each limb often
+Document the reason, method and checks
+: The same people should not remove restraints until the hospital takes over.
+!! Never transport a patient face down or sandwiched between boards. They can stop breathing. This is **positional asphyxia**. A violent patient who suddenly goes quiet needs an immediate airway and pulse check.
+?q A 68-year-old with no psychiatric history became confused and aggressive this morning. What should you consider first?
+= A medical cause such as low blood sugar, infection or stroke
+* New schizophrenia
+* Depression
+* Dementia
+: Sudden change at this age is medical until proven otherwise. Check airway, SpO2, glucose and a stroke scale.

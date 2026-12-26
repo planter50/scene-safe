@@ -1,0 +1,268 @@
+@ops
+
+op1 When should you check the ambulance and its equipment?
+= At the start of every shift
+- Once a week
+- After a problem is found
+- Only when a supervisor asks
+: Finding an empty oxygen tank on a call is too late.
+
+op2 What does driving with "due regard" mean?
+= Driving with care for the safety of everyone on the road
+- Driving as fast as conditions allow
+- Always having the right of way when your siren is on
+- Following police escorts closely
+: Lights and sirens do not remove your responsibility.
+
+op2 Where do most serious ambulance crashes happen?
+= Intersections
+- Driveways
+- Highways
+- Hospital ramps
+: Come to a full stop and clear each lane before you go.
+
+sc2 From which direction should you approach a helicopter with its blades turning?
+= From the front, when the crew signals
+- From the rear
+- From either side without waiting
+- From uphill
+: The tail rotor is nearly invisible. On a slope, the uphill side is closest to the main blades.
+
+op2 What is the usual size of a helicopter landing zone?
+= 100 by 100 feet
+- 25 by 25 feet
+- 50 by 50 feet
+- 300 by 300 feet
+: Flat, firm, and free of wires, trees and loose debris.
+
+op2 You come up behind a stopped school bus with flashing red lights during an emergency response. What should you do?
+= Stop and wait until the driver signals you to pass
+- Pass slowly on the left with your siren on
+- Pass on the right
+- Flash your headlights and continue
+: Children may cross without looking.
+
+op2 Which task belongs to the post-run phase?
+= Restocking and disinfecting the ambulance
+- Giving a radio report
+- Sizing up the scene
+- Choosing the destination hospital for the patient
+: You are not available until the unit is ready.
+
+op3 A stable patient with a sprained wrist asks you to use lights and sirens. What should you do?
+= Drive normally, because the risk is not justified
+- Use lights and sirens, since the patient asked for it
+- Use lights only and speed
+- Ask dispatch to decide
+: Lights and sirens increase crash risk and save little time.
+
+op2 A used auto-injector should go where?
+= A sharps container
+- A red biohazard bag
+- The regular trash
+- The jump kit
+: The needle can still injure someone.
+
+op1 Which TWO should you check on the AED at the start of a shift?
+= Battery status
+= Pad expiration date
+- The number of shocks given last year
+- The color of the case
+- The warranty card
+: Dead batteries and dried-out pads are preventable failures.
+
+op2 Put these phases of a call in order.
++ Dispatch
++ En route
++ Scene arrival
++ Transport
++ Delivery at the hospital
++ Post-run
+: Preparation happens before all of these.
+
+op2 Why should you avoid using a police escort to the hospital?
+= Drivers may not expect a second emergency vehicle
+- Police cars cannot legally escort an ambulance
+- It costs extra
+- It is against federal law
+: Other drivers often pull back out after the first vehicle passes.
+
+@mci
+
+sc2 At a mass casualty incident, a man is breathing 36 times a minute. How do you tag him using START?
+= Red
+- Yellow
+- Green
+- Black
+: Over 30 breaths a minute is immediate.
+
+sc2 A woman is not breathing. You open her airway and she begins to breathe. How do you tag her?
+= Red
+- Black
+- Yellow
+- Green
+: If she had not started breathing, she would be black.
+
+sc2 A man cannot walk because of a broken leg. He breathes 20 times a minute, has a radial pulse, and follows commands. How do you tag him?
+= Yellow
+- Red
+- Green
+- Black
+: He passes 30, 2, can do, but he cannot walk.
+
+sc2 What is the first step in START triage?
+= Direct everyone who can walk to a set area
+- Check the pulse of the closest patient
+- Begin CPR on those without a pulse
+- Move the red patients to the ambulance
+: This clears the green patients in seconds. Remember to reassess them later.
+
+sc3 During triage you find a 5-year-old who is not breathing but has a pulse. You open the airway and nothing changes. What is next in JumpSTART?
+= Give 5 rescue breaths
+- Tag black
+- Begin CPR at 30:2
+- Tag green
+: Children often stop breathing before the heart stops. If breathing begins, tag red. If not, tag black.
+
+sc2 Which treatment may you give during START triage?
+= Open the airway and control severe bleeding
+- CPR and BVM ventilation
+- Splinting fractures and bandaging small wounds
+- Oxygen for each red patient
+: You have about 30 seconds for each patient.
+
+op2 What is the ideal span of control in the Incident Command System?
+= 5 people for each supervisor
+- 1 person for each supervisor
+- 10 people for each supervisor
+- 20 people for each supervisor
+: The acceptable range is 3 to 7.
+
+op2 Your crew arrives at a large incident where command is already in place. What should you do first?
+= Report to staging or the commander for an assignment
+- Begin treating the nearest patient
+- Set up a second command post
+- Load and transport the first patient you see
+: Freelancing causes confusion and danger.
+
+op2 What does the transportation officer do?
+= Assigns patients to ambulances and hospitals
+- Tags patients by priority
+- Provides care in the treatment area until all leave
+- Speaks to the media
+: Spreading patients out prevents one hospital from being overwhelmed.
+
+sc3 Tag each patient using START.
+<Red> No radial pulse | Cannot follow commands
+<Yellow> Broken femur, breathing 24, radial pulse present, follows commands
+<Green> Walking with a cut forehead
+<Black> Not breathing after the airway is opened
+: Work through walking, breathing, perfusion and mental status in that order.
+
+sc2 Put the START checks in order.
++ Can they walk?
++ Are they breathing, and how fast?
++ Do they have a radial pulse?
++ Can they follow commands?
+: Stop as soon as a check gives you a red tag.
+
+sc3 You are the first ambulance at a bus crash with 30 patients. Which TWO actions come first?
+= Report the situation and request resources
+= Establish command
+- Transport the driver
+- Start detailed exams
+- Splint fractures
+: The first crew organizes. Others will treat.
+
+@hazmat
+
+sc2 Where should you park when you arrive at a chemical spill?
+= Uphill and upwind
+- Downhill and downwind
+- As close as possible
+- Directly beside the placard
+: Liquids flow downhill and vapors move with the wind.
+
+sc2 In which zone do EMTs treat patients at a hazmat scene?
+= Cold zone
+- Warm zone
+- Hot zone
+- Any zone with gloves on
+: Decontamination takes place in the warm zone, before patients come to you.
+
+sc2 What does the blue section of an NFPA 704 diamond show?
+= Health hazard
+- Fire hazard
+- Reactivity
+- Special hazard
+: Red is fire, yellow is reactivity and white is special.
+
+sc2 Which reference helps you identify a chemical from its placard number?
+= Emergency Response Guidebook
+- Safety data sheet from the driver's home
+- Your medication guide
+- The vehicle registration
+: Read the number from a distance with binoculars.
+
+sc3 Many people at a train station are drooling, twitching and having trouble breathing, with small pupils. What do you suspect?
+= Nerve agent
+- Carbon monoxide
+- Anthrax
+- Food poisoning
+: SLUDGEM signs in a crowd point to a nerve agent. Stay out until hazmat clears the area.
+
+sc2 What is the danger of a secondary device?
+= It targets the rescuers who respond
+- It is always smaller
+- It harms only property
+- It sets off alarms and hides the first device
+: Watch for suspicious packages and do not gather everyone in one place.
+
+op2 What should happen before you put a contaminated patient into your ambulance?
+= The patient is decontaminated
+- You open the windows
+- You put on two pairs of gloves
+- You cover the stretcher with a sheet
+: Otherwise your crew, ambulance and hospital are all contaminated.
+
+sc2 Which TWO should you do at a vehicle crash before reaching the patient?
+= Make sure that the vehicle is stable
+= Wear protective gear
+- Cut the battery cable yourself
+- Climb onto the hood
+- Break the nearest window
+: Try the doors first. Leave battery and cutting work to trained rescuers.
+
+sc2 What do orange cables under the hood of a car mean?
+= High-voltage hazard
+- Air conditioning lines
+- Fuel lines
+- Safe to cut
+: This is a hybrid or electric vehicle. Do not touch or cut them.
+
+tx2 Which medications are used to treat nerve agent poisoning?
+= Atropine and pralidoxime
+- Naloxone and glucose
+- Epinephrine and albuterol
+- Aspirin and nitroglycerin
+: They come together in military and civilian auto-injector kits.
+
+sc2 What are the three main ways to reduce exposure to radiation?
+= Time, distance and shielding
+- Water, soap and gloves
+- Isolation, triage and transport
+- Oxygen, rest and fluids
+: Spend less time, stay farther away and put something dense in between.
+
+sc2 Match the zone to what happens there.
+[Hot zone] Rescue by the hazmat team
+[Warm zone] Decontamination
+[Cold zone] Patient treatment
+: You stay in the cold zone unless you have special training and equipment.
+
+sc3 A farm worker is lying at the bottom of a manure pit and is not moving. What should you do?
+= Keep everyone out and call for a confined space rescue team
+- Climb down with a rope tied to your waist and an N95 mask
+- Lower a bystander to help
+- Shout and wait for him to wake up
+: Toxic gas in pits has killed many would-be rescuers, one after another.

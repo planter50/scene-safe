@@ -1,0 +1,144 @@
+# ops | Ambulance and air operations
+> Getting there, getting them in, and getting ready for the next one.
+## Phases of a call
+[order] Put the phases of an ambulance call in order
+Preparation
+Dispatch
+En route
+Arrival at the scene
+Transfer to the ambulance
+Transport
+Delivery at the hospital
+Return and post-run
+: Cleaning, restocking, refueling and paperwork happen in the post-run phase so you are ready for the next call.
+Check the vehicle and equipment at the **start of every shift**: oxygen level, AED battery and pads, suction, BVM sizes, medication dates, fuel, tires, lights.
+## Driving
+- Lights and sirens **ask** for the right of way. They do not guarantee it.
+- Drive with **due regard** for the safety of others. You are responsible even in an emergency.
+- **Intersections** are where most serious ambulance crashes happen. Stop, look and clear each lane.
+- Never speed with a school bus stopped and its red lights flashing. Stop and wait for the driver's signal.
+- Following too closely is dangerous. Leave at least 4 seconds, more in rain or snow.
+- Everyone wears a seat belt, including in the back when possible. Secure all equipment.
+- Using lights and sirens saves little time and raises crash risk. Use them only when the patient's condition calls for it.
+- Avoid police escorts, because drivers do not expect a second vehicle.
+## Air medical
+Consider a helicopter when ground transport would take too long, the patient needs a specialty center quickly, or access is poor. Weather, night, and patients in cardiac arrest often rule it out.
+**Landing zone:** flat, firm, clear of wires and debris, about **100 by 100 feet**, slope under 8 degrees. Mark the corners with weighted cones or lights. Do not shine lights at the aircraft.
+!! Approach a helicopter only when the crew signals, from the **front**, crouched. **Never go near the tail rotor.** On a slope, approach from the **downhill** side.
+~ If you have worked a hoist or a nine-line, this will be familiar. Same rules: secure loose items, wait for the crew, stay clear of the tail.
+## Loading and leaving
+- Load the patient and secure the stretcher locks and all straps, including shoulder straps.
+- Choose the destination by patient need: trauma, stroke, cardiac catheterization, burn or pediatric center.
+- **Diversion** means a hospital asks ambulances to go elsewhere. Unstable patients may still need the closest one.
+- After the call: clean and disinfect, change linens, restock, finish the report, tell dispatch you are available.
+[sort] Clean, disinfect or throw away?
+Throw away after one patient: Oxygen mask | Suction catheter
+Disinfect between patients: Stretcher | Blood pressure cuff
+Sharps container: Used auto-injector | Lancet
+: Bloody dressings go into a red biohazard bag.
+?q You are responding with lights and sirens to a red light at a busy intersection. What should you do?
+= Stop, make sure every lane is clear, then go through carefully
+* Keep your speed, because you have the right of way
+* Slow slightly and use the horn
+* Turn off the siren so drivers do not panic
+: Emergency vehicles request the right of way. You must drive with due regard, and intersections are the most dangerous spot.
+
+# mci | Incident command and triage
+> When there are more patients than you can treat, the goal changes: do the most good for the most people.
+## Incident Command System (ICS)
+ICS is part of the National Incident Management System (**NIMS**). It gives every agency a shared structure and plain language.
+- One **incident commander**. **Unified command** is used when several agencies share responsibility.
+- **Span of control:** one supervisor for 3 to 7 people, with 5 being ideal.
+- **Finance, Logistics, Operations, Planning** sections report to command. Command staff are public information, safety and liaison officers.
+- Do not self-dispatch and do not freelance. Report to **staging** and get an assignment.
+[cards]
+Triage officer :: Sorts patients by priority. Does **not** treat.
+Treatment officer :: Runs the treatment area and re-triages.
+Transportation officer :: Assigns patients to ambulances and hospitals, and tracks them.
+Staging officer :: Manages arriving vehicles and crews.
+Extrication or rescue officer :: Runs removal of trapped patients.
+**First ambulance on scene:** size up, report, set up command and ask for resources, begin triage. Do not start treating the first patient you see.
+## Triage colors
+| Tag | Meaning | Examples |
+| **Red**, immediate | Life threat that can be fixed | Airway trouble, shock, severe bleeding |
+| **Yellow**, delayed | Serious but can wait | Fractures, back injuries, burns with a good airway |
+| **Green**, minor | Walking wounded | Minor cuts, sprains |
+| **Black**, dead or expectant | Dead or cannot survive | Not breathing after the airway is opened |
+## START triage (adults)
+[order] Work through START in order
+Ask everyone who can walk to move to one area (green)
+Check breathing
+Check perfusion
+Check mental status
+Tag and move on
+: Spend no more than 30 seconds on each patient.
+Remember **30, 2, can do**:
+- **Respirations:** not breathing, open the airway. Still not breathing: **black**. Starts breathing: **red**. Over **30** a minute: **red**.
+- **Perfusion:** no radial pulse, or capillary refill over **2** seconds: **red**.
+- **Mental status:** **cannot** follow simple commands: **red**. **Can do:** **yellow**.
+The only treatments during START are opening the airway and stopping severe bleeding.
+[widget:start]
+## JumpSTART (children about 1 to 8)
+Two main differences:
+- Not breathing after opening the airway but **has a pulse**: give **5 rescue breaths**. Breathing starts: red. It does not: black.
+- Breathing under **15** or over **45**: red. Use AVPU instead of commands.
+**SALT** is another system: Sort, Assess, Lifesaving interventions, Treatment and transport.
+~ Military triage uses immediate, delayed, minimal and expectant. The colors match: red, yellow, green, black. In START, a person who is not breathing after you open the airway is black, even if they still have a pulse.
+?q At a bus crash, a woman cannot walk. She breathes 24 times a minute, has a radial pulse, and squeezes your hand when asked. What color is she?
+= Yellow
+* Red
+* Green
+* Black
+: Breathing under 30, perfusion good, follows commands, but cannot walk. That is delayed.
+
+# hazmat | Hazmat, rescue and terrorism
+> Recognize it, stay out, and call the people who are trained for it.
+## Hazardous materials
+Your job is to **recognize, isolate, deny entry and call**. Stay **uphill and upwind**, at a safe distance. Use binoculars and look for:
+- **Placards** on trucks and rail cars. The four-digit number identifies the chemical.
+- The **Emergency Response Guidebook (ERG)**, or **CHEMTREC** at 1-800-424-9300.
+- **Safety data sheets (SDS)** at workplaces.
+**NFPA 704 diamond:** numbers run from 0 (none) to 4 (severe).
+[widget:nfpa]
+[sort] Match the color on the NFPA diamond
+Blue: Health hazard
+Red: Fire hazard
+Yellow: Reactivity
+White: Special hazards, such as reacts with water
+: Memory aid: blue in the face (health), red flame (fire), yellow explosion (reactivity).
+| Zone | What happens there | Who |
+| **Hot** | Contamination | Hazmat team in full PPE |
+| **Warm** | **Decontamination** | Trained teams in PPE |
+| **Cold** | Treatment and staging | **EMTs work here** |
+Take patients only **after decontamination**. Removing clothing takes off most of the contamination, often quoted at 80 to 90%.
+**PPE levels:** A is fully sealed with its own air supply, B is the same breathing protection with less skin protection, C uses a filter mask, D is a work uniform.
+## Vehicle extrication
+[order] Work a crash with a trapped patient
+Size up the scene and put on protective gear
+Stabilize the vehicle
+Gain access to the patient
+Begin care inside the car
+Disentangle by removing the car from around the patient
+Remove and transport the patient
+: Try the door handles before you break glass. Cover the patient and explain the noise.
+- **Simple access** needs no tools. **Complex access** needs special equipment and trained rescuers.
+- **Rapid extrication** is for unstable patients or unsafe scenes. A short board or vest is for stable patients.
+- Hybrid and electric cars have **orange high-voltage cables**. Do not touch or cut them. Batteries can reignite.
+- **Confined spaces and trenches** can have bad air or collapse. Do not go in without trained rescuers.
+## Terrorism and weapons of mass destruction
+Clues: many people sick with the same signs, no obvious cause, odd smells or clouds, dead animals. **Beware of a second device** aimed at responders.
+**CBRNE:** chemical, biological, radiological, nuclear, explosive.
+[cards]
+Nerve agents (sarin, VX) :: Block the enzyme that switches nerves off. **SLUDGEM**, pinpoint pupils, seizures. Antidote kit: **atropine and pralidoxime (2-PAM)**.
+Blister agents (mustard) :: Burns and blisters, often **delayed for hours**.
+Choking agents (chlorine, phosgene) :: Cough, burning eyes, fluid in the lungs.
+Blood agents (cyanide) :: Block cells from using oxygen. Fast collapse.
+Biological (anthrax, smallpox, plague) :: Slow onset. Anthrax does not spread person to person. Smallpox and pneumonic plague do.
+Radiation :: **Time, distance, shielding.** Alpha is stopped by paper, beta by clothing or thin metal, gamma needs lead or concrete.
+~ The nerve agent antidote kit is the same idea as the auto-injector you trained on for CBRN. Order: protect yourself, get them out, decontaminate, antidote.
+?q You arrive at an overturned tanker with a placard. The driver is lying beside it and vapor is drifting across the road. What do you do?
+= Stay uphill and upwind, keep people out, and call hazmat
+* Put on gloves and a mask and drag him clear
+* Drive close enough to read the placard
+* Shout to him and then approach if he answers
+: A rescue without the right suit makes you the next patient. Read the placard with binoculars and look it up.

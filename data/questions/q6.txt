@@ -1,0 +1,285 @@
+@ob
+
+tx2 You see the umbilical cord coming out before the baby. What should you do?
+= Raise her hips and hold the baby's head off the cord
+- Push the cord back in
+- Tell her to push hard
+- Clamp and cut the cord, then tell her to push
+: Pressure on the cord cuts off the baby's oxygen. Keep your gloved hand in place all the way to the hospital.
+
+pa2 A newborn has a heart rate of 90 after you dry, warm and stimulate him. What is your next step?
+= Ventilate with a BVM
+- Start compressions
+- Give blow-by oxygen for 5 minutes
+- Cut the cord
+: Under 100 needs ventilation. Compressions begin under 60 after 30 seconds of effective ventilation.
+
+tx2 What is the ratio of compressions to breaths for a newborn?
+= 3:1
+- 15:2
+- 30:2
+- 5:1
+: Newborn arrest is a breathing problem, so breaths are frequent.
+
+pa2 A woman who is 36 weeks pregnant becomes dizzy and pale when lying on her back. What should you do?
+= Turn her onto her left side
+- Raise her legs
+- Sit her straight up
+- Raise her legs on a pillow
+: The uterus is pressing on the vena cava.
+
+pa3 A woman who is 34 weeks pregnant has severe constant abdominal pain after a car crash. Her belly is rigid, and there is little bleeding. What do you suspect?
+= Placental abruption
+- Placenta previa
+- Normal labor
+- Ectopic pregnancy
+: Abruption is painful and can hide the blood. Previa is painless with bright red bleeding.
+
+pa2 A woman at 32 weeks has a headache, blurred vision and BP 168/112. What is she at risk of?
+= Seizure
+- Low blood sugar
+- Placenta previa
+- Anaphylaxis
+: This is severe preeclampsia. Once she has a seizure it is eclampsia.
+
+tx2 When should you prepare to deliver at the scene?
+= The baby's head is crowning
+- Contractions are 10 minutes apart
+- The water broke an hour ago
+- The woman is having her first baby and has mild cramps
+: Crowning, an urge to push, or contractions under 2 minutes apart mean that birth is close.
+
+tx2 After delivery, a mother is bleeding heavily. What should you do first?
+= Massage the top of the uterus firmly
+- Pack the vagina with gauze
+- Pull on the cord to deliver the placenta
+- Apply a pelvic binder
+: Massage makes the uterus contract and squeeze its vessels shut.
+
+sa2 A newborn has a pink body with blue hands and feet, a pulse of 130, a strong cry, active movement, and pulls away when stimulated. What is the APGAR score?
+= 9
+- 7
+- 10
+- 5
+: Appearance 1, pulse 2, grimace 2, activity 2, respirations 2.
+
+sa2 When do you score the APGAR?
+= At 1 and 5 minutes after birth
+- At birth and 10 minutes
+- At 5 and 15 minutes
+- Only when resuscitation is needed
+: Do not delay care to calculate it.
+
+tx3 A baby's foot is the only part showing, and the mother has strong contractions. What should you do?
+= Raise her hips and transport immediately
+- Pull gently on the foot
+- Push the foot back in
+- Wait 20 minutes for the body to deliver
+: A single limb cannot be delivered in the field.
+
+tx3 The baby's head is out but pulls back against the mother, and the shoulders will not deliver. What should you do?
+= Bring her knees to her chest and press above the pubic bone
+- Pull firmly on the head while she pushes with each contraction
+- Press on the top of the uterus
+- Cut the cord
+: This is shoulder dystocia. Pressing on the fundus makes it worse.
+
+tx2 Put the steps of a normal delivery in order.
++ Support the head as it comes out
++ Check for a cord around the neck
++ Deliver the shoulders and body
++ Dry, warm and stimulate the baby
++ Clamp and cut the cord after at least 60 seconds
+: If the baby needs ventilation, cut the cord sooner and begin.
+
+pa2 Which TWO are normal changes in late pregnancy?
+= Faster heart rate
+= Greater blood volume
+- Systolic pressure of 160
+- Seizures
+- Bright red bleeding
+: Extra blood volume can hide shock until a lot of blood is lost.
+
+pa2 Classify each newborn by what it needs.
+<Routine care> Crying, heart rate 140 | Blue hands and feet, heart rate 130, crying
+<Ventilation> Gasping, heart rate 85
+<Ventilation and compressions> Heart rate 50 after 30 seconds of effective ventilation
+: The heart rate and breathing decide. Color of the hands and feet does not.
+
+@peds
+
+pa2 What is the most common cause of cardiac arrest in children?
+= Respiratory failure
+- Heart attack
+- Irregular heart rhythm
+- Stroke
+: This is why ventilation is so important in pediatric care.
+
+pa2 What are the three parts of the pediatric assessment triangle?
+= Appearance, work of breathing, circulation to skin
+- Airway, breathing rate, and blood pressure
+- Pulse, pressure, temperature
+- Eyes, verbal, motor
+: You can do it in seconds from across the room.
+
+pa3 A 3-year-old with pneumonia was breathing 50 times a minute. Now he breathes 14 times a minute and is limp. What does this mean?
+= He is in respiratory failure
+- He is getting better and resting
+- He is asleep
+- His fever has broken
+: A sick child who slows down is tired. Ventilate him now.
+
+pa2 A 2-year-old has vomited for two days. Which TWO findings suggest dehydration with poor perfusion?
+= Capillary refill of 4 seconds
+= No tears when crying
+- Strong radial pulse and pink skin
+- Four wet diapers today
+- Playing with toys
+: Sunken eyes, dry mouth and fewer wet diapers also fit.
+
+pa2 A 7-year-old has a systolic pressure of 78 after being hit by a car. How do you interpret this?
+= Low, and a late sign of shock
+- Normal for his age
+- Slightly high for his age
+- Meaningless in children
+: The minimum is 70 + (2 x 7) = 84.
+
+tx2 How should you transport a stable 2-year-old?
+= Secured in a suitable child restraint
+- In a parent's arms on the stretcher
+- On the bench seat with an adult belt
+- Lying loose on the stretcher
+: Never on someone's lap. In a crash, an adult cannot hold on to a child.
+
+sa2 A 5-month-old has a broken thigh bone. The father says that the baby rolled off a couch. What should concern you?
+= The injury does not match the story or age
+- Babies' bones break easily, so this is normal
+- The couch may be too high
+- The baby may need calcium
+: A femur fracture takes real force and is suspicious in a child who cannot walk. Treat, document and report.
+
+op2 How should you act when you suspect that a parent has abused a child?
+= Stay neutral, provide care and report your findings
+- Accuse the parent so they will admit it
+- Refuse to let the parent ride along and argue about it
+- Leave the child and call police later
+: Confrontation can put the child and your crew at risk.
+
+pa2 A 10-month-old turned blue and limp for 30 seconds. Now she looks normal. What should you do?
+= Transport her for evaluation
+- Tell the parents that it was a breath-holding spell
+- Leave after a normal set of vitals
+- Have the parents watch her overnight
+: This was a BRUE. The cause can be serious even if the baby looks well.
+
+pa2 Which sound shows that a child is trying to keep the alveoli open?
+= Grunting
+- Snoring
+- Barking cough
+- Hiccups
+: Grunting at the end of each breath is a sign of severe distress.
+
+sa1 In which order should you examine an 18-month-old?
+= Feet to head
+- Head to feet
+- Chest first with a cold stethoscope
+- Back first
+: Start far from the face to gain trust.
+
+pa2 Why are children more likely to have internal injuries without broken ribs?
+= Their ribs bend instead of breaking
+- Their ribs are thicker
+- Their organs are smaller and tougher
+- They have fewer ribs
+: Force passes through the flexible ribs to the lungs, heart, liver and spleen.
+
+pa2 Classify each child using the assessment triangle.
+<Respiratory distress> Alert, retractions, pink skin
+<Respiratory failure> Limp, slow shallow breathing, blue
+<Shock> Sleepy, normal breathing effort, mottled skin
+: Appearance is the most important side of the triangle.
+
+tx2 A 4-year-old with a fever of 104 F is alert. What is the best care?
+= Remove extra clothing and transport calmly
+- Give an ice bath
+- Rub the skin with alcohol to cool him fast
+- Wrap in heavy blankets
+: Shivering from rapid cooling raises the temperature. Alcohol is absorbed through the skin.
+
+@geri
+
+pa2 An 82-year-old on a beta blocker fell and has a tender abdomen. Pulse is 76, BP 104/60. Why is his pulse not a reliable sign?
+= The medication keeps his heart from speeding up
+- Older adults always have a slow pulse
+- His blood pressure is normal
+- Abdominal injuries normally slow the heart rate
+: He may be in shock with a "normal" pulse. For his age, a systolic under 110 is a warning.
+
+sa2 What should you ask first about an 80-year-old who fell?
+= Why she fell
+- Whether she uses a walker
+- Whether she lives alone
+- When she last saw her doctor
+: Dizziness or passing out points to a medical problem that needs care.
+
+pa3 An 88-year-old in a nursing home is newly confused. She has no fever, a pulse of 112, respirations of 26 and BP 92/54. What do you suspect?
+= Sepsis
+- Dementia
+- Dehydration only
+- Normal aging
+: Older adults may not have a fever with severe infection. Confusion may be the only early sign.
+
+sa2 What does polypharmacy mean?
+= Taking several medications at the same time
+- Using more than one pharmacy
+- Refusing to take medications
+- Taking medication that belongs to someone else
+: Interactions and side effects cause many falls and emergencies in older adults.
+
+pa2 A patient with a tracheostomy is struggling to breathe, and you hear gurgling from the tube. What do you do first?
+= Suction the tube
+- Remove the tube
+- Cover the stoma
+- Give oxygen by nasal cannula
+: Mucus is the most common cause of the blockage.
+
+sa2 Which TWO findings raise suspicion of elder abuse?
+= Bruises on both upper arms in the shape of fingers
+= A caregiver who answers every question for the patient
+- A clean and tidy home
+- A list of medications on the refrigerator
+- A walker beside the bed
+: Try to speak with the patient alone, treat, document and report.
+
+op2 How do you best communicate with a patient who has autism?
+= Use a calm voice, short sentences, and explain before touching
+- Speak loudly and quickly
+- Touch the patient often to reassure them and hold eye contact
+- Have several people talk at once
+: Lower the noise, dim lights if you can, and ask the caregiver what helps.
+
+tx2 A patient's home ventilator has stopped working. What do you do first?
+= Ventilate with a BVM
+- Try to repair the machine
+- Check the power supply
+- Call the manufacturer
+: Treat the patient, then the equipment.
+
+pa2 Why can an older adult bleed slowly inside the skull with few signs at first?
+= The brain has shrunk, leaving extra space
+- The skull is softer
+- The blood is thicker
+- They have fewer blood vessels in the brain
+: The extra space lets blood collect before pressure rises.
+
+sa2 Compare the two conditions.
+<Delirium> Began this morning | Changes hour to hour
+<Dementia> Slow decline over years | Steady memory loss
+: Always ask the family what is normal for the patient.
+
+pa3 A child with a VP shunt has a headache, is vomiting and is hard to wake. What do you suspect?
+= A blocked shunt with rising skull pressure
+- Food poisoning with mild dehydration
+- A migraine
+- A feeding tube problem
+: Transport quickly, watch the airway and be ready for a seizure.

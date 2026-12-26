@@ -1,0 +1,744 @@
+@pharm
+
+tx1 What is the usual dose of aspirin for a suspected heart attack?
+= 162 to 324 mg, chewed
+- 81 mg, swallowed whole
+- 650 mg, dissolved in water
+- 0.4 mg, under the tongue
+: Chewing speeds absorption.
+
+tx2 Which question must you ask before helping with nitroglycerin?
+= "Have you taken a medication for erectile dysfunction in the last two days?"
+- "Has anyone in your family been diagnosed with diabetes or heart disease?"
+- "When was your last tetanus shot?"
+- "Do you take vitamins?"
+: Those drugs combined with nitroglycerin can cause a fatal drop in blood pressure.
+
+tx2 What is the lowest systolic pressure at which nitroglycerin is generally given?
+= 100 mmHg
+- 80 mmHg
+- 70 mmHg
+- 140 mmHg
+: Textbooks and most protocols use 100. Follow your local number.
+
+tx2 Which side effect should you expect after nitroglycerin?
+= Headache
+- Slow breathing
+- Wheezing
+- Pinpoint pupils
+: It widens vessels everywhere, including in the head. Dizziness and low pressure are common too.
+
+tx2 Which patient should NOT get oral glucose?
+= A man who is unresponsive with a glucose of 38
+- An alert woman with a glucose of 55
+- A confused man who can swallow on command
+- An alert teen with shaking and a glucose of 60
+: Without a gag reflex or the ability to swallow, he can aspirate it.
+
+tx1 By which route is an epinephrine auto-injector given?
+= Intramuscular
+- Intravenous
+- Subcutaneous
+- Intranasal
+: It goes into the large muscle of the outer thigh.
+
+tx2 What is the goal of giving naloxone?
+= Restore adequate breathing
+- Wake the patient completely
+- Prevent withdrawal
+- Raise the blood glucose
+: A fully awake patient may be in withdrawal, vomiting and combative. You need breathing, not conversation.
+
+tx2 How does albuterol help a patient with asthma?
+= It relaxes the muscles around the bronchioles
+- It thins the blood
+- It fights infection
+- It slows the heart rate so breathing is easier
+: It opens narrowed airways. Expect a faster heart and shaky hands.
+
+tx1 What is a contraindication?
+= A situation in which a drug should not be given
+- The reason for giving a drug
+- An unwanted but expected effect of a drug
+- The way that a drug works
+: The reason to give it is the indication.
+
+tx3 A 58-year-old took his own nitroglycerin 5 minutes ago. His pain dropped from 8 to 5 and his BP is 118/70. No doses were taken before that. What should you do?
+= Assist with a second dose and recheck his pressure
+- Give two tablets together
+- Stop, since the maximum dose has been reached
+- Wait 30 minutes before another dose
+: He may have up to 3 doses, 5 minutes apart, as long as his systolic stays at 100 or higher.
+
+tx2 Which TWO should you check on the medication itself before giving it?
+= Expiration date
+= Name and concentration
+- Price
+- Color of the packaging
+- Name of the pharmacy manager
+: Also look for cloudiness, discoloration or a damaged seal.
+
+tx2 Match each drug to what it treats.
+[Anaphylaxis] Epinephrine
+[Opioid overdose] Naloxone
+[Low blood sugar] Oral glucose
+[Suspected heart attack] Aspirin
+: You should be able to do these without thinking.
+
+tx3 Classify each patient's nitroglycerin status.
+<May assist> Own prescription, BP 150/90, no other drugs
+<Do not give> BP 90/60 | Took sildenafil last night | Tablets belong to his wife
+: It must be the patient's own, with enough pressure and no erectile dysfunction drugs.
+
+tx2 Put the steps of assisting with a medication in order.
++ Confirm the indication and the order or protocol
++ Check allergies and contraindications
++ Verify the drug, dose and expiration date
++ Give the medication
++ Reassess and document
+: Reassessment tells you whether it helped or harmed.
+
+@resp
+
+pa2 A 6-year-old has a barking cough and stridor that is worse at night, after two days of a cold. What do you suspect?
+= Croup
+- Epiglottitis
+- Asthma
+- Bronchiolitis
+: The barking, seal-like cough is the classic clue.
+
+tx2 A 5-year-old is leaning forward, drooling, and has a high fever. What should you avoid?
+= Looking into the throat
+- Letting the parent hold the child
+- Giving blow-by oxygen
+- Transporting in a position of comfort
+: This may be epiglottitis. Disturbing the throat can close the airway.
+
+pa2 A 32-year-old who had knee surgery last week has sudden shortness of breath and sharp chest pain. Her lungs are clear. What do you suspect?
+= Pulmonary embolism
+- Pneumonia
+- Asthma
+- Heart failure
+: Recent surgery, sudden onset and clear lungs point to a clot.
+
+pa2 Which sound fits pulmonary edema from heart failure?
+= Crackles
+- Stridor
+- A barking cough
+- Absent sounds on one side
+: Air bubbles through fluid in the alveoli.
+
+pa3 A tall 20-year-old has sudden sharp right-sided chest pain and mild shortness of breath while sitting in class. Breath sounds are reduced on the right. What do you suspect?
+= Spontaneous pneumothorax
+- Acute pulmonary embolism
+- Heart attack
+- Pneumonia
+: This is common in tall, thin young adults. The reduced sounds separate it from an embolism.
+
+tx2 What is the best position for most patients who are short of breath?
+= Sitting upright
+- Flat on the back
+- On the left side
+- Head lower than the feet
+: Upright lets the diaphragm drop and the lungs open.
+
+pa3 A man with emphysema is awake, tripoding and breathing 30 times a minute with an SpO2 of 84%. What should you do?
+= Give oxygen and consider CPAP
+- Withhold oxygen because of hypoxic drive
+- Use a paper bag
+- Lay him flat and ventilate with a BVM
+: Never withhold oxygen from a hypoxic patient in distress. Watch his breathing and be ready to assist.
+
+tx2 A patient is hyperventilating after an argument. Her fingers are tingling. What should you do?
+= Rule out a medical cause and coach slow breathing
+- Have her breathe into a paper bag
+- Give her oxygen at 1 L/min to raise carbon dioxide
+- Tell her nothing is wrong
+: Rebreathing can kill a patient with a hidden heart or lung problem.
+
+pa2 Which TWO findings indicate respiratory failure instead of distress?
+= Sleepiness
+= Breathing that becomes slow and shallow
+- Speaking in full sentences
+- Wheezing with good air movement
+- A strong cough
+: Failing patients lose energy and mental status.
+
+pa2 What condition causes long-term destruction of the alveoli?
+= Emphysema
+- Asthma
+- Croup
+- Pleurisy
+: Emphysema is usually due to smoking and is a form of COPD.
+
+tx2 Before you help with a prescribed inhaler, what should you check?
+= That it belongs to the patient and is not expired
+- That the patient has eaten
+- That the heart rate is below 60 beats a minute
+- That the patient is lying down
+: Also ask how many doses were already taken.
+
+pa3 A 70-year-old wakes at 2 am unable to breathe. He sleeps on three pillows and has swollen ankles. You hear crackles in both lungs, and BP is 188/100. What do you suspect?
+= Heart failure with pulmonary edema
+- Asthma attack
+- Pneumonia in both lower lungs
+- Pulmonary embolism
+: Waking up breathless, sleeping propped up and swollen ankles are classic for heart failure.
+
+pa2 Match each patient to the likely condition.
+[Asthma] Teen with wheezing after running in cold air
+[Pneumonia] Older man with fever and thick yellow sputum
+[Bronchiolitis] 9-month-old with a runny nose and wheezing in January
+: Age, season and history narrow it down fast.
+
+@cardiac
+
+pa2 Which patient is most likely to have a heart attack without chest pain?
+= A 74-year-old woman with diabetes
+- A 40-year-old man who smokes
+- A 50-year-old man with high cholesterol
+- A 25-year-old athlete
+: Older adults, women and people with diabetes often have atypical signs.
+
+pa2 What is the main difference between stable angina and a heart attack?
+= Angina is relieved by rest or nitroglycerin
+- Angina always causes sweating
+- A heart attack lasts less than 5 minutes
+- A heart attack occurs only with exercise
+: Angina is temporary shortage. A heart attack is dying muscle.
+
+pa2 A 66-year-old has sudden tearing pain between his shoulder blades, with a weaker pulse in the left arm. What do you suspect?
+= Aortic dissection
+- Heart attack
+- Muscle strain
+- Pulmonary embolism
+: Tearing pain and unequal pulses or pressures are the clues.
+
+tx2 A man with chest pain has an SpO2 of 97% and is not short of breath. What about oxygen?
+= He does not need it at this time
+- Give 15 L/min by non-rebreather
+- Give 6 L/min by nasal cannula
+- Ventilate with a BVM
+: Extra oxygen does not help a patient with normal levels and may cause harm.
+
+tx3 A woman with chest pain has BP 134/82. Put your care in a sensible order.
++ Stop all activity and find a position of comfort
++ Give aspirin if not contraindicated
++ Acquire a 12-lead ECG
++ Assist with her nitroglycerin
++ Recheck blood pressure and pain level
+: Local order can vary, but early aspirin and a 12-lead matter most.
+
+pa2 Which finding suggests right-sided heart failure?
+= Swollen ankles and JVD
+- Crackles and pink sputum
+- Wheezing with hives
+- A pulsating abdominal mass
+: Right side backs up into the body, left side into the lungs.
+
+pa2 What does the coronary artery system supply?
+= The heart muscle
+- The lungs and airways
+- The brain
+- The liver
+: A blockage there is what causes a heart attack.
+
+pa3 A patient with an LVAD is alert with warm, pink skin, but you cannot feel a pulse. What does this mean?
+= This may be normal for him
+- He is in cardiac arrest and needs CPR
+- His device has failed
+- He needs an AED shock
+: Continuous-flow pumps may give no palpable pulse. Judge him by mental state and skin, and call his LVAD coordinator.
+
+tx2 A patient with chest pain wants to walk to the ambulance. What should you do?
+= Carry or roll him
+- Let him walk if he feels able
+- Let him walk with help
+- Have him do a few steps to test his strength
+: Walking raises the oxygen demand of a heart that is already starved.
+
+pa2 Which TWO are typical signs of a heart attack?
+= Pressure spreading to the jaw
+= Sweating and nausea
+- Pain that worsens when you press on the chest
+- Sharp pain only with a deep breath
+- Pain relieved by eating
+: Pain with pressing or breathing suggests another cause, but it does not rule out a heart attack.
+
+pa2 What are the three signs of Beck's triad?
+= Low blood pressure, JVD and muffled heart sounds
+- High blood pressure, slow pulse and irregular breathing
+- Fever, stiff neck and rash
+- Hives, wheezing and swelling
+: Beck's triad suggests cardiac tamponade. The high pressure and slow pulse set is Cushing's triad.
+
+op2 What is the EMT's role with a 12-lead ECG?
+= Acquire it and send it for interpretation
+- Diagnose the type of heart attack
+- Decide which clot-dissolving drug to give
+- Compare it with textbook examples
+: Early transmission lets the hospital prepare the cath lab.
+
+@neuro
+
+sa2 What is the most important question for the family of a stroke patient?
+= "When was he last seen acting normally?"
+- "Has he eaten today?"
+- "Does stroke or heart disease run in the family?"
+- "Which hospital does he prefer?"
+: The clock for clot treatment starts at last known well.
+
+pa2 A confused patient has slurred speech and weakness on one side. What must you check to rule out a common mimic?
+= Blood glucose
+- Temperature
+- Capillary refill
+- Pain scale
+: Low blood sugar can look exactly like a stroke and is easy to fix.
+
+pa2 A patient has right arm drift and cannot find words. Which side of the brain is likely affected?
+= Left
+- Right
+- Both sides equally
+- The brainstem
+: The brain controls the opposite side of the body, and speech is usually on the left.
+
+tx1 What should you do while a patient is having a generalized seizure?
+= Protect the head and move objects away
+- Hold down the arms and legs
+- Place a bite block between the teeth
+- Give oral glucose
+: Never restrain, and never put anything in the mouth.
+
+pa2 When is a seizure considered status epilepticus?
+= When it lasts more than 5 minutes
+- When it lasts more than 30 seconds
+- When the patient has had one before
+- When the patient loses bladder control
+: Also when seizures repeat without the patient waking between them.
+
+pa3 A man has stopped seizing. He is unresponsive, with gurgling breaths and an SpO2 of 85%. What is the first step?
+= Suction the airway
+- Check his glucose
+- Give a non-rebreather mask
+- Ask about his medications
+: Fix the airway first. The glucose check follows once he is breathing well.
+
+pa2 A 60-year-old reports the sudden onset of the worst headache of her life, then vomits and becomes sleepy. What do you suspect?
+= Hemorrhagic stroke
+- Migraine
+- Tension headache
+- Sinus infection
+: Sudden and severe with falling mental status suggests bleeding in the brain.
+
+pa2 A man had face droop and weakness for 20 minutes. Now everything is normal. What should you do?
+= Transport him, because this may be a warning stroke
+- Leave him at home since he is better
+- Tell him to see his own doctor within the next week
+- Give aspirin and wait an hour
+: A TIA is a strong warning of a stroke to come.
+
+sa2 What does the Cincinnati Prehospital Stroke Scale test?
+= Face droop, arm drift and speech
+- Pupils, pulse and pressure
+- Grip strength, gait and vision
+- Eyes, verbal and motor response
+: Eyes, verbal and motor make up the Glasgow Coma Scale.
+
+pa2 A 14-month-old had a 1-minute seizure with a temperature of 103.4 F and is now crying. What was the likely cause?
+= Febrile seizure
+- Epilepsy
+- Head injury
+- Poisoning
+: These come with a fast rise in temperature. Still transport for evaluation.
+
+pa2 Which TWO findings suggest syncope and not a seizure?
+= Rapid return to normal after waking
+= Lightheadedness when standing up just before
+- Confusion lasting 20 minutes
+- A bitten tongue
+- Loss of bladder control with jerking
+: Seizures usually have a slow postictal recovery.
+
+tx2 Put stroke care in order.
++ Support the airway and breathing
++ Perform a stroke scale
++ Establish last known well
++ Check blood glucose
++ Alert the stroke center and transport
+: Steps after the airway can overlap. Keep scene time short.
+
+@endo
+
+pa2 A man with diabetes is sweaty, shaking and irritable. He took insulin but skipped lunch. What is wrong?
+= Hypoglycemia
+- Diabetic ketoacidosis
+- Stroke
+- Alcohol withdrawal
+: Insulin with no food drops glucose quickly. Cool, sweaty skin is typical.
+
+pa2 Which breathing pattern goes with diabetic ketoacidosis?
+= Deep and rapid
+- Slow and shallow
+- Irregular with pauses
+- Normal
+: Kussmaul breathing blows off acid in the form of carbon dioxide.
+
+pa2 A 19-year-old has been very thirsty for two days. Her skin is warm and dry and her breath smells fruity. What do you suspect?
+= Diabetic ketoacidosis
+- Severe hypoglycemia
+- Heat stroke
+- Anaphylaxis
+: Slow onset, dry skin and fruity breath are the opposite of low sugar.
+
+tx2 An awake diabetic with a glucose of 52 can swallow. What do you give?
+= Oral glucose
+- Insulin
+- Water only
+- Nothing until ALS arrives
+: She meets all the conditions: low sugar, awake, and able to swallow.
+
+pa3 A diabetic is confused and you have no glucometer. She can swallow. What is the best action?
+= Give oral glucose
+- Assist with her insulin
+- Withhold sugar because it might be high
+- Give nothing and wait
+: Low sugar harms the brain within minutes. A little extra sugar will not do much harm if it is already high. Never give insulin.
+
+pa1 What does insulin do?
+= Moves glucose from the blood into cells
+- Moves glucose from cells into the blood
+- Breaks down fat for energy
+- Raises the blood glucose
+: Glucagon does the opposite and raises blood glucose.
+
+tx2 A 22-year-old with sickle cell disease has severe pain in his back and legs, with an SpO2 of 91%. How do you treat him?
+= Oxygen, warmth and gentle transport
+- Cold packs on his legs
+- Tell him that you suspect he wants drugs
+- Tourniquets on both legs
+: Sickled cells block small vessels. Oxygen and warmth help. Cold makes it worse.
+
+pa2 Why does a minor head injury matter more in a patient taking warfarin?
+= The patient can bleed inside the skull for hours
+- Warfarin raises the blood pressure in the brain
+- Warfarin causes seizures
+- The skull is thinner
+: Blood thinners turn small bleeds into large ones. Always transport.
+
+sa2 Classify each finding.
+<Low blood sugar> Rapid onset | Cool, sweaty skin
+<High blood sugar> Frequent urination | Fruity breath | Onset over days
+: Fast, cold and clammy means they need some candy. Hot and dry means the sugar is high.
+
+sa1 Which TWO questions are most useful for a confused diabetic patient's family?
+= "Did he take his insulin today?"
+= "When did he last eat?"
+- "What brand of meter does he use?"
+- "How long has he worked today?"
+- "Does he like sweet foods?"
+: Insulin and food are the two sides of the balance.
+
+@allergy
+
+pa2 Which finding tells you that an allergic reaction has become anaphylaxis?
+= Wheezing with hives
+- Itching at the sting site
+- Watery eyes
+- A single raised red patch
+: Two body systems (skin and breathing) are involved.
+
+tx1 What is the first drug to give in anaphylaxis?
+= Epinephrine
+- Diphenhydramine
+- Albuterol
+- Aspirin
+: Nothing else reverses both airway swelling and shock.
+
+tx2 What is the usual epinephrine auto-injector dose for a child who weighs 20 kg (44 lb)?
+= 0.15 mg
+- 0.3 mg
+- 0.5 mg
+- 1 mg
+: The 0.15 mg dose covers about 15 to 30 kg. At around 30 kg, move to 0.3 mg.
+
+tx2 Where do you inject an epinephrine auto-injector?
+= Outer middle thigh
+- Outer upper arm
+- Buttock
+- Abdomen
+: The thigh muscle has good blood flow, and you can inject through clothing.
+
+tx2 A patient feels much better 10 minutes after epinephrine and wants to go home. What should you tell her?
+= Symptoms can return, so she needs to go to the hospital
+- She is cured and can stay home
+- She should take a second injection to be sure
+- She should call if she notices hives next week
+: Epinephrine wears off in 10 to 20 minutes, and a second wave can come hours later.
+
+pa3 A man stung by a wasp has a hoarse voice and stridor. BP is 126/80. What is your next step?
+= Give epinephrine now
+- Wait, because his pressure is normal
+- Give oral diphenhydramine
+- Apply ice to the sting and observe
+: Hoarseness and stridor mean that the airway is closing. Low pressure is not required.
+
+pa2 How does anaphylaxis cause shock?
+= Vessels widen and leak fluid
+- The heart muscle dies
+- The patient bleeds internally
+- The spinal cord is damaged
+: It is a form of distributive shock.
+
+tx2 Which TWO effects should you expect after giving epinephrine?
+= Fast heart rate
+= Shaking and anxiety
+- Slow breathing
+- Pinpoint pupils
+- Low blood sugar
+: Warn the patient so that these do not frighten them.
+
+tx2 Put the treatment of anaphylaxis in order.
++ Administer epinephrine
++ Support the airway and give high-flow oxygen
++ Position flat if breathing allows
++ Transport
++ Repeat epinephrine in 5 to 15 minutes if not improving
+: Epinephrine should not wait for anything other than scene safety and recognizing the problem.
+
+pa2 Classify each patient.
+<Local or mild reaction> Itchy rash on one hand after touching latex
+<Anaphylaxis> Hives and vomiting with BP 82/44 after peanuts | Facial swelling and wheezing after an antibiotic
+: Look for more than one body system.
+
+@abd
+
+pa2 A 70-year-old man has sudden severe back pain and a pulsating mass in his abdomen. What should you do?
+= Transport quickly and avoid pressing on the mass
+- Press firmly on the mass to confirm its size
+- Have him walk to see whether it helps
+- Give him something to drink
+: This may be a leaking abdominal aortic aneurysm.
+
+pa2 A 26-year-old woman has sudden lower abdominal pain, dizziness and a pulse of 126. She missed her last period. What is the most dangerous likely cause?
+= Ruptured ectopic pregnancy
+- Bladder infection
+- Food poisoning
+- Ovarian cyst without bleeding
+: Assume pregnancy in any woman of childbearing age with abdominal pain and signs of shock.
+
+sa1 Pain that begins near the navel and moves to the right lower quadrant suggests what?
+= Appendicitis
+- Gallstones
+- Kidney stone
+- Pancreatitis
+: Fever, nausea and loss of appetite usually go with it.
+
+sa2 What do black, tarry stools suggest?
+= Bleeding in the upper digestive tract
+- Bleeding from hemorrhoids near the anus
+- A bowel obstruction
+- Dehydration
+: Blood turns black as it is digested. This is melena.
+
+tx2 Where should you avoid taking blood pressure in a dialysis patient?
+= On the arm with the fistula
+- On either leg
+- On the arm without the fistula
+- On the thigh
+: Pressure can clot or damage the access they depend on.
+
+pa3 A dialysis patient missed two sessions. He is weak and short of breath, with crackles. What is the likely problem?
+= Fluid overload and high potassium
+- Low potassium and dehydration
+- Anaphylaxis
+- An asthma attack
+: Without dialysis, water and potassium build up. High potassium can stop the heart.
+
+tx1 What can a patient with severe abdominal pain have by mouth?
+= Nothing
+- Clear water
+- Milk
+- An antacid
+: They may need surgery, and vomiting is likely.
+
+sa2 Right shoulder pain with tenderness below the right ribs after a fatty meal suggests what?
+= Gallbladder inflammation
+- Ruptured spleen
+- Appendicitis
+- Kidney stone on the right
+: The gallbladder refers pain to the right shoulder. The spleen refers to the left.
+
+tx3 A man with severe liver disease is vomiting large amounts of bright red blood. What is your priority?
+= Suction and protect the airway
+- Take a full history
+- Give oral fluids
+- Lay him flat on his back with legs up
+: Likely esophageal varices. He can drown in the blood, so airway and suction first, then treat for shock.
+
+sa2 Match each condition to the usual pain.
+[Kidney stone] Flank pain that moves to the groin
+[Pancreatitis] Upper middle pain going through to the back
+[Peritonitis] Rigid belly that hurts with any movement
+: Patients with kidney stones cannot hold still. Patients with peritonitis do not want to move.
+
+tx2 Which TWO are right for a patient who reports a recent sexual assault?
+= Treat life-threatening injuries first
+= Discourage washing or changing clothes
+- Examine the genitals for evidence
+- Question her in detail about the attacker
+- Tell bystanders what happened
+: Care, privacy and evidence preservation. Leave the detailed interview to trained personnel.
+
+@tox
+
+pa2 Pinpoint pupils, sleepiness and slow breathing suggest an overdose of what?
+= Opioids
+- Cocaine
+- Antihistamines
+- LSD
+: This is the classic opioid triad.
+
+pa2 A farm worker is drooling, crying, sweating and has pinpoint pupils after spraying crops. What do you suspect?
+= Organophosphate poisoning
+- Heat exhaustion
+- Opioid overdose
+- Severe allergic reaction
+: Wet everywhere with small pupils is SLUDGEM, a cholinergic toxidrome.
+
+sc2 What is your first step for a patient covered in liquid pesticide?
+= Protect yourself and make sure the patient is decontaminated
+- Give high-flow oxygen
+- Load the patient and drive quickly to the closest hospital
+- Check the pupils
+: Contaminated patients can poison you and shut down your ambulance.
+
+tx2 A toddler drank drain cleaner. Which action is right?
+= Do not make him vomit, and monitor the airway
+- Give syrup of ipecac
+- Give activated charcoal
+- Neutralize it with a small amount of vinegar
+: It burned going down and would burn again coming up. Charcoal does not bind alkalis.
+
+pa3 A 40-year-old with a history of drinking stopped two days ago. He is shaking, confused, sweating and seeing insects. What do you suspect?
+= Delirium tremens
+- Alcohol intoxication
+- Hypoglycemia only
+- Schizophrenia
+: It appears 2 to 4 days after the last drink and can be fatal. Check glucose as well.
+
+tx3 An opioid overdose patient woke after naloxone and wants to leave. What is your main concern?
+= The naloxone may wear off before the opioid does
+- He may develop an allergy
+- He might refuse to pay
+- Naloxone often causes a delayed heart attack
+: Breathing can stop again in 30 to 90 minutes.
+
+sa2 What information matters most in a poisoning?
+= The substance, amount and time
+- The name of the family doctor
+- Where it was purchased
+- The patient's blood type
+: Bring the container if it is safe to do so.
+
+pa2 A woman took cocaine and has chest pain. What do you expect to find?
+= Fast heart rate and high blood pressure
+- Slow heart rate and pinpoint pupils
+- Low temperature
+- Slow breathing
+: Stimulants drive the sympathetic system and can cause a heart attack, even in the young.
+
+tx2 A family of three has headaches and dizziness, and their SpO2 readings are 99%. What treatment do they need?
+= High-flow oxygen by non-rebreather
+- No oxygen, since the readings are normal
+- Oral glucose
+- Naloxone
+: Pulse oximetry cannot tell carbon monoxide from oxygen. Remove them from the house first.
+
+pa2 Match each group of signs to the substance.
+[Opioid] Pinpoint pupils and slow breathing
+[Stimulant] Wide pupils and agitation
+[Cholinergic] Drooling and tears
+[Anticholinergic] Dry, red, hot skin
+: Pupils, skin and breathing will sort most toxidromes.
+
+tx2 Put opioid overdose care in order for a patient with a pulse, breathing 4 times a minute.
++ Confirm scene safety
++ Open the airway
++ Ventilate with a BVM
++ Give intranasal naloxone
++ Reassess breathing
+: Ventilation always comes before naloxone.
+
+tx2 What number connects you to Poison Control in the US?
+= 1-800-222-1222
+- 988
+- 411
+- 1-800-424-9300
+: 988 is the crisis line. The last one is CHEMTREC for chemical spills.
+
+@psych
+
+pa2 A 72-year-old suddenly becomes confused and sees people who are not there. What should you suspect first?
+= A medical cause
+- Schizophrenia
+- Normal aging
+- Bipolar disorder
+: Sudden confusion is delirium. Look for infection, stroke, low oxygen, low sugar and medications.
+
+pa2 A patient tells you that he is thinking about ending his life. How should you respond?
+= Ask him directly whether he has a plan
+- Change the subject
+- Tell him he has a lot to live for and leave
+- Promise to keep it secret
+: Asking directly does not plant the idea. It shows concern and tells you how urgent the danger is.
+
+tx2 How should you position a patient who has been restrained?
+= On the back or side
+- Face down
+- Face down with hands behind the back
+- Between two backboards
+: Face-down restraint can stop breathing.
+
+pa3 A restrained, combative patient suddenly becomes quiet and still. What should you do?
+= Check airway, breathing and pulse right away
+- Let him rest
+- Tighten the restraints
+- Document that he has calmed down and continue
+: Sudden quiet can mean respiratory or cardiac arrest.
+
+sc2 Which behavior suggests that a patient may become violent?
+= Pacing with clenched fists
+- Crying quietly
+- Avoiding eye contact quietly
+- Speaking slowly
+: Watch posture, hands, voice and movement.
+
+tx2 A patient says that voices are telling him to hide. What is the best reply?
+= "I don't hear them, but I can see that this is frightening for you."
+- "There are no voices. Stop it."
+- "Yes, I hear them too."
+- "Yes, I hear them too. Let's find a place where they can't reach us."
+: Do not argue and do not play along. Acknowledge the feeling.
+
+op2 Which TWO should you document when a patient is restrained?
+= The reason that restraint was needed
+= How often you checked circulation and breathing
+- Your opinion of the patient
+- Which crew member was strongest
+- The brand of restraint
+: Include the method, the time, who ordered it and what you tried first.
+
+sa2 What separates delirium from dementia?
+= Delirium comes on suddenly
+- Delirium is permanent
+- Dementia begins within hours
+- Dementia is caused by infection
+: Delirium is acute and often reversible. Dementia develops over years.
+
+sc2 Put these steps in order for an agitated patient.
++ Make sure the scene is safe
++ Introduce yourself calmly from a distance
++ Listen and offer choices
++ Assess for medical causes
++ Transport with the least restraint needed
+: Restraint is the last option.

@@ -1,0 +1,201 @@
+# airway | Airway management
+> Open it, clear it, keep it open. Nothing else you do works without this.
+## Open the airway
+- **Head tilt-chin lift** when no spinal injury is suspected.
+- **Jaw thrust** when a spinal injury is suspected.
+- For infants and small children, use a **neutral or sniffing position**. Their large head flexes the neck when they lie flat, so pad under the **shoulders**.
+## Clear the airway: suction
+- Use a rigid tip (**Yankauer**) for the mouth and a soft (**French**) catheter for the nose or a stoma.
+- Measure the catheter from the corner of the mouth to the earlobe. Never go deeper than you can see.
+- Suction **on the way out**, in a circular motion.
+| Patient | Maximum suction time |
+| Adult | 15 seconds |
+| Child | 10 seconds |
+| Infant | 5 seconds |
+If there is more fluid or solid vomit than suction can handle, **roll the patient to the side** and sweep it out.
+## Keep it open: airway adjuncts
+| | Oral airway (OPA) | Nasal airway (NPA) |
+| Use for | Unresponsive with **no gag reflex** | Reduced responsiveness, gag reflex may be present |
+| Measure | Corner of mouth to earlobe or angle of the jaw | Tip of nose to earlobe |
+| Do not use when | Gag reflex is present | Severe facial trauma or suspected **skull base fracture** (relative) |
+| Insert | Upside down, then rotate 180 degrees. In children, use a tongue depressor and insert it right way up | Lubricate, bevel toward the septum, usually the right nostril first |
+If the patient gags on an OPA, take it out at once and have suction ready.
+~ You already know the NPA from CLS. Same device, same measurement. The new part is the OPA, and the rule that suspected skull base fracture (blood or clear fluid from nose or ears, raccoon eyes, bruising behind the ear) makes an NPA a poor choice.
+[order] Insert an oral airway in an adult
+Confirm there is no gag reflex
+Measure from the corner of the mouth to the earlobe
+Open the mouth with the crossed-finger technique
+Insert with the tip pointing at the roof of the mouth
+Rotate 180 degrees as it passes the soft palate
+Check that the flange rests on the lips
+: Too small pushes the tongue back. Too large presses the epiglottis over the airway.
+## Choking
+The 2025 American Heart Association guidelines changed the steps for adults and children. If you learned CPR before October 2025, this is new.
+| Patient | Severe obstruction, still responsive |
+| Adult or child over 1 | **5 back blows, then 5 abdominal thrusts**, repeat |
+| Infant under 1 | **5 back blows, then 5 chest thrusts** with the heel of one hand, repeat |
+| Late pregnancy or cannot reach around the abdomen | Use **chest thrusts** in place of abdominal thrusts |
+| Anyone who becomes unresponsive | Start **CPR**. Look in the mouth before breaths and remove only an object you can see |
+**Mild** obstruction means the patient can cough forcefully or speak. Encourage coughing and watch. **Severe** means a weak or silent cough, no speech, cyanosis.
+!! Never do a blind finger sweep. It can push the object deeper.
+?q An unresponsive trauma patient has a gag reflex, clenched teeth and snoring breaths, with no facial injury. Which adjunct fits best?
+= Nasopharyngeal airway
+* Oropharyngeal airway
+* No adjunct can be used with a gag reflex
+* A rigid suction catheter left in place
+: An NPA is tolerated with a gag reflex and does not need the mouth to open.
+
+# vent | Oxygen and ventilation
+> Choosing the right device, and breathing for someone who cannot.
+## Pick the device
+| Device | Flow | Oxygen delivered | Use it for |
+| Nasal cannula | 1 to 6 L/min | About 24 to 44% | Mild hypoxia, or a patient who cannot tolerate a mask |
+| Non-rebreather mask | 10 to 15 L/min | Up to about 90% | Adequate breathing with significant hypoxia or shock |
+| BVM with reservoir | 15 L/min | Nearly 100% | **Inadequate or absent breathing** |
+| CPAP | Per device, 5 to 10 cm H2O | Varies | Awake patient in respiratory distress who can follow commands |
+| Venturi mask | Set by the adapter | Exact, 24 to 50% | Precise dosing, mainly long COPD transports |
+Fill the non-rebreather bag before putting the mask on. The bag should not fully collapse when the patient inhales.
+**Do not give oxygen to everyone.** Give it for hypoxia (SpO2 under 94%), respiratory distress, shock, or signs of poor perfusion, and titrate to **94% or above**. For COPD, many protocols aim for 88 to 92%. **Never withhold oxygen** from a patient who clearly needs it because of COPD. Carbon monoxide and serious trauma get high-flow oxygen whatever the reading says.
+[sort] Which device?
+Nasal cannula: Mild shortness of breath, SpO2 92%, speaking in full sentences
+Non-rebreather: Suspected carbon monoxide exposure, alert, breathing 20 with good volume | Pale, cool, sweaty after a fall, breathing 24 with good volume
+BVM: Breathing 6 a minute after an overdose | Cyanotic, sleepy, breathing 38 and very shallow
+CPAP: Awake with heart failure, crackles, BP 170/90
+: Match the device to the problem. Oxygenation problem: give oxygen. Ventilation problem: move air.
+## BVM ventilation
+The mask seal is the hard part, so **two rescuers** do it far better than one. One holds the mask with both hands, the other squeezes.
+1. Open the airway and insert an adjunct.
+2. Seal the mask with the **E-C** grip: C over the mask, E lifting the jaw up into the mask.
+3. Squeeze over **1 second**, just until the **chest rises**.
+4. Let the patient exhale.
+| Patient with a pulse | Rate |
+| Adult | 1 breath every **6 seconds** (10 a minute) |
+| Child or infant | 1 breath every **2 to 3 seconds** (20 to 30 a minute) |
+| Newborn | 30 to 60 a minute |
+!! Do not hyperventilate. Extra breaths raise pressure in the chest, block blood from returning to the heart, and fill the stomach with air, which leads to vomiting.
+If the chest does not rise: **reposition** the airway, check the seal, check for an obstruction, try an adjunct. Good signs are chest rise, better color and a heart rate moving toward normal.
+[widget:breathpacer]
+## CPAP
+CPAP pushes air in under steady pressure, holds the alveoli open and moves fluid out of them. It suits **heart failure with pulmonary edema** and COPD or asthma in moderate to severe distress.
+Do **not** use it when the patient is not breathing adequately, cannot follow commands, is vomiting, has a pneumothorax or facial trauma, or has a **systolic pressure under 90**. CPAP can lower blood pressure.
+## Oxygen cylinder safety
+- Never use oil or grease near oxygen. No smoking or flames.
+- Never leave a cylinder standing on its own.
+- Full pressure is about 2,000 psi. Change the tank before it drops under the **safe residual of 200 psi**.
+**Minutes left = (gauge pressure - 200) x cylinder constant / flow rate.** The constant is 0.16 for a D cylinder, 0.28 for an E and 1.56 for an M.
+[widget:o2calc]
+## Special airways
+- **Stoma:** place a small (child-size) mask over the stoma and ventilate there. If air leaks from the mouth and nose, close them.
+- **Dentures:** leave them in if they fit well, because they help the seal. Remove them if loose.
+?q You are ventilating an adult with a BVM and the chest does not rise. What do you do first?
+= Reposition the head and reseal the mask
+* Squeeze the bag harder
+* Increase the oxygen flow
+* Ventilate faster
+: A poor airway position or leaking seal is the usual cause. Squeezing harder sends air into the stomach.
+
+# cpr | Cardiac arrest, CPR and the AED
+> Good compressions and early defibrillation save lives. This lesson follows the 2025 AHA guidelines.
+## Chain of survival
+[order] Put the links in order for an adult who collapses at home
+Recognize the arrest and call for help
+High-quality CPR
+Defibrillation
+Advanced resuscitation
+Post-arrest care
+Recovery and survivorship
+: Since 2025 the AHA teaches one chain for adults and children, in and out of the hospital.
+## Recognize arrest
+Check responsiveness. Check breathing and pulse **at the same time, for no more than 10 seconds**. **Gasping (agonal) breaths are not breathing.** Not sure about a pulse? Start CPR.
+## The numbers
+| | Adult | Child (1 to puberty) | Infant (under 1) |
+| Pulse check | Carotid | Carotid or femoral | **Brachial** |
+| Rate | 100 to 120 a minute | 100 to 120 | 100 to 120 |
+| Depth | At least 2 in, not over 2.4 in | One third of the chest, about 2 in | One third of the chest, about 1.5 in |
+| Hands | Two hands, lower half of the breastbone | One or two hands | **Two thumbs encircling**, or the **heel of one hand** |
+| Ratio, one rescuer | 30:2 | 30:2 | 30:2 |
+| Ratio, two rescuers | 30:2 | **15:2** | **15:2** |
+| Advanced airway in place | 1 breath every 6 seconds, no pauses | 1 breath every 2 to 3 seconds | 1 breath every 2 to 3 seconds |
+!! Two fingers for infant compressions is no longer recommended. The 2025 guidelines dropped it because it does not reach enough depth.
+**Quality checklist:** push hard, push fast, let the chest fully recoil, keep pauses **under 10 seconds**, do not over-ventilate, and **switch compressors every 2 minutes**.
+[widget:cprmetronome]
+For a child or infant with a **pulse under 60 and poor perfusion** despite good ventilation, start compressions.
+## Using the AED
+[widget:pads]
+[order] Use an AED on an adult in arrest
+Turn on the AED
+Expose the chest and dry it if wet
+Attach the pads
+Clear everyone and let it analyze
+Clear everyone and press shock if advised
+Resume compressions right away
+: Compressions go on while someone else sets up the AED. Do not stop to check a pulse after the shock.
+- Pads go **upper right chest** and **lower left side**. In small children and infants, use front and back if the pads would touch.
+- Use **pediatric pads** or a dose attenuator for infants and children under 8. If you have none, use adult pads.
+- Take a **medicine patch** off with a gloved hand and wipe the skin. Place pads at least an inch from a **pacemaker** bump.
+- Move the patient out of standing water. Dry the chest.
+- The AED shocks **ventricular fibrillation** and **pulseless ventricular tachycardia**. It does not shock **asystole** or **PEA**.
+[sort] Will an AED shock it?
+Shockable: Ventricular fibrillation | Pulseless ventricular tachycardia
+Not shockable: Asystole | Pulseless electrical activity
+: A flat line is not shocked. CPR and finding the cause are what help in asystole and PEA.
+## Special situations
+- **Pregnant** (uterus at or above the navel): one rescuer pushes the uterus to the patient's **left** during CPR.
+- **Drowning and children:** arrest is usually from lack of oxygen, so **breaths matter** as much as compressions.
+- **Suspected opioid overdose:** pulse but no normal breathing means ventilate and give naloxone. No pulse means CPR first. Naloxone must not delay CPR.
+- **Obesity:** same technique as anyone else.
+## If the pulse comes back (ROSC)
+Check airway and breathing, ventilate at 10 a minute if needed, aim for SpO2 of 94% or above without overdoing it, check blood pressure, keep the pads on, and transport. Be ready for another arrest.
+## When to stop CPR
+The pulse returns, someone equal or higher takes over, you are too exhausted to go on, the scene becomes unsafe, a physician orders you to stop, or a valid DNR is presented.
+?q The AED gives a shock. What do you do immediately afterwards?
+= Resume chest compressions
+* Check for a carotid pulse
+* Analyze again
+* Give two rescue breaths and wait
+: Even after a successful shock the heart pumps poorly for a minute or more. Go straight back to compressions for 2 minutes.
+
+# shock | Shock
+> Shock is poor perfusion. If you learn to spot it early, you will save people others miss.
+## Three things can fail
+Think of the pump, the pipes and the fluid.
+| Type | What failed | Examples | Clues |
+| **Hypovolemic** | Not enough fluid | Bleeding, vomiting, diarrhea, burns | Fast pulse, pale, cool, sweaty |
+| **Cardiogenic** | Pump | Heart attack, heart failure | Chest pain, crackles, low BP |
+| **Obstructive** | Blocked flow | Tension pneumothorax, cardiac tamponade, pulmonary embolism | JVD, breath sound changes |
+| **Distributive** | Pipes too wide | Sepsis, anaphylaxis, spinal injury, fainting | Often **warm, flushed** skin early |
+[sort] Which type of shock?
+Hypovolemic: Internal bleeding from a ruptured spleen | Severe dehydration
+Cardiogenic: Large heart attack
+Obstructive: Cardiac tamponade | Tension pneumothorax
+Distributive: Sepsis | Anaphylaxis | High spinal cord injury
+: Neurogenic shock is the odd one: low blood pressure with a **slow or normal pulse** and warm, dry skin below the injury.
+## Stages
+[cards]
+Compensated :: The body is keeping up. Anxious, fast pulse, fast breathing, pale cool skin, thirst, narrowing pulse pressure. **Blood pressure is still normal.**
+Decompensated :: The body is losing. **Blood pressure falls**, mental state drops, weak or absent radial pulse, labored breathing.
+Irreversible :: Organs are dying. Even full treatment may not work.
+! A falling blood pressure is a **late** sign. If a question describes a fast pulse, pale sweaty skin and anxiety with a normal pressure, call it compensated shock and move.
+**Pulse pressure** is systolic minus diastolic. It narrows in hypovolemic and obstructive shock. Under about 25% of the systolic is a warning.
+## Treatment
+[order] Treat a patient in shock from blood loss
+Control the external bleeding
+Open the airway and support breathing
+Give high-flow oxygen
+Lay the patient flat
+Keep the patient warm
+Transport rapidly and recheck every 5 minutes
+: Do these quickly and overlap them. Do most splinting on the way to the hospital.
+- **Supine** is the standard position. If the patient has trouble breathing or cardiogenic shock with fluid in the lungs, let them sit up as far as pressure allows.
+- **Keep warm.** Cold blood does not clot well. **Hypothermia, acidosis and poor clotting** together are the lethal triad.
+- Nothing by mouth.
+- **Anaphylactic shock** needs **epinephrine**. No other treatment on your ambulance fixes it.
+~ This is TCCC territory. Radial pulse and mental state as a quick shock check, hypothermia prevention, fast evacuation: all of it carries over. What is new is the medical side, where no wound is visible: sepsis, heart failure, anaphylaxis, a ruptured ectopic pregnancy.
+## Sepsis
+Suspect it with an infection plus any two of: temperature above 100.4 F or below 96.8 F, pulse over 90, breathing over 20. Confusion or low pressure makes it an emergency. Give oxygen, transport fast and give the hospital early notice.
+?q After a motorcycle crash, a man is anxious and pale with BP 118/88, pulse 124 and respirations 24. What is happening?
+= Compensated shock
+* Decompensated shock
+* Neurogenic shock
+* A normal stress response that needs no treatment
+: His pressure is still normal and his pulse pressure is narrow at 30. The fast pulse and pale skin show his body working to hold it up. Treat for shock now.

@@ -1,0 +1,488 @@
+# chestpain | Chest pressure at the office | cardiac | easy
+> Dispatch: 58-year-old man with chest pain on the second floor of an office building. The scene is reported safe.
+## HR 104 | BP 148/90 | RR 22 | SpO2 95 | Skin pale and sweaty | Mind alert
+You find him sitting at his desk with a fist against his chest. He says, "It feels like someone is sitting on me." What do you do first?
++ Introduce yourself and complete a primary assessment :: He is talking, so his airway is open. He is breathing well, and his radial pulse is fast and regular. No immediate life threats, but he looks sick.
+~ Take a full set of vital signs :: You will need them, but check airway, breathing and circulation before you reach for a cuff.
+- Ask him to walk to the elevator :: Walking makes the heart work harder. He looks pale and sweaty, so do not let him walk.
+- Give his coworker's nitroglycerin :: You have not assessed him, and it must be his own prescription.
+## HR 104 | BP 148/90 | RR 22 | SpO2 95 | Skin pale and sweaty | Mind alert
+You have ruled out immediate life threats. What will help you most now?
++ A focused history using OPQRST and SAMPLE :: It began 30 minutes ago at rest, feels like pressure, 8 out of 10, and spreads to his left arm. He takes a blood pressure pill, has his own nitroglycerin and has no allergies.
+- A rapid head-to-toe trauma exam :: There is no mechanism of injury. For a responsive medical patient, the history comes first.
+- A stroke scale :: Nothing suggests a stroke at the moment.
+~ Transport right away without asking anything :: Moving soon is right, but the history decides which medications are safe, and it takes only a minute.
+## HR 102 | BP 146/88 | RR 20 | SpO2 95 | Skin pale and sweaty | Mind alert
+His SpO2 is 95% and he is not short of breath. Which treatment should come next?
++ Aspirin 324 mg, chewed :: He has no allergy, no bleeding and no ulcer. Aspirin stops the clot from growing and is one of the most valuable things you can do.
+- Oxygen at 15 L/min by non-rebreather :: His oxygen level is normal and he is not in respiratory distress. Extra oxygen does not help.
+- Oral glucose :: He has no signs of low blood sugar.
+- CPAP :: He has no signs of pulmonary edema or respiratory distress.
+## HR 98 | BP 146/88 | RR 20 | SpO2 96 | Skin pale and sweaty | Mind alert
+He wants to take his nitroglycerin. What must you find out first?
++ His blood pressure and whether he has taken an erectile dysfunction drug :: His systolic is 146, and he has taken no such drugs. It is his prescription and it is in date, so you can assist.
+- Whether he has eaten today :: This is part of SAMPLE, but it does not decide whether nitroglycerin is safe.
+- His blood glucose :: Reasonable to know, but it does not affect this drug.
+- Whether he has had it in the past year :: His own prescription is enough. Blood pressure and drug interactions are the safety checks.
+## HR 92 | BP 128/78 | RR 18 | SpO2 96 | Skin less sweaty | Mind alert
+After one dose, his pain drops to 4. What do you do now?
++ Recheck blood pressure and pain, get a 12-lead ECG if available, and transport to a cardiac center :: You sent the ECG ahead. The hospital has the cath lab waiting when you arrive.
+- Tell him that he is probably fine and offer a refusal form :: Relief with nitroglycerin does not rule out a heart attack.
+- Give two more tablets together :: One at a time, 5 minutes apart, checking pressure each time.
+- Let him walk to the stretcher now that he feels better :: He still should not walk.
+## end
+Suspected heart attack, treated well. The keys were: rest, aspirin early, checking pressure and drug interactions before nitroglycerin, oxygen only if needed, and early notice to the right hospital.
+
+# overdose | Unresponsive in a restroom | tox | easy
+> Dispatch: man down in a gas station restroom, unresponsive. Police are on the way.
+## HR ? | BP ? | RR ? | SpO2 ? | Skin not seen yet | Mind not seen yet
+You arrive before police. The clerk says that the man went in alone 15 minutes ago. What do you do?
++ Look for hazards such as needles and weapons before you enter :: You see one syringe on the floor and nobody else inside. You and your partner step around it, wearing gloves.
+- Rush in and shake him awake :: Startling a patient after an overdose, next to a loose needle, is how EMTs get hurt.
+~ Wait outside for police no matter what :: If you saw a threat, that would be right. Here a quick look shows that you can enter safely.
+- Pick up the syringe and put it in your pocket :: Never handle a needle unless you must, and then only into a sharps container.
+## HR 58 | BP 96/60 | RR 4 | SpO2 71 | Skin blue lips, cool | Mind unresponsive
+He is on his back, blue around the lips, and breathing about 4 times a minute. He has a carotid pulse. What is your next step?
++ Open the airway and ventilate with a BVM and oxygen :: His chest rises, and his color starts to improve after several breaths.
+- Give naloxone 4 mg in the nose and wait for it to work :: It takes a few minutes. He needs oxygen now.
+- Apply a non-rebreather mask :: At 4 breaths a minute, he is not moving enough air to use it.
+- Start chest compressions :: He has a pulse, so this is respiratory arrest and not cardiac arrest.
+## HR 84 | BP 104/64 | RR 4 | SpO2 93 | Skin pinker | Mind unresponsive
+You are ventilating well. His pupils are pinpoint. What should your partner do?
++ Give naloxone 2 to 4 mg intranasally :: Your partner sprays it in while you keep ventilating.
+- Check his wallet for identification :: This can wait.
+- Give oral glucose :: Never give anything by mouth to an unresponsive patient.
+- Insert an oral airway without checking for a gag reflex :: Check first. A nasal airway may be a better choice.
+## HR 96 | BP 118/72 | RR 14 | SpO2 97 | Skin normal | Mind drowsy but answers
+Three minutes later he is breathing 14 times a minute and answers your questions. What is your goal now?
++ Monitor his breathing, check his glucose, and transport him :: His glucose is 94. You explain that the drug could outlast the naloxone.
+- Give another dose until he is wide awake :: Adequate breathing is the goal. More could cause vomiting and withdrawal.
+- Release him, since he is awake :: Naloxone can wear off before the opioid, and his breathing could stop again.
+- Leave him with police :: He is still your patient.
+## end
+Breathing came first, and naloxone second. He keeps breathing all the way to the hospital because you kept watching.
+
+# mvc | Car into a tree | trauma | medium
+> Dispatch: single car against a tree, one patient. Fire is on the way.
+## HR ? | BP ? | RR ? | SpO2 ? | Skin not seen yet | Mind not seen yet
+You arrive first. The car is on level ground, with steam coming from the hood. There are no power lines and no fuel odor. What do you do?
++ Park to protect the scene, put on PPE, and check that the car is stable :: The car is in park, and you see one patient. The front is badly crushed.
+- Climb into the back seat right away to hold his head :: Check stability, fuel, traffic and airbags before you get in.
+- Wait in the ambulance until fire arrives :: The scene has no obvious hazard you cannot manage, and the patient may be dying.
+- Cut the battery cable :: Leave this to the fire department.
+## HR 128 | BP 100/78 | RR 28 | SpO2 91 | Skin pale, cool, sweaty | Mind responds to voice
+The driver groans when you speak. The steering wheel is bent. Bright red blood is spurting from his left forearm. What comes first?
++ Control the arm bleeding with direct pressure and then a tourniquet :: Pressure does not hold it, so you place a tourniquet on the upper arm and note the time. The bleeding stops.
+- Apply a cervical collar :: He could bleed to death while you fit it.
+- Give oxygen by non-rebreather :: He needs it, but he is losing blood quickly. Stop that first.
+- Take his blood pressure :: Numbers do not stop bleeding.
+## HR 132 | BP 98/78 | RR 30 | SpO2 90 | Skin pale, cool, sweaty | Mind responds to voice
+His airway is open. He is breathing 30 times a minute with good volume, and his chest hurts. What next?
++ Give high-flow oxygen and check his chest and breath sounds :: He has bruising over the breastbone. Breath sounds are equal, and there is no open wound.
+- Start BVM ventilation :: He is moving enough air for now. Keep the BVM close, since he may tire.
+- Ask about allergies :: Finish airway, breathing and circulation first.
+- Splint his wrist :: This is not a life threat.
+## HR 134 | BP 94/76 | RR 30 | SpO2 95 | Skin pale, cool, sweaty | Mind confused
+His belly is tender and firm, and his pulse pressure is narrow. How should you get him out?
++ Rapid extrication with manual spinal support :: He is out in under a minute and on the stretcher.
+- Short backboard or vest device :: It takes too long for a patient in shock.
+- Let him climb out by himself :: He is confused, in shock and may have a spinal injury.
+- Wait for ALS before moving him :: He needs a surgeon. Meet ALS on the way if you can.
+## HR 136 | BP 92/72 | RR 30 | SpO2 96 | Skin pale, cool | Mind confused
+You have been on scene for 8 minutes. What is the best plan?
++ Keep him flat and warm, leave now for the highest-level trauma center, and give early notice :: A heart rate higher than the systolic pressure is a red criterion. The trauma team is waiting when you arrive.
+- Go to the closest small hospital :: He meets red criteria and needs a trauma center.
+- Stay to finish a detailed exam and splint everything :: Do that on the way if you have time.
+- Raise his legs and give him water :: Keep him flat and give nothing by mouth.
+## end
+He had a ruptured spleen. You stopped the bleeding you could see, recognized the bleeding you could not see, and left in under 10 minutes.
+
+# asthma | Teenager who cannot breathe | resp | medium
+> Dispatch: 16-year-old with an asthma attack at soccer practice.
+## HR 128 | BP 126/80 | RR 34 | SpO2 90 | Skin pale, sweaty | Mind alert, anxious
+She is sitting on a bench, leaning forward on her hands. She speaks two words at a time, and you hear wheezing. What is your first impression?
++ Severe respiratory distress :: Tripod position, two-word sentences and a fast rate. She is still alert, so she is not failing yet.
+- Anxiety attack :: Wheezing and low oxygen are not from anxiety.
+- Respiratory failure :: Not yet. She is alert and moving air. Watch closely for change.
+- Mild distress :: Two-word sentences mean severe.
+## HR 128 | BP 126/80 | RR 34 | SpO2 90 | Skin pale, sweaty | Mind alert, anxious
+How do you begin treatment?
++ Keep her sitting up, give oxygen, and prepare to help with her albuterol :: Her inhaler is her own and in date. She has used it twice in the past hour.
+- Lay her flat on the stretcher :: She will get worse lying down.
+- Have her breathe into a paper bag :: Dangerous. She needs oxygen.
+- Begin BVM ventilation :: She is alert and moving air. This would frighten her and is not needed yet.
+## HR 134 | BP 128/82 | RR 32 | SpO2 92 | Skin pale, sweaty | Mind alert, anxious
+Which step makes an inhaler work best?
++ Use a spacer, press as she breathes in slowly, and have her hold her breath :: More medicine reaches her lungs. Her sentences get a little longer.
+- Spray it quickly several times while she breathes out :: The medicine goes into the air.
+- Have her hold her breath and then spray :: She has to breathe in to pull it down.
+- Spray it at the back of her throat :: It is absorbed in the mouth and does little for the lungs.
+## HR 118 | BP 110/70 | RR 16 | SpO2 82 | Skin blue lips | Mind sleepy
+On the way, she stops talking and closes her eyes. The wheezing has gone. What does this mean?
++ She is in respiratory failure and needs BVM ventilation now :: You ventilate with slow breaths and time to exhale. ALS meets you on the road.
+- The albuterol worked, so let her rest :: No wheezing, blue lips and sleepiness mean almost no air is moving.
+- She needs another puff from her inhaler :: She cannot breathe it in.
+- Turn up the oxygen on her mask :: She is not moving enough air for a mask to help.
+## HR 124 | BP 116/74 | RR 12 assisted | SpO2 95 | Skin pink | Mind rouses to voice
+What is the best way to ventilate her?
++ Slow breaths with visible chest rise and time to breathe out :: Asthma traps air. Extra time to exhale prevents a collapsed lung and falling blood pressure.
+- Fast, forceful breaths :: This traps more air and can cause a tension pneumothorax.
+- 30 breaths a minute :: Far too fast for a patient with asthma.
+- Stop when her SpO2 reaches 95% :: Keep supporting her until she breathes well by herself.
+## end
+The danger sign was silence. She went from distress to failure in minutes, and you caught it.
+
+# stroke | Slurred speech at breakfast | neuro | easy
+> Dispatch: 67-year-old woman, confused, with possible stroke.
+## HR 88 | BP 186/102 | RR 18 | SpO2 96 | Skin warm, dry | Mind alert, confused
+She sits at the kitchen table. The right side of her mouth droops. Her airway is clear and she breathes normally. What do you do next?
++ Perform a stroke scale :: Right face droop, right arm drift and slurred words. All three signs are present.
+- Give aspirin :: Never give aspirin for a suspected stroke. It may be a bleed, and she may not swallow safely.
+- Give her orange juice in case her sugar is low :: She may choke. Test her glucose first.
+- Help her walk to the sofa :: She may fall.
+## HR 88 | BP 186/102 | RR 18 | SpO2 96 | Skin warm, dry | Mind alert, confused
+Her husband is there. What is the most important question to ask him?
++ "When did you last see her acting normally?" :: He says that she was fine when they had coffee at 7:40. It is now 8:15.
+- "What did she eat for breakfast?" :: Less important than the time.
+- "Has anyone in the family had a stroke?" :: This does not change what you do now.
+- "Did she sleep well?" :: This helps only if she woke up with symptoms.
+## HR 86 | BP 184/100 | RR 18 | SpO2 96 | Skin warm, dry | Mind alert, confused
+Which test should you do before you leave?
++ Blood glucose :: 118 mg/dL. Low sugar is not the cause.
+- Temperature :: Useful, but not the main mimic to rule out.
+- Capillary refill :: This does not help here.
+- Lung sounds in every position :: This would delay transport.
+## HR 86 | BP 184/100 | RR 18 | SpO2 96 | Skin warm, dry | Mind alert, confused
+What is the best plan?
++ Notify the stroke center early and transport with nothing by mouth :: You give last known well as 7:40. The CT scanner is held open for her.
+- Give oxygen at 15 L/min :: Her SpO2 is normal, so she does not need it.
+- Help her take an extra blood pressure pill :: Do not lower pressure in the field. The brain may need it.
+- Wait to see whether it goes away :: Each minute costs brain cells.
+## end
+She got clot-dissolving treatment within an hour. The most valuable thing you brought to the hospital was a time.
+
+# anaphylaxis | Reaction at a wedding | allergy | easy
+> Dispatch: 34-year-old man with an allergic reaction at a reception hall.
+## HR 126 | BP 92/58 | RR 28 | SpO2 91 | Skin red, hives | Mind alert, anxious
+He has hives all over, his lips are swollen, and his voice is hoarse. He ate a dish with shellfish 10 minutes ago. What is this?
++ Anaphylaxis :: Skin, airway, breathing and circulation are all involved.
+- A mild allergic reaction :: Hoarseness and low pressure are not mild.
+- Food poisoning :: Hives and a swollen airway do not fit.
+- A panic attack :: Panic does not cause hives or low blood pressure.
+## HR 126 | BP 92/58 | RR 28 | SpO2 91 | Skin red, hives | Mind alert, anxious
+What is your first treatment?
++ Epinephrine 0.3 mg IM in the outer thigh :: You inject through his trousers and note the time.
+- Diphenhydramine by mouth :: It is slow, does not help the airway, and he may not swallow safely.
+- Albuterol by nebulizer :: It may help the wheezing later, but it does nothing for swelling or pressure.
+- Oxygen, then watch for 10 minutes :: Oxygen is right, but waiting could be fatal.
+## HR 132 | BP 98/62 | RR 26 | SpO2 95 | Skin red, hives | Mind alert, anxious
+You give high-flow oxygen. How should you position him?
++ Flat if he can breathe comfortably, or slightly raised if he cannot :: He tolerates lying nearly flat, which helps his pressure.
+- Standing, so that he can walk to the ambulance :: Standing up suddenly in anaphylaxis can cause collapse.
+- Face down :: You lose access to his airway.
+- Sitting with his legs hanging down :: This lowers blood return to the heart when his pressure is already low.
+## HR 136 | BP 86/50 | RR 30 | SpO2 92 | Skin red, hives | Mind anxious
+Seven minutes later he is still wheezing, and his pressure is falling. What now?
++ Give a second dose of epinephrine by protocol :: Within minutes his voice clears and his pressure rises to 112/70.
+- Wait 30 minutes between doses :: A second dose can be given after 5 to 15 minutes if there is no improvement.
+- Give nitroglycerin :: This would drop his pressure further.
+- Sit him upright and give him water :: Nothing by mouth, and sitting up may worsen his pressure.
+## HR 104 | BP 118/74 | RR 18 | SpO2 98 | Skin fading hives | Mind alert
+He feels much better and wants to go back to the party. What do you say?
++ "The medicine wears off, and this can come back. You need to be watched at the hospital." :: He agrees to go. An hour later, in the emergency department, some hives return.
+- "You're all set. Avoid shellfish." :: A second reaction can happen hours later.
+- "Take a second injection home and use it if you need to." :: He needs monitoring.
+- "Sign here and enjoy the wedding." :: He can refuse, but only after you clearly explain the risk.
+## end
+You gave epinephrine first and did not wait. You also repeated it when the first dose was not enough.
+
+# diabetic | Strange behavior at the bus stop | endo | easy
+> Dispatch: man acting drunk at a bus stop. Police are on scene.
+## HR 112 | BP 138/84 | RR 18 | SpO2 98 | Skin pale, cool, sweaty | Mind confused, irritable
+An officer thinks he is intoxicated. You see a medical bracelet. What should you do?
++ Read the bracelet and assess him for a medical cause :: It says "Type 1 diabetes, takes insulin."
+- Agree that he is drunk and leave him with police :: Low sugar, head injury and stroke can all look like intoxication.
+- Restrain him :: He is irritable but not dangerous.
+- Ask the officer to test his breath and wait :: This delays finding a life threat.
+## HR 112 | BP 138/84 | RR 18 | SpO2 98 | Skin pale, cool, sweaty | Mind confused, irritable
+What test do you want now?
++ Blood glucose :: 41 mg/dL.
+- Stroke scale only :: Good to do, but check the glucose first, as it can be fixed in minutes.
+- 12-lead ECG :: Not the priority.
+- Pain scale :: He cannot answer reliably.
+## HR 112 | BP 138/84 | RR 18 | SpO2 98 | Skin pale, cool, sweaty | Mind confused, follows commands
+He can follow commands and swallow. What do you give?
++ Oral glucose between the cheek and gum :: He takes a full tube.
+- Help him inject his insulin :: Insulin would lower his sugar further and could kill him.
+- Nothing, since he is confused :: He can swallow and follow commands, so oral glucose is safe.
+- Plain water :: This does not raise his sugar.
+## HR 92 | BP 130/80 | RR 16 | SpO2 98 | Skin warm, dry | Mind alert
+Ten minutes later his glucose is 88, and he is embarrassed and alert. What next?
++ Have him eat something with protein and carbohydrates and encourage transport :: He took his insulin and missed lunch. His insulin is still working, so his sugar could fall again.
+- Tell him to skip his next three insulin doses :: You cannot change his treatment plan.
+- Cancel and leave without documenting :: Every patient contact is documented.
+- Give a second tube of glucose right away :: His sugar is now normal. Food will hold it there longer.
+## end
+Confused and sweaty is low sugar until you prove otherwise.
+
+# cardiacarrest | Collapse at the gym | cpr | medium
+> Dispatch: man collapsed on a treadmill, bystander CPR in progress.
+## HR none | BP none | RR gasping | SpO2 ? | Skin gray | Mind unresponsive
+A trainer is doing compressions. The man gasps once in a while. What does the gasping mean?
++ It is agonal breathing, so continue treating him as in cardiac arrest :: You confirm no pulse within 10 seconds and take over compressions.
+- He is starting to breathe, so stop CPR :: Agonal gasps do not move useful air.
+- He is choking :: Nothing in the story suggests it.
+- He needs a non-rebreather mask :: He is in cardiac arrest.
+## HR none | BP none | RR none | SpO2 ? | Skin gray | Mind unresponsive
+Your partner has the AED. How do you work together?
++ Keep doing compressions while your partner turns on the AED and attaches the pads :: Hands stay on the chest until the AED tells you to clear.
+- Stop compressions so that your partner can place the pads :: Each pause lets blood pressure drop to zero.
+- Do 5 minutes of CPR before you attach it :: Attach it as soon as it arrives.
+- Move him to the ambulance first :: Treat cardiac arrest where you find it when it is safe.
+## HR none | BP none | RR none | SpO2 ? | Skin gray | Mind unresponsive
+"Shock advised." You clear everyone and deliver the shock. What now?
++ Resume compressions immediately :: You do 2 more minutes before the next analysis.
+- Check the pulse :: This wastes seconds. The heart needs compressions even if the rhythm is back.
+- Shock again at once :: One shock, then CPR.
+- Remove the pads :: Leave them on.
+## HR none | BP none | RR none | SpO2 ? | Skin gray | Mind unresponsive
+You have been doing compressions for 2 minutes. What should happen during the next analysis?
++ Switch compressors :: Fresh arms, and the pause is under 10 seconds.
+- Keep the same person going, since they are doing well :: Quality falls before anyone feels it.
+- Take a blood pressure :: There is no pressure to measure.
+- Increase the ventilation rate to 30 a minute :: Extra breaths reduce blood flow. Keep 30:2.
+## HR 88 | BP 94/60 | RR 4 | SpO2 90 | Skin pale | Mind unresponsive
+After the second shock he moves, and you feel a pulse. He breathes 4 times a minute. What do you do?
++ Ventilate once every 6 seconds and leave the pads on :: SpO2 rises to 96%. You get ready to go with ALS.
+- Ventilate as fast as you can :: Over-ventilation can stop his heart again.
+- Remove the pads and let him wake up :: He could arrest again at any moment.
+- Resume compressions :: He has a pulse.
+## end
+Four things saved him: early CPR, a fast shock, very short pauses, and no over-ventilating afterwards.
+
+# birth | Baby on the way | ob | medium
+> Dispatch: 29-year-old in labor. The caller says that the baby is coming.
+## HR 108 | BP 124/76 | RR 24 | SpO2 98 | Skin warm, sweaty | Mind alert
+This is her third baby. Contractions are 2 minutes apart, and she says that she has to push. What do you do?
++ Look for crowning :: You see about 2 inches of the baby's head.
+- Load her and drive fast :: Check first. You do not want to deliver in a moving ambulance.
+- Tell her to hold her legs together :: Never try to delay a birth. It can harm the baby.
+- Have her use the bathroom :: The urge may be the baby. She could deliver there.
+## HR 112 | BP 124/76 | RR 24 | SpO2 98 | Skin warm, sweaty | Mind alert
+You will deliver here. What do you do as the head comes out?
++ Apply gentle pressure to the head to prevent a sudden delivery, and check for a cord around the neck :: The cord is loose around the neck. You slip it over the head.
+- Pull on the head :: Never pull. You can injure nerves in the neck.
+- Push back firmly to slow the birth :: Gentle support only.
+- Cut the cord right away :: It is loose, so it can slip over.
+## HR 110 | BP 122/74 | RR 22 | SpO2 98 | Skin warm | Mind alert
+The baby is born. He is limp and blue and does not cry. What do you do first?
++ Dry, warm and stimulate him while clearing and positioning the airway :: You rub his back with a towel for about 30 seconds.
+- Begin compressions :: You do not know his heart rate yet, and most babies need only warmth and stimulation.
+- Hold him upside down and slap him :: This is dangerous and outdated.
+- Finish his APGAR score :: Care comes before scoring.
+## HR 74 (baby) | BP n/a | RR gasping | SpO2 n/a | Skin blue body | Mind limp
+His heart rate is 74 and he gasps. What next?
++ Ventilate with a newborn BVM at 30 to 60 a minute :: After 30 seconds his heart rate is 130, and he starts to cry.
+- Chest compressions at 3:1 :: Only if the rate stays under 60 after 30 seconds of good ventilation.
+- Blow-by oxygen :: He is not breathing well enough for this to work.
+- Wait for the 1-minute APGAR :: He needs help now.
+## HR 118 | BP 108/66 | RR 20 | SpO2 98 | Skin slightly pale | Mind alert
+The baby is pink and on his mother's chest. The placenta has delivered, but she is bleeding steadily. What do you do?
++ Massage the top of her uterus and let the baby nurse :: The uterus firms up, and the bleeding slows. You transport both of them.
+- Pack the vagina with gauze :: This hides the bleeding and causes infection.
+- Throw the placenta away :: Take it to the hospital so they can check that it is complete.
+- Sit her up and give her a drink :: Keep her lying down and warm.
+## end
+Two patients, both doing well. Ventilation was all the baby needed, as in most cases.
+
+# pedsresp | Barking cough at 2 am | peds | medium
+> Dispatch: 2-year-old with trouble breathing.
+## HR 138 | BP n/a | RR 36 | SpO2 95 | Skin pink | Mind alert, crying
+From the doorway, you see him in his mother's lap. He is crying and looking around, with some pulling in between the ribs. What does the assessment triangle tell you?
++ Respiratory distress: normal appearance and skin, more work of breathing :: He is alert and pink, which is reassuring.
+- Respiratory failure :: His appearance is normal, so he is not failing.
+- Shock :: His skin is pink.
+- Nothing is wrong :: Retractions are not normal.
+## HR 138 | BP n/a | RR 36 | SpO2 95 | Skin pink | Mind alert, crying
+He has a cough like a seal, and you hear stridor when he cries. He has had a cold for two days, with a temperature of 100.8 F. What do you suspect?
++ Croup :: Slow start, mild fever, barking cough, right age.
+- Epiglottitis :: This brings a sudden high fever and drooling, and no barking cough.
+- Foreign body in the airway :: Usually sudden, while eating or playing, with no cold.
+- Asthma :: Asthma causes wheezing.
+## HR 136 | BP n/a | RR 36 | SpO2 95 | Skin pink | Mind alert, calmer
+How should you assess and treat him?
++ Keep him in his mother's lap, avoid upsetting him, and offer humidified oxygen :: He calms down, and the stridor at rest goes away.
+- Lay him on the stretcher and strap him down :: Crying makes the narrowed airway worse.
+- Look in his throat with a tongue depressor :: This can cause a spasm in a swollen airway.
+- Separate him from his mother to keep him quiet :: This would have the opposite effect.
+## HR 128 | BP n/a | RR 32 | SpO2 97 | Skin pink | Mind alert
+His mother says that he sounds better in the cool night air and wonders whether he needs to go. What do you say?
++ "Cool air often helps, but it can come back tonight. I recommend that he gets checked." :: He rides in a child restraint with his mother seated beside him.
+- "He is cured." :: Croup often returns on the same night.
+- "Hold him on your lap in the ambulance." :: He must be in a child restraint.
+- "Give him cough syrup and go to bed." :: This is not safe advice.
+## end
+You kept him calm, which is the main treatment for croup in the field.
+
+# sepsis | Not herself today | geri | hard
+> Dispatch: 81-year-old woman at an assisted living facility, "not acting right."
+## HR 114 | BP 96/52 | RR 26 | SpO2 92 | Skin warm, flushed | Mind drowsy, confused
+Staff say that she is normally sharp and does the crossword each day. Today she does not know where she is. What does this suggest?
++ A sudden change, so delirium from a medical cause :: "Is this normal for her?" was the right question.
+- Dementia :: Dementia develops over years, not overnight.
+- Normal aging :: Sudden confusion is never normal.
+- Depression :: Her vital signs show a serious medical problem.
+## HR 114 | BP 96/52 | RR 26 | SpO2 92 | Skin warm, flushed | Mind drowsy, confused
+Her airway is open, and she is breathing fast with good depth. What do you do?
++ Give oxygen, check blood glucose, and do a stroke scale :: Glucose is 132. The stroke scale is negative.
+- BVM ventilation :: Her breathing is adequate for now.
+- Wait for her son before starting :: She is unstable, and implied consent applies.
+- Give oral glucose :: Test first. She is also too drowsy to swallow safely.
+## HR 116 | BP 92/50 | RR 26 | SpO2 96 | Skin warm, flushed | Mind drowsy, confused
+Staff mention that she has had burning with urination for 3 days and has a urinary catheter. Her temperature is 98.9 F. What do you suspect?
++ Sepsis from a urinary infection :: Infection source, fast pulse, fast breathing, low pressure and confusion. A normal temperature does not rule it out at her age.
+- A bladder infection that can wait for her doctor :: Her blood pressure says otherwise.
+- Heat stroke :: Her temperature is normal.
+- Heart attack only :: Keep it in mind, but the picture fits sepsis.
+## HR 116 | BP 90/48 | RR 26 | SpO2 96 | Skin warm, flushed | Mind drowsy, confused
+What type of shock is this, and what do you do?
++ Distributive shock: lay her flat, keep her warm, transport quickly and call a sepsis alert :: The hospital has antibiotics ready.
+- Hypovolemic shock: look for bleeding for 10 minutes :: Nothing suggests bleeding.
+- Cardiogenic shock: assist with nitroglycerin :: This would drop her pressure further.
+- No shock, since her skin is warm :: Early septic shock has warm, flushed skin.
+## end
+There was no fever and no obvious wound, only a changed patient with abnormal vital signs. Early recognition is what saves patients with sepsis.
+
+# headinjury | Fall from a ladder | headspine | hard
+> Dispatch: 45-year-old man fell from a roof, about 15 feet.
+## HR 92 | BP 142/84 | RR 18 | SpO2 97 | Skin normal | Mind confused
+He is on the ground beside a ladder. He opens his eyes when you speak, and he keeps asking what happened. What do you do first?
++ Hold his head in line while your partner checks airway, breathing and circulation :: The airway is clear. Breathing is adequate. There is a swelling above his left ear.
+- Help him sit up :: He may have a spinal injury.
+- Take off his boots to check his feet :: Not a priority.
+- Ask bystanders to carry him to the ambulance :: Protect his spine first.
+## HR 90 | BP 146/84 | RR 18 | SpO2 97 | Skin normal | Mind confused
+He opens his eyes to voice, is confused, and follows commands. What is his GCS?
++ 13 :: Eyes 3, verbal 4, motor 6. Write down the time, since the trend matters most.
+- 15 :: He would be fully alert and oriented.
+- 10 :: Too low for a patient who follows commands and speaks in sentences.
+- 8 :: A patient with this score cannot follow commands.
+## HR 88 | BP 150/84 | RR 18 | SpO2 97 | Skin normal | Mind confused
+What should you do before moving him?
++ Check movement and feeling in all limbs, apply a collar, and restrict spinal motion :: He can move and feel everything. He is confused after a big fall, so he needs spinal motion restriction.
+- Skip the collar, because he can move his legs :: He is confused and has a blunt mechanism, so he cannot be cleared.
+- Let him walk to test his balance :: Never.
+- Strap his head down first :: Torso first, then head.
+## HR 54 | BP 204/106 | RR 10 irregular | SpO2 93 | Skin flushed | Mind responds to pain
+On the way, he vomits and then stops talking. His left pupil is wide. What is happening?
++ Rising skull pressure with herniation :: High pressure, slow pulse and irregular breathing are Cushing's triad. The lucid period before it fits an epidural bleed.
+- Shock from internal bleeding :: Shock would have low pressure and a fast pulse.
+- A stroke unrelated to the fall :: The story fits trauma.
+- Drug overdose :: One wide pupil after a head blow is an emergency in the skull.
+## HR 54 | BP 204/106 | RR 10 irregular | SpO2 89 | Skin flushed | Mind responds to pain
+What do you do right now?
++ Suction, then ventilate with oxygen, raise the head 30 degrees, and alert the trauma center :: You keep SpO2 above 94%. Your protocol allows brief ventilation at about 20 a minute for signs of herniation.
+- Lower his head and raise his legs :: This increases pressure in the skull.
+- Give aspirin :: It would worsen the bleeding.
+- Ventilate at 40 breaths a minute :: This starves the brain of blood.
+## end
+He was in surgery within the hour. You noticed the trend because you recorded his GCS early and kept checking.
+
+# stabbing | Sucking chest wound | chest | hard
+> Dispatch: stabbing outside a bar. Police report that the scene is secure.
+## HR 122 | BP 108/78 | RR 30 | SpO2 90 | Skin pale, sweaty | Mind alert, anxious
+A 24-year-old man is sitting against a wall. You see a small wound on his right chest that bubbles when he breathes. What do you do first?
++ Seal the wound with your gloved hand :: The bubbling stops. Your partner opens a chest seal.
+- Pack the wound with hemostatic gauze :: Never pack a chest wound.
+- Give oxygen by nasal cannula first :: Stop air from entering the chest first.
+- Take a full history :: There is a hole in his chest.
+## HR 122 | BP 108/78 | RR 30 | SpO2 90 | Skin pale, sweaty | Mind alert, anxious
+Which dressing do you use?
++ Vented occlusive chest seal :: It lets air out but not in.
+- Dry gauze taped on all sides :: Air passes through gauze.
+- A tourniquet around the chest :: This would stop his breathing.
+- A wet dressing :: This is for exposed organs.
+## HR 120 | BP 108/76 | RR 28 | SpO2 94 | Skin pale, sweaty | Mind alert, anxious
+The seal is on, and he has high-flow oxygen. What else do you need to look for right now?
++ Other wounds, including his back and armpits :: You find a second wound on his back and seal it. Knife wounds are easy to miss.
+- The knife :: Leave it for police.
+- His identification :: Later.
+- Old scars :: Not useful now.
+## HR 144 | BP 82/64 | RR 38 | SpO2 84 | Skin gray, sweaty | Mind very anxious
+In the ambulance he says, "I can't breathe." His neck veins bulge, and you hear nothing on the right side. What do you do?
++ Lift the edge of the chest seal to release air :: You hear a hiss. His breathing eases, and his pressure rises to 104.
+- Perform needle decompression :: This is outside the EMT scope, even if you learned it in the military.
+- Press harder on the seal :: This traps more air.
+- Lay him on his left side with his legs raised :: This does not release the trapped air.
+## HR 118 | BP 104/74 | RR 26 | SpO2 95 | Skin pale | Mind alert
+Where do you take him?
++ The highest-level trauma center available, with ALS meeting you on the way :: Penetrating injury to the torso is a red criterion.
+- The closest urgent care :: He needs a surgeon.
+- The hospital of his choice, 50 minutes away :: He needs a trauma center.
+- Stay at the scene until ALS arrives :: Meet them on the way.
+## end
+Seal, search for a second wound, watch for tension, burp. You stayed inside your scope and he lived.
+
+# mciBus | Bus on its side | mci | hard
+> Dispatch: school activity bus rollover on a two-lane road. Unknown number of injuries.
+## Patients unknown | Units 1 | Hazards unknown
+You are the first ambulance. About 25 people are in and around the bus. What do you do first?
++ Size up the scene, report what you see, establish command, and request more units :: You report a bus on its side with about 25 patients, no fire and no leaks. You ask for 8 ambulances and fire.
+- Treat the first patient you reach :: Twenty-four others would have no help on the way.
+- Load four patients and go :: This leaves the scene with nobody in charge.
+- Climb into the bus :: It has not been stabilized.
+## Patients about 25 | Units 8 on the way | Hazards none seen
+What is the fastest way to begin triage?
++ Tell everyone who can walk to go to the grassy area :: Fourteen people walk there. They are green for now, and you will recheck them.
+- Start with whoever is screaming :: Screaming means that they have an airway.
+- Take a set of vital signs on each person :: START takes 30 seconds per patient, with no cuff.
+- Ask who feels the worst :: This is not a triage system.
+## Patients 11 left | Units 8 on the way | Hazards none seen
+A coach is lying down. He is breathing 26 times a minute, his radial pulse is present, and he follows commands, but his leg is broken. Tag?
++ Yellow :: He passes 30, 2, can do, but he cannot walk.
+- Red :: All three checks are fine.
+- Green :: He cannot walk.
+- Black :: He is alive and talking.
+## Patients 10 left | Units 8 on the way | Hazards none seen
+A 7-year-old is not breathing. You open her airway, and she still does not breathe. She has a pulse. What do you do?
++ Give 5 rescue breaths :: She starts breathing on her own. You tag her red.
+- Tag her black :: JumpSTART adds rescue breaths for children with a pulse.
+- Start full CPR :: She has a pulse, and others are waiting.
+- Tag her red and move on without breaths :: She is not breathing. Give the 5 breaths first.
+## Patients 9 left | Units 3 on scene | Hazards none seen
+More crews arrive. A fire captain takes over command. What do you do?
++ Give a handover report and accept your new assignment :: You become triage officer and finish tagging.
+- Keep command because you were there first :: Command passes to the most qualified person after a face-to-face report.
+- Leave with a patient without telling anyone :: This breaks patient tracking.
+- Start treating wherever you see a need :: This is freelancing.
+## end
+All 25 patients were triaged in 9 minutes. The two best decisions were asking for help early and letting the walking wounded sort themselves.
+
+# heatstroke | Collapse on a road race | environ | medium
+> Dispatch: runner down at mile 11. Air temperature is 88 F and humid.
+## HR 158 | BP 98/54 | RR 32 | SpO2 97 | Skin hot, sweaty | Mind confused, combative
+A 31-year-old woman is swinging at volunteers and making no sense. Her skin is hot and wet. What do you suspect?
++ Heat stroke :: Altered mental status in the heat is heat stroke, even with sweating.
+- Heat exhaustion, since she is sweating :: Mental status is what separates them. Exertional heat stroke is often sweaty.
+- Psychiatric crisis :: Rule out medical causes first.
+- Dehydration only :: Her confusion makes this much more serious.
+## HR 158 | BP 98/54 | RR 32 | SpO2 97 | Skin hot, sweaty | Mind confused
+Her airway is open. A rectal temperature taken by race medical staff is 106.4 F. What is the best treatment?
++ Cold water immersion right away in the medical tent :: She goes into a tub of ice water up to her neck, with someone holding her head.
+- Drive to the hospital with the air conditioning on :: Cool first, transport second. Each minute above 105 F causes damage.
+- Give a sports drink :: She is confused and could choke.
+- Cover her with a blanket :: This traps heat.
+## HR 140 | BP 104/60 | RR 28 | SpO2 98 | Skin cooler | Mind confused
+While she cools, what should you check?
++ Blood glucose :: 84 mg/dL. Low sugar and low sodium can also cause confusion in runners.
+- Her race time :: Not useful.
+- Her pelvis for stability :: There was no trauma.
+- Capillary refill in her toes every minute :: Not a priority.
+## HR 116 | BP 112/68 | RR 20 | SpO2 98 | Skin cool | Mind alert
+Her temperature is now 101.8 F, and she knows her name and where she is. What next?
++ Remove her from the water, dry her, monitor and transport :: Stopping at around 102 F avoids overcooling.
+- Keep her in the ice until she shivers hard :: This overshoots and can cause hypothermia.
+- Let her finish the race :: Heat stroke can damage organs hours later.
+- Release her to her family :: She needs blood tests and observation.
+## end
+Cool first, transport second. Immersion brought her back in about 15 minutes.

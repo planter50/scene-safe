@@ -1,0 +1,157 @@
+# scene | Scene size-up
+> The first minute of every call, and up to a fifth of the exam. You do this before touching the patient.
+## The five things you check
+1. **Standard precautions.** Put on PPE.
+2. **Scene safety.** Yours first, then your partner, the patient and bystanders.
+3. **Mechanism of injury or nature of illness.** What happened, or what is wrong?
+4. **Number of patients.** Look for ones who are not obvious.
+5. **Additional resources.** ALS, fire, police, a second ambulance, hazmat, utility company.
+Many instructors add a sixth: **consider spinal motion restriction**.
+! When an answer choice on the exam deals with an unsafe scene, it usually comes first. You do not enter an unsafe scene. You stage at a safe distance and wait for the right people to make it safe.
+## Who do you call?
+[sort] Match the hazard to the resource
+Police: Active assault | Agitated armed person
+Fire or rescue: Patient trapped in a car | Building on fire
+Utility company: Downed power line on a car | Gas main leak
+Hazmat team: Leaking tanker with a placard | Several people collapsed near a chemical odor
+: Stay back until the right team controls the hazard. With a downed line, tell people inside the car to stay there unless it is on fire.
+## Reading the scene
+**Mechanism of injury (MOI)** applies to trauma. **Nature of illness (NOI)** applies to medical calls. Some calls are both: did the driver crash and then feel chest pain, or the other way around?
+Clues to notice: medication bottles, home oxygen, a hospital bed, drug paraphernalia, living conditions, skid marks, a broken windshield, helmet damage. Several people in one building with headaches should make you think of **carbon monoxide**. Get out, get everyone out, and call the fire department.
+~ Think of care under fire. Your first move there is to win the fight, not to treat. The civilian version is **do not enter until it is safe**, because you are not armed and you have no overwatch. The logic is the same: a second casualty helps nobody.
+## On the highway
+- Wear a high-visibility vest.
+- Park to protect the scene: block with the vehicle upstream of the crash, wheels turned away from the work area.
+- Stay uphill and upwind of leaks.
+- Watch for undeployed airbags, unstable vehicles and traffic.
+## Violence
+Knock and stand to the side of the door. Keep an exit behind you. If a scene turns violent, **leave**, even without the patient, and call police. Leaving a scene that has become dangerous is not abandonment.
+?q You arrive at a reported stabbing. Police are not there yet and a crowd is shouting. What do you do first?
+= Stage a safe distance away and wait for police to secure the scene
+* Enter quickly and move the patient to the ambulance
+* Ask the crowd who has the knife
+* Put on gloves and approach with your partner
+: The scene is not safe. Nothing else on the list matters until it is.
+?q You find four family members with headache, nausea and dizziness in a house with a gas furnace. What is your first action?
+= Leave the house and get everyone out
+* Check their pulse oximetry readings
+* Take a SAMPLE history
+* Open a window and begin oxygen inside
+: This is carbon monoxide until proven otherwise. You are breathing it too. Pulse oximetry would read falsely normal.
+
+# primary | Primary assessment
+> The biggest part of the exam, at roughly 40%. Find what is about to kill the patient and fix it right then.
+## The order
+[order] Put the primary assessment in order
+Form a general impression
+Check level of consciousness
+Control any massive external bleeding
+Open and assess the airway
+Assess breathing
+Assess circulation
+Decide on priority and transport
+: Treat each life threat when you find it, before you move on. Severe external bleeding goes ahead of the airway because it can kill in minutes.
+## General impression
+You form this from the doorway. Sick or not sick? Note age, position, color, work of breathing, obvious bleeding.
+## Level of consciousness: AVPU
+[cards]
+A, Alert :: Eyes open, aware of you. Then check orientation: person, place, time, event.
+V, Verbal :: Responds when you speak.
+P, Pain :: Responds only to a painful stimulus, such as a trapezius pinch.
+U, Unresponsive :: No response to anything. Assume the airway is at risk.
+**Oriented x4** means the patient knows who they are, where they are, when it is and what happened. Person is usually the last to go.
+## Airway
+A patient who can talk clearly has an open airway, for now. In an unresponsive patient, the tongue is the most common obstruction.
+- **No** spinal injury suspected: **head tilt-chin lift**.
+- Spinal injury suspected: **jaw thrust**. If the jaw thrust does not open the airway, use the head tilt. The airway comes first.
+- **Snoring** means the tongue is blocking. **Gurgling** means fluid, so **suction now**. **Stridor** is a high-pitched sound on inhaling that means upper airway swelling or obstruction. **Silence** can mean complete obstruction.
+## Breathing
+Ask two questions. Is the patient breathing? Is it **adequate**?
+| Adequate | Inadequate |
+| 12 to 20 a minute, regular | Under about 10 or over about 28 with poor effort |
+| Good chest rise on both sides | Shallow or unequal chest rise |
+| Quiet, no extra effort | Accessory muscles, retractions, nasal flaring, tripod position |
+| Speaks full sentences | Speaks one or two words at a time |
+| Normal color and mental state | Cyanosis, confusion, sleepiness |
+**Adequate but hypoxic or in distress:** give oxygen. **Inadequate or absent:** ventilate with a **BVM**. A mask on the face does nothing for someone who is not moving air.
+## Circulation
+Check pulse, skin and bleeding. If an unresponsive adult has **no pulse** or you are not sure within **10 seconds**, start CPR.
+Skin tells you about perfusion:
+[sort] What does the skin tell you?
+Poor perfusion or shock: Pale, cool and sweaty | Mottled
+Low oxygen: Blue lips and nail beds
+Fever or heat: Red, hot and dry
+Liver problem: Yellow skin and eyes
+: Pale, cool, clammy skin is one of the earliest signs of shock.
+## Transport decision
+**High priority (load and go):** poor general impression, unresponsive, airway or breathing trouble, signs of shock, uncontrolled bleeding, chest pain with systolic under 100, complicated childbirth, severe pain. For serious trauma, aim for **10 minutes or less** on scene.
+~ You know **MARCH**: massive hemorrhage, airway, respiration, circulation, head injury and hypothermia. EMTs use **ABC**, or **XABC** when there is exsanguinating bleeding. They agree on the main point: stop massive bleeding first. For **cardiac arrest**, the order is **CAB**, compressions first.
+! When a question asks "What should you do **next**?", find where you are in the sequence and which life threat is still unfixed. The right answer is almost never a set of vitals or a history if the patient has an airway, breathing or bleeding problem.
+?q An unresponsive man is breathing 6 times a minute with shallow breaths. What do you do?
+= Ventilate him with a BVM and high-flow oxygen
+* Apply a non-rebreather mask at 15 L/min
+* Apply a nasal cannula at 4 L/min
+* Take a full set of vital signs
+: Six shallow breaths a minute is not adequate breathing. Oxygen by mask does not help if the air is not moving. He needs you to breathe for him.
+?q You open an unresponsive patient's airway and hear gurgling. What is your next step?
+= Suction the airway
+* Begin BVM ventilation
+* Insert an oral airway
+* Give oxygen by non-rebreather
+: Gurgling is fluid. If you ventilate first, you push it into the lungs.
+
+# secondary | History, exam and reassessment
+> Once the life threats are handled, find out the rest of the story.
+## Medical or trauma? Responsive or not?
+| Patient | What to do after the primary assessment |
+| Medical, responsive | **History first**, then vitals and a focused exam |
+| Medical, unresponsive | **Rapid head-to-toe exam first**, then vitals, then history from family |
+| Trauma, significant mechanism | **Rapid full-body exam**, then vitals and history on the way |
+| Trauma, minor and isolated | **Focused exam** of the injury, then vitals and history |
+## SAMPLE
+[cards]
+S, Signs and symptoms :: Signs are what you see. Symptoms are what the patient feels.
+A, Allergies :: Medications, foods, latex, stings.
+M, Medications :: Prescription, over the counter, herbal, recreational. Ask about erectile dysfunction drugs before giving nitroglycerin.
+P, Past history :: Medical conditions, surgeries, whether this has happened before.
+L, Last oral intake :: What and when they last ate or drank.
+E, Events :: What led up to this.
+## OPQRST for pain
+[cards]
+O, Onset :: What were you doing when it began? Sudden or gradual?
+P, Provocation or palliation :: Does anything make it worse or better?
+Q, Quality :: What does it feel like? Let them use their own words.
+R, Region and radiation :: Where is it? Does it move?
+S, Severity :: 0 to 10.
+T, Time :: How long has it lasted? Constant or on and off?
+## The physical exam: DCAP-BTLS
+Look and feel for **D**eformities, **C**ontusions, **A**brasions, **P**unctures or penetrations, **B**urns, **T**enderness, **L**acerations, **S**welling.
+[order] Head-to-toe order for a trauma exam
+Head and face
+Neck
+Chest
+Abdomen
+Pelvis
+Legs
+Arms
+Back
+: Check pulse, movement and sensation in every limb. Compress the pelvis gently, once. Do not rock it, and do not press on it if the patient already reports pain there.
+Findings to know: **JVD** (swollen neck veins), **tracheal deviation** (late sign of tension pneumothorax), **crepitus** (grating), **paradoxical motion** (flail chest), **distal pulse, motor, sensation (PMS)**.
+## Breath sounds
+[cards]
+Wheezes :: High-pitched whistling, mostly on exhalation. Narrowed lower airways: asthma, COPD, allergic reaction.
+Crackles (rales) :: Fine popping, on inhalation. Fluid in the alveoli: heart failure, pneumonia.
+Rhonchi :: Low-pitched rattling. Mucus in the larger airways: COPD, bronchitis, pneumonia.
+Stridor :: High-pitched, on inhalation, heard at the neck. Upper airway: croup, foreign body, anaphylaxis.
+Absent on one side :: Pneumothorax or hemothorax.
+## Glasgow Coma Scale
+Total from 3 to 15. A score of **8 or less** means severe impairment and a threatened airway.
+[widget:gcs]
+## Reassessment
+Repeat the primary assessment, vitals, the chief complaint and check your treatments. **Every 5 minutes if unstable, every 15 if stable.** Trends matter more than any single number.
+?q You have finished the primary assessment of a responsive 60-year-old with abdominal pain and no life threats. What comes next?
+= Ask about the history of the present illness
+* Do a rapid full-body trauma exam
+* Compress the pelvis for stability
+* Repeat the primary assessment
+: For a responsive medical patient, the history gives you the most information, so it comes first.

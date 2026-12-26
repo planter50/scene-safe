@@ -1,0 +1,114 @@
+ems | Who has final responsibility for medical care in an EMS system? | The physician medical director.
+ems | Duty to act | The legal obligation to provide care, such as when you are on duty.
+safety | How long should you wash your hands? | At least 20 seconds with soap and water.
+safety | Which mask does a TB patient wear, and which do you wear? | Patient: surgical mask. You: N95.
+safety | In what order do you take off gloves and other PPE? | Gloves first, then eye protection and gown, mask last, and then wash your hands. Follow your agency's sequence.
+legal | Four elements of negligence | Duty, breach, damages, causation.
+legal | Four definitive signs of death | Decapitation, rigor mortis, dependent lividity, decomposition.
+legal | Implied consent applies to | Unresponsive patients, those without capacity, and minors in an emergency when no guardian can be reached.
+anatomy | Five sections of the spine and the number of bones | Cervical 7, thoracic 12, lumbar 5, sacral 5, coccygeal 4.
+anatomy | Cardiac output equals | Heart rate x stroke volume.
+anatomy | Minute volume equals | Respiratory rate x tidal volume.
+anatomy | Normal adult tidal volume | About 500 mL, of which 150 mL is dead space.
+anatomy | Which organs are retroperitoneal? | Mainly the kidneys, plus most of the pancreas and the abdominal aorta.
+anatomy | Which vein carries oxygen-rich blood? | The pulmonary vein. In a fetus, also the umbilical vein.
+lifespan | Lowest systolic for ages 1 to 10 | 70 + (2 x age in years).
+lifespan | Adult normal vital signs | Pulse 60 to 100, breathing 12 to 20, systolic 90 to 140.
+lifespan | Newborn normal vital signs | Pulse 100 to 180, breathing 30 to 60, systolic 50 to 70.
+scene | Five parts of the scene size-up | Precautions, safety, mechanism or nature, number of patients, resources.
+primary | Order of trauma priorities | XABC: massive bleeding, airway, breathing, circulation.
+primary | Order in cardiac arrest | CAB: compressions, airway, breathing.
+primary | Snoring, gurgling, stridor: what does each mean? | Snoring: tongue. Gurgling: fluid, so suction. Stridor: upper airway narrowing.
+primary | When do you switch from a non-rebreather to a BVM? | When breathing is too slow, too shallow or absent, or mental status falls.
+secondary | GCS eye scores | 4 spontaneous, 3 to voice, 2 to pain, 1 none.
+secondary | GCS verbal scores | 5 oriented, 4 confused, 3 inappropriate words, 2 sounds, 1 none.
+secondary | GCS motor scores | 6 obeys, 5 localizes, 4 withdraws, 3 flexion, 2 extension, 1 none.
+secondary | Reassessment interval | Every 5 minutes unstable, every 15 minutes stable.
+airway | OPA measurement | Corner of the mouth to the earlobe or angle of the jaw.
+airway | NPA measurement | Tip of the nose to the earlobe.
+airway | Suction time limits | Adult 15 s, child 10 s, infant 5 s.
+airway | Severe choking, responsive adult or child | 5 back blows, then 5 abdominal thrusts, repeat.
+airway | Severe choking, responsive infant | 5 back blows, then 5 chest thrusts, repeat.
+vent | Nasal cannula flow and oxygen | 1 to 6 L/min, about 24 to 44%.
+vent | Non-rebreather flow and oxygen | 10 to 15 L/min, up to about 90%.
+vent | Adult ventilation rate with a pulse | 1 breath every 6 seconds.
+vent | Child and infant ventilation rate with a pulse | 1 breath every 2 to 3 seconds.
+vent | CPAP contraindications | Not breathing adequately, cannot follow commands, vomiting, pneumothorax, facial trauma, systolic under 90.
+vent | First fix when the chest does not rise with a BVM | Reposition the head and reseal the mask.
+cpr | Compression rate and adult depth | 100 to 120 a minute, at least 2 inches and no more than 2.4.
+cpr | Child and infant ratio with two rescuers | 15:2.
+cpr | Newborn ratio | 3:1.
+cpr | Infant compression technique since 2025 | Two thumbs encircling, or the heel of one hand.
+cpr | Which rhythms are shockable? | Ventricular fibrillation and pulseless ventricular tachycardia.
+cpr | When do you start compressions on a child with a pulse? | Pulse under 60 with poor perfusion despite good ventilation.
+shock | Four classes of shock | Hypovolemic, cardiogenic, obstructive, distributive.
+shock | Compensated or decompensated: what is the dividing line? | Blood pressure. Once it falls, shock is decompensated.
+shock | Neurogenic shock vital signs | Low pressure, slow or normal pulse, warm dry skin.
+shock | The lethal triad in trauma | Hypothermia, acidosis, poor clotting.
+pharm | Aspirin dose for chest pain | 162 to 324 mg, chewed.
+pharm | Nitroglycerin dose and limits | 0.4 mg SL every 5 minutes, up to 3 doses, systolic at least 100, no erectile dysfunction drugs in 24 to 48 hours.
+pharm | Epinephrine auto-injector doses | Adult 0.3 mg, child (15 to 30 kg) 0.15 mg.
+pharm | Naloxone intranasal dose | 2 to 4 mg.
+pharm | Albuterol nebulizer dose | 2.5 mg.
+resp | Croup or epiglottitis: which one drools? | Epiglottitis. Croup has a barking cough.
+resp | Sudden shortness of breath with clear lungs | Think pulmonary embolism.
+resp | What does a silent chest mean in asthma? | Almost no air is moving. Ventilate with a BVM.
+cardiac | Who gets heart attacks without chest pain? | Women, older adults and people with diabetes.
+cardiac | Left or right heart failure: which causes crackles? | Left. Right causes swollen legs and JVD.
+cardiac | Aortic dissection clues | Tearing pain to the back and unequal pressures in the arms.
+neuro | Most important time in a stroke | Last known well.
+neuro | Which condition must you rule out in every possible stroke? | Low blood glucose.
+neuro | Status epilepticus | A seizure over 5 minutes, or repeated seizures without waking.
+endo | Skin in low and high blood sugar | Low: pale, cool, sweaty. High: warm, dry.
+endo | Kussmaul breathing | Deep and fast, seen in diabetic ketoacidosis.
+allergy | Two signs that the airway is closing | Hoarse voice and stridor.
+allergy | How soon can epinephrine be repeated? | After 5 to 15 minutes.
+abd | Kehr's sign | Left shoulder pain from an injured spleen.
+abd | Pain, missed period and shock | Ruptured ectopic pregnancy until proven otherwise.
+tox | Opioid triad | Pinpoint pupils, slow breathing, reduced consciousness.
+tox | Poison Control number | 1-800-222-1222.
+tox | Why is SpO2 unreliable in carbon monoxide poisoning? | The sensor reads carbon monoxide on hemoglobin as oxygen.
+psych | Never restrain a patient in which position? | Face down.
+psych | What must you rule out before calling it psychiatric? | Medical causes such as low sugar, low oxygen, stroke, infection, head injury and drugs.
+trauma | Fall height that is a yellow criterion | More than 10 feet, at any age.
+trauma | Red criterion for systolic pressure, age 65 and over | Under 110.
+trauma | Primary blast injury | The pressure wave. Hurts ears, lungs and bowel.
+bleeding | Tourniquet placement | 2 to 3 inches above the wound, not over a joint. Note the time.
+bleeding | Where do you pack wounds? | Groin, armpit, neck and shoulder.
+bleeding | Possible blood loss from pelvic and femur fractures | Pelvis 2,000 mL or more. Femur 1,000 to 1,500 mL.
+burns | Rule of nines, adult | Head 9, each arm 9, chest and abdomen 18, back 18, each leg 18, genitals 1.
+burns | Rule of nines, infant head and legs | Head 18, each leg about 13.5 to 14.
+burns | How do you dress an evisceration? | Moist sterile dressing covered with an occlusive one.
+burns | Dry chemical on the skin | Brush it off first, then flush with lots of water.
+headspine | Cushing's triad | High blood pressure, slow pulse, irregular breathing.
+headspine | Epidural or subdural: which has a lucid interval? | Epidural, which is arterial and fast.
+headspine | Which cord levels control the diaphragm? | C3, C4 and C5.
+headspine | In what order do you strap to a board? | Torso first, head last.
+chest | Tension pneumothorax or tamponade: how do you tell? | Lung sounds. Absent on one side in tension, equal in tamponade.
+chest | Flail chest | Two or more ribs broken in two or more places.
+chest | First action for a sucking chest wound | Cover it with a gloved hand.
+ortho | When do you check PMS? | Before and after splinting.
+ortho | Traction splint: use and limits | Closed mid-shaft femur fracture. Not with hip, pelvis, knee, lower leg or ankle injury.
+ortho | Hip fracture or posterior dislocation: which way does the leg turn? | Fracture: outward. Posterior dislocation: inward.
+environ | What separates heat stroke from heat exhaustion? | Altered mental status.
+environ | Where do you place heat packs? | Neck, armpits and groin.
+environ | Reverse triage applies to | Lightning strikes. Treat those without a pulse first.
+ob | Newborn heart rate under 100 | Ventilate.
+ob | Newborn heart rate under 60 after 30 seconds of ventilation | Compressions, 3:1.
+ob | Previa or abruption: which one hurts? | Abruption. Previa is painless with bright red bleeding.
+ob | What do you do for a prolapsed cord? | Raise the hips, hold the baby's head off the cord, transport.
+ob | When is preeclampsia possible? | From 20 weeks to about 6 weeks after birth.
+peds | Usual cause of cardiac arrest in children | Respiratory failure.
+peds | Slow heart rate in a sick child means | Low oxygen. Ventilate.
+peds | What does grunting mean? | Severe respiratory distress.
+geri | Drug that hides a fast pulse in shock | Beta blockers.
+geri | Delirium or dementia: which is sudden? | Delirium.
+ops | Where do most serious ambulance crashes happen? | Intersections.
+ops | Landing zone size | 100 by 100 feet.
+mci | START: respirations | Over 30 is red. None after opening the airway is black.
+mci | START: 30, 2, can do | Over 30 breaths, refill over 2 seconds or no radial pulse, cannot follow commands: red.
+mci | JumpSTART: child not breathing but with a pulse | 5 rescue breaths.
+hazmat | Where do you park at a hazmat scene? | Uphill and upwind.
+hazmat | NFPA 704 colors | Blue health, red fire, yellow reactivity, white special.
+hazmat | Which zone do EMTs work in? | Cold.
+hazmat | Nerve agent antidotes | Atropine and pralidoxime.

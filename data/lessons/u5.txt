@@ -1,0 +1,328 @@
+# trauma | Trauma and field triage
+> How forces hurt people, and how to decide where the patient goes.
+## Energy is what injures
+**Kinetic energy = half the mass x velocity squared.** Speed matters far more than weight: double the speed and the energy goes up four times.
+In a crash there are **three collisions**: the car hits something, the body hits the car, and the organs hit the inside of the body.
+| Crash type | Look for |
+| Head-on, up and over the wheel | Head, neck, chest and abdominal injuries |
+| Head-on, down and under | Knee, femur, hip and pelvis injuries |
+| Rear impact | Whiplash neck injury |
+| Side impact (T-bone) | Chest, pelvis, neck on that side |
+| Rollover | Multiple injuries, ejection risk |
+**Blunt** trauma does not break the skin and hides injuries. **Penetrating** trauma follows a path you cannot see. Look for an exit wound, but do not guess which is entry and which is exit in your report.
+## Blast injuries
+[cards]
+Primary :: The pressure wave. Hurts **air-filled** organs: ears, lungs, bowel.
+Secondary :: Flying debris.
+Tertiary :: The body is thrown into something.
+Quaternary :: Burns, crush injuries, toxic inhalation.
+## Field triage: which hospital?
+The 2021 national guideline has two groups.
+**Red (high risk): go to the highest-level trauma center available.**
+- Penetrating injury to the head, neck, torso, or upper arm or thigh
+- Skull deformity or suspected skull fracture
+- Suspected spinal injury with new loss of movement or feeling
+- Unstable chest wall or flail chest, suspected pelvic fracture, two or more long bone fractures
+- Crushed, degloved, mangled or pulseless limb, or amputation above the wrist or ankle
+- Bleeding that needs a tourniquet or packing with continuous pressure
+- Cannot follow commands (motor GCS under 6)
+- Breathing under 10 or over 29, respiratory distress, or SpO2 under 90% on room air
+- Ages 10 to 64: systolic under 90 or heart rate higher than systolic. Age 65 and over: systolic **under 110**. Ages 0 to 9: below 70 + (2 x age)
+**Yellow (moderate risk): go to a trauma center, not necessarily the highest level.**
+- Ejection, major intrusion, death of someone in the same vehicle, unrestrained small child
+- Rider thrown from a motorcycle or horse, pedestrian or cyclist thrown or run over
+- Fall from more than **10 feet**
+- EMS judgment: head impact in the very young or old, blood thinners, suspected child abuse, pregnancy over 20 weeks, burns with trauma
+[sort] Red or yellow?
+Red: Gunshot to the abdomen | Unstable pelvis | Cannot follow commands after a crash
+Yellow: Fell 15 feet, alert with normal vitals | Ejected, alert with normal vitals | On blood thinners with a minor head bump
+: Red is about what is wrong with the patient. Yellow is mostly about how it happened and who it happened to.
+## Trauma priorities
+The **golden hour** is a reminder that badly hurt patients need surgery soon. Keep scene time to about 10 minutes (the **platinum ten**), and fix only life threats before leaving.
+~ Level I trauma centers do for civilians what a Role 3 hospital does downrange. Your job is the same: stop the bleeding, protect the airway, keep them warm and move.
+?q A 70-year-old fell down the stairs. She is alert with a systolic pressure of 104. Where should she go?
+= The highest-level trauma center available
+* The nearest urgent care
+* Her own doctor
+* Any hospital, since her pressure is over 90
+: For age 65 and over, a systolic under 110 is a red criterion. Older adults often start with high pressure, so 104 may be shock.
+
+# bleeding | Bleeding control
+> The most preventable cause of trauma death, and the area where CLS gives you the best head start.
+## Types of bleeding
+[sort] Match the bleeding to the vessel
+Arterial: Bright red and spurting
+Venous: Dark red and steady
+Capillary: Slow oozing
+: Arterial bleeding is hardest to control and can kill within minutes. As pressure drops, the spurting can weaken.
+An adult usually shows signs of shock after losing 15 to 30% of blood volume. A child has far less to lose.
+## Control external bleeding
+[order] Control severe bleeding from the forearm
+Apply firm direct pressure
+Apply a tourniquet if pressure does not work or the bleeding is massive
+Tighten until the bleeding stops and the distal pulse is gone
+Write down the time
+Treat for shock and transport
+: With obvious life-threatening limb bleeding, go straight to the tourniquet.
+**Tourniquet rules**
+- Place it **2 to 3 inches above the wound**, not over a joint. If you cannot find the wound quickly, go high on the limb.
+- Tight enough that bleeding stops **and** the distal pulse is gone. If it still bleeds, tighten it or add a second one **above** the first.
+- **Write the time** on it. Leave it uncovered. Tell the hospital. **Do not loosen it in the field.**
+**Wound packing** is for places a tourniquet cannot go: **groin, armpit, neck, shoulder**. Pack gauze (hemostatic if you have it) deep into the wound and hold hard pressure for at least 3 minutes. Do not pack the chest or abdomen.
+!! Elevation and pressure points are no longer recommended for controlling bleeding.
+~ Everything above matches CLS: same tourniquet, same packing, same pressure time. The differences are small. EMTs usually begin with direct pressure when the bleeding is not massive, and you will be expected to say this in the right order on the exam.
+## Internal bleeding
+Suspect it when there are signs of shock with no wound that explains it. Look for a rigid or swollen abdomen, bruising, vomiting blood, a swollen thigh, or an unstable pelvis.
+| Injury | Possible blood loss |
+| Femur fracture | Up to about 1,000 to 1,500 mL |
+| Pelvic fracture | 2,000 mL or more |
+| Rib fracture | About 125 mL each |
+Treat for shock, bind an unstable pelvis, splint, and move quickly. Only a surgeon can fix it.
+## Nosebleed
+Sit up and **lean forward**, pinch the soft part of the nose for 10 to 15 minutes, and tell the patient not to swallow the blood. Do not pack the nose, and do not try to stop clear fluid or blood coming out after a head injury.
+?q A deep wound in the groin is bleeding heavily. Direct pressure is not working. What do you do?
+= Pack the wound with gauze and hold firm pressure
+* Put a tourniquet around the thigh below the wound
+* Raise the legs and wait
+* Cover it with an occlusive dressing
+: A standard tourniquet cannot go above the groin. This is a junctional wound, so pack it.
+
+# burns | Soft tissue injuries and burns
+> Wounds, dressings, and how to size up a burn.
+## Wound types
+[cards]
+Contusion :: A bruise. Blood under intact skin.
+Hematoma :: A larger pocket of blood under the skin.
+Abrasion :: A scrape of the top layer.
+Laceration :: A cut, jagged or smooth.
+Avulsion :: A flap of skin torn partly or fully loose. Put the flap back in place if it is clean, then dress it.
+Puncture :: Small hole, deep damage.
+Amputation :: A part cut off completely.
+Evisceration :: Organs coming through an open wound.
+Crush injury :: Long compression. When pressure comes off, **potassium** and toxins rush out and can stop the heart. Call ALS **before** release if trapped more than about 4 hours, or sooner by protocol.
+Compartment syndrome :: Pressure builds inside a muscle. **Pain out of proportion**, pain with stretching, a tight limb. A surgical emergency.
+## Special wounds
+- **Impaled object:** leave it in and stabilize it with bulky dressings. Remove it only if it is in the **cheek and blocking the airway**, or if it prevents CPR or transport.
+- **Amputated part:** wrap in **dry or slightly moist sterile gauze by protocol**, seal in a plastic bag, put the bag on ice. **Never put the part directly on ice** or in water.
+- **Evisceration:** cover with a **moist sterile dressing**, then an occlusive one. Do not push organs back in. Flex the knees if there is no spinal injury.
+- **Open neck wound:** **occlusive dressing** right away, because air can be sucked into a vein (air embolism).
+- **Animal and human bites:** always need a hospital. Think of rabies and infection.
+## Burn depth
+| Depth | Looks like | Feels |
+| Superficial (first degree) | Red, dry, no blisters | Painful |
+| Partial thickness (second) | **Blisters**, moist, mottled | **Very painful** |
+| Full thickness (third) | White, leathery or charred, dry | Little or no pain in the center |
+## Burn size: the rule of nines
+Count only **partial and full thickness** burns. For small or scattered burns, the patient's **palm and fingers equal about 1%**.
+[widget:nines]
+| Area | Adult | Infant |
+| Head and neck | 9% | 18% |
+| Each arm | 9% | 9% |
+| Chest and abdomen | 18% | 18% |
+| Back | 18% | 18% |
+| Each leg | 18% | About 13.5 to 14% |
+| Genitals | 1% | 1% |
+## Treat a burn
+[order] Treat a thermal burn
+Stop the burning and remove smoldering clothes and jewelry
+Check the airway for signs of inhalation injury
+Give high-flow oxygen
+Estimate the depth and size
+Cover with dry sterile dressings
+Keep the patient warm and transport
+: Cooling with room temperature water helps small burns early. For large burns, use **dry** dressings, because wet ones cause hypothermia.
+**Airway burn clues:** singed nose hair, soot in the mouth, hoarse voice, stridor, burned face, enclosed space. The airway can swell shut quickly, so treat this as an emergency.
+**Go to a burn center for:** full thickness burns, partial burns over 10%, burns of the face, hands, feet, genitals or major joints, burns all the way around a limb or chest, chemical, electrical or inhalation burns, and burns in children or older adults.
+- **Chemical:** brush off **dry powder first**, then flush with lots of water for at least 20 minutes. Take contaminated clothing off. Flush an eye **from the nose side outward**.
+- **Electrical:** make sure the power is off. Look for an entry and an exit wound. Damage inside is worse than what you see. **Watch for cardiac arrest.**
+?q A worker has dry lime powder on his arms. What is the first step after you put on PPE?
+= Brush off the powder
+* Flush with water at once
+* Cover with a moist dressing
+* Neutralize with vinegar
+: Dry lime reacts with small amounts of water and makes heat. Brush first, then flush with a lot of water.
+
+# headspine | Head and spine injuries
+> Protect the brain from low oxygen, low pressure and too much ventilation.
+## Head injury
+**Scalp** wounds bleed heavily. **Skull fractures** may show as deformity, clear fluid (CSF) from the nose or ears, **raccoon eyes** or **Battle's sign** (bruising behind the ear, often hours later).
+[cards]
+Concussion :: Brain shaken. Brief confusion or memory loss, headache, nausea, repeating questions. Usually no visible damage on a scan.
+Epidural hematoma :: **Arterial** bleed above the dura, often a blow to the temple. Knocked out, then a **lucid interval**, then rapid collapse.
+Subdural hematoma :: **Venous** bleed below the dura. Slower, over hours to weeks. Common in older adults, alcohol users and people on blood thinners.
+Intracerebral hematoma :: Bleeding within the brain tissue.
+Cerebral contusion :: Bruised brain tissue. Longer confusion than a concussion.
+## Rising pressure in the skull
+Early: headache, **vomiting**, change in mental state. Late: **one wide pupil**, posturing, and **Cushing's triad**:
+- **High** blood pressure
+- **Slow** pulse
+- **Irregular** breathing
+! This is the opposite of shock, where pressure is low and pulse is fast. If you see shock in a head injury patient, look for bleeding somewhere else.
+[sort] Shock or rising skull pressure?
+Shock: BP 80/50 | Pulse 130 | Pale, cool and sweaty
+Rising skull pressure: BP 200/100 | Pulse 48 | Irregular breathing | One wide pupil
+: A wide pulse pressure with a slow pulse means the brain is being squeezed.
+**Posturing:** **decorticate** (flexion, arms curl to the core) scores 3 for motor. **Decerebrate** (extension) scores 2 and is worse.
+## Treating a head injury
+1. Open the airway with a jaw thrust and restrict spinal motion.
+2. Keep SpO2 **at or above 94%**. One episode of low oxygen worsens the outcome.
+3. Ventilate at a **normal rate of 10** a minute. Hyperventilate (about 20) only with clear signs of herniation, and only if protocol allows.
+4. Keep systolic at **110 or higher** in adults. Low pressure is deadly for the brain.
+5. Raise the head of the stretcher 30 degrees if there is no shock.
+6. Have suction ready and transport to a trauma center.
+Do not press on an open or depressed skull fracture. Do not stop CSF from draining. Cover it loosely.
+## Spine injury
+Suspect it after high-energy falls and crashes, diving, or hanging, with: neck or back pain or tenderness, numbness, weakness, paralysis, or priapism.
+A cord injury at **C3 to C5** can paralyze the **diaphragm** ("three, four, five keep the diaphragm alive").
+**Neurogenic shock:** low pressure, **slow or normal pulse**, **warm dry skin** below the injury.
+## Spinal motion restriction (SMR)
+Use a **cervical collar** and keep the patient flat and still on the stretcher. The long backboard is now mainly for moving the patient, not for the ride. SMR is needed with a blunt mechanism **plus** any of: altered mental state or intoxication, midline spine pain or tenderness, neurologic signs, deformity, or a distracting injury or barrier to communication. **Penetrating trauma alone does not need SMR** because it delays care.
+[order] Apply spinal motion restriction
+Hold the head in line by hand
+Check pulse, movement and sensation in all limbs
+Measure and apply the collar
+Move the patient onto the stretcher or board as a unit
+Secure the torso, then the head
+Recheck pulse, movement and sensation
+: Do not let go of the head until the patient is fully secured. Torso goes before head. Stop moving the head into line if it causes pain, spasm or resistance, and splint it as found.
+**Helmets:** leave a snug helmet on if the airway is clear. Remove it when you cannot manage the airway, it fits loosely, or the patient is in cardiac arrest. Take football helmets and shoulder pads off together, or leave both on.
+~ CLS does not have you stop for the spine under fire. As an EMT you usually have time to do it properly. Penetrating trauma is where both agree: do not delay for spinal precautions.
+?q After a fall, a man's BP is 82/48, pulse 58, and his skin is warm and dry below the chest. He cannot move his legs. What is this?
+= Neurogenic shock
+* Hypovolemic shock
+* Cardiogenic shock
+* Rising skull pressure
+: With blood loss, the pulse would be fast and the skin pale and wet. Low pressure with a slow pulse and warm skin points to the spinal cord.
+
+# chest | Chest and abdominal trauma
+> Several injuries here kill in minutes, and a few have a simple field fix.
+## Chest injuries
+[cards]
+Open pneumothorax :: A sucking chest wound. Cover it **right away** with a gloved hand, then a **vented chest seal**.
+Simple pneumothorax :: Air in the pleural space. Sharp pain, reduced sounds on one side.
+Tension pneumothorax :: Trapped air squeezes the lung and heart. Severe distress, **absent sounds on one side**, JVD, low pressure. Tracheal deviation is late.
+Hemothorax :: Blood in the pleural space. Reduced sounds plus signs of shock, usually **flat** neck veins.
+Flail chest :: Two or more ribs broken in two or more places. The section moves the **opposite way** (paradoxical motion). Give positive pressure ventilation if breathing is inadequate.
+Cardiac tamponade :: Beck's triad: low pressure, JVD, muffled heart sounds. **Lung sounds are equal.**
+Commotio cordis :: A blow to the chest, such as a baseball, at the wrong instant causes cardiac arrest. CPR and **AED**.
+Traumatic asphyxia :: Severe crush of the chest. Purple face and neck, bloodshot eyes.
+Pulmonary contusion :: Bruised lung. Breathing gets worse over hours.
+[sort] Tension pneumothorax or tamponade?
+Tension pneumothorax: Absent breath sounds on one side | Hard to ventilate with a BVM
+Cardiac tamponade: Equal breath sounds | Muffled heart sounds
+Both: Neck veins bulging | Low blood pressure
+: Lung sounds are how you tell them apart in the field.
+[order] Treat an open chest wound
+Cover the wound with a gloved hand
+Apply a vented chest seal at the end of exhalation
+Check for an exit wound and seal it too
+Give oxygen
+Watch for tension pneumothorax and burp the dressing if it develops
+: If breathing gets worse after sealing, lift a corner to let the air out.
+~ You were taught needle chest decompression in CLS. **EMTs do not do it.** Your move is to burp the seal, support ventilation, call ALS and go. A question that offers "needle decompression" to an EMT is a trap.
+Splint rib fractures by having the patient hold a pillow. Do not wrap the chest tightly.
+## Abdominal trauma
+- Solid organs **bleed**: liver, spleen, kidneys. Hollow organs **leak**: stomach, bowel, bladder.
+- **Bruising in a seat belt pattern** suggests injury underneath.
+- **Kehr's sign** (left shoulder pain) suggests the spleen. **Cullen's sign** (bruising around the navel) and **Grey Turner's sign** (bruised flanks) suggest internal bleeding, often late.
+- Treat for shock, give nothing by mouth, keep the knees bent if comfortable, transport.
+- **Blood in the urine** suggests kidney or bladder injury.
+- **Genital injuries:** direct pressure, privacy, and never remove an impaled object.
+?q After a stabbing to the right chest you apply an occlusive dressing. Minutes later he is much more short of breath, with JVD and no sounds on the right. What do you do first?
+= Lift a corner of the dressing to release trapped air
+* Add a second dressing on top
+* Perform needle decompression
+* Lay him flat and raise his legs
+: The seal is trapping air and creating a tension pneumothorax. Burp it, then reassess.
+
+# ortho | Bone and joint injuries
+> Splinting stops pain, bleeding and further damage.
+## Terms
+[cards]
+Fracture :: Broken bone. **Open** means the skin over it is broken. **Closed** means it is intact.
+Dislocation :: A joint out of place. Very painful, usually locked.
+Sprain :: Stretched or torn **ligament** (bone to bone).
+Strain :: Stretched or torn **muscle or tendon** (muscle to bone).
+Crepitus :: Grating of bone ends. Do not try to cause it.
+Signs of a fracture: pain, deformity, swelling, bruising, crepitus, unable to use it, exposed bone.
+## Splinting rules
+[order] Splint a closed forearm fracture
+Hold the limb still by hand
+Check pulse, movement and sensation
+Measure and pad the splint
+Secure the splint, including the joints above and below
+Recheck pulse, movement and sensation
+Raise it and apply cold
+: Check PMS **before and after**. This is the most tested point about splinting.
+- For a **bone** injury, immobilize the joints above and below. For a **joint** injury, immobilize the bones above and below.
+- Splint a joint **in the position you find it**. If there is **no distal pulse**, or the limb is badly angulated, try **once** to straighten it gently. Stop if there is resistance or much more pain.
+- Cover open fractures with a moist or dry sterile dressing by protocol. Do not push bone back in.
+- If a patient is unstable, do not spend time on splints. Secure them to the board or stretcher and go.
+## Which splint?
+[sort] Pick the best device
+Traction splint: Closed mid-shaft femur fracture with no other leg injury
+Sling and swathe: Broken collarbone | Shoulder dislocation
+Pelvic binder: Unstable pelvis with low pressure
+Rigid splint: Broken forearm
+: Do **not** use a traction splint with injury to the hip, pelvis, knee, lower leg or ankle, or with a partial amputation.
+## Injuries to respect
+- **Hip fracture:** usually an older adult after a fall. The leg is **shortened and turned outward**. Pad and support with pillows or blankets.
+- **Posterior hip dislocation:** knee against the dashboard. The leg is shortened and turned **inward**.
+- **Knee dislocation:** can damage the artery behind the knee. Check the foot pulse often.
+- **Elbow fracture in a child:** high risk of nerve and artery damage.
+- **6 Ps** of poor limb circulation: **p**ain, **p**allor, **p**aresthesia (tingling), **p**aralysis, **p**ulselessness, **p**ressure or coolness.
+?q You splint a deformed ankle. The patient now says his toes are numb, and you cannot find the foot pulse you felt before. What next?
+= Loosen the splint and recheck
+* Transport without changing anything
+* Raise the leg higher
+* Apply more cold packs
+: Circulation was present before, so the splint is probably too tight. This is why you check before and after.
+
+# environ | Environmental emergencies
+> Heat, cold, water, altitude, bites and stings.
+## Losing heat
+[cards]
+Conduction :: Direct contact with something cold, such as the ground or cold water.
+Convection :: Moving air or water, such as wind.
+Radiation :: Heat given off to the surroundings.
+Evaporation :: Sweat or wet clothes drying.
+Respiration :: Warm air breathed out.
+## Hypothermia (core below 95 F or 35 C)
+| Mild | Severe |
+| Shivering, alert, fast pulse | **Shivering stops**, confused, slow pulse, stiff muscles |
+[order] Treat severe hypothermia with a pulse
+Move the patient gently out of the cold
+Remove wet clothing and cover with blankets
+Give warm humidified oxygen if available
+Check the pulse for up to 60 seconds
+Apply heat packs to the trunk, neck and groin
+Transport and handle gently
+: Rough handling can cause ventricular fibrillation. Warm the **trunk first**, never the arms and legs.
+"They are not dead until they are **warm and dead**." Follow protocol for CPR and AED use in severe hypothermia.
+**Frostbite:** skin is white, waxy and hard. Protect it with loose dry dressings. **Do not rub.** Do not rewarm if it could freeze again.
+## Heat
+| | Heat cramps | Heat exhaustion | **Heat stroke** |
+| Mental state | Normal | Normal or mildly dizzy | **Altered** |
+| Skin | Sweaty | Pale, cool, very sweaty | Hot, dry **or** sweaty |
+| Temperature | Normal | Up to about 104 F | Usually over 104 F |
+| Treatment | Rest, cool place, fluids | Cool, lie flat, fluids if alert | **Cool at once**, transport |
+!! Altered mental state in the heat is heat stroke, even if the skin is wet. For exertional heat stroke, **cold water immersion** is the best treatment: cool first, transport second.
+~ You have seen this one at training: the soldier who stops making sense on a ruck march. Ice sheets and immersion right away are the correct civilian answer too.
+## Water
+- **Drowning:** the problem is **lack of oxygen**, so start with **ventilations**. Suspect a spine injury only with diving or trauma. Do not do abdominal thrusts to remove water. Everyone goes to the hospital, because breathing can get worse later.
+- **Rescue order:** reach, throw, row, and only then go, if trained.
+- **Decompression sickness ("the bends"):** joint pain after coming up, sometimes hours later. **Air embolism:** sudden stroke-like signs within minutes of surfacing. Give high-flow oxygen, keep the patient flat, and arrange a hyperbaric chamber.
+## Altitude
+Acute mountain sickness is headache and nausea above 8,000 feet. **HACE** (brain swelling) causes confusion and stumbling. **HAPE** (lung fluid) causes breathlessness at rest and crackles. The treatment is to **go down** and give oxygen.
+## Bites, stings and lightning
+- **Pit viper** (rattlesnake, copperhead): pain and swelling. Keep calm, keep the limb still at about heart level, mark the edge of the swelling with the time. **No cutting, no suction, no ice, no tourniquet.**
+- **Coral snake:** little pain, then nerve symptoms.
+- **Black widow:** muscle cramps, rigid belly. **Brown recluse:** painless bite that turns into an ulcer.
+- **Jellyfish:** rinse with vinegar or by local protocol, then hot water.
+- **Lightning:** if several people are struck, treat the ones **without a pulse or breathing first** (reverse triage). They often respond to CPR.
+?q A roofer is confused on a hot day. His skin is hot and sweaty, and his temperature is 105.6 F. What is the priority?
+= Cool him aggressively right away
+* Give him cool water to drink
+* Let him rest in the shade and recheck in 15 minutes
+* Rule out heat stroke because he is sweating
+: Altered mental state plus high temperature is heat stroke. In exertional heat stroke, sweating is common. He should not drink while he is confused.

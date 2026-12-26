@@ -1,0 +1,516 @@
+@ems
+
+op1 Which action gives an EMT legal permission to practice in a state?
+= State licensure
+- NREMT certification
+- Completion of an EMT course
+- Employment with an ambulance service
+: Certification shows competence. Licensure is the state's legal permission.
+
+op1 A physician gives you an order over the radio during a call. What is this called?
+= Online medical control
+- Offline medical control
+- A standing order
+- Quality improvement
+: Online (direct) control is live contact with a physician. Protocols and standing orders are offline.
+
+op2 You receive a radio order for a medication dose that is much higher than your protocol allows. What should you do?
+= Repeat the order back and question it
+- Give the dose because a physician ordered it
+- Give half of the dose ordered
+- Ignore the order and say nothing
+: Repeating an order back catches errors. You should never carry out an order you believe is unsafe or outside your scope.
+
+op1 What is the main purpose of continuous quality improvement (CQI)?
+= To find and correct problems in patient care
+- To discipline crews who make mistakes
+- To reduce the cost of supplies
+- To decide which hospital gets patients
+: CQI reviews care across the system so it gets better. It is not a punishment tool.
+
+op2 You realize during transport that you gave a patient the wrong dose of a medication. What should you do first?
+= Assess the patient for effects and notify medical control
+- Wait to see whether symptoms develop before you tell anyone
+- Correct the dose on the report and tell no one
+- Tell the patient that everything is fine
+: The patient comes first, followed by honest and prompt reporting. Then document exactly what happened.
+
+op1 Which level of EMS clinician can start an IV under the national scope of practice?
+= AEMT
+- EMR
+- EMT
+- None below paramedic
+: IV access begins at the AEMT level in the national model.
+
+op2 What does your scope of practice describe?
+= The care you are legally allowed to provide
+- The care a reasonable EMT would provide in the same situation
+- The care your patient asks for
+- The equipment carried on your ambulance
+: Scope is what you may do. Standard of care is how a reasonable EMT would perform.
+
+op2 Which TWO are examples of offline medical direction?
+= Written protocols
+= Chart review by the medical director
+- A phone call to the emergency physician
+- An order given at the bedside by a physician on scene
+- A radio consult during transport
+: Offline direction happens before or after the call. Live contact with a physician is online.
+
+op1 Sort each task by the lowest level that can do it under the national scope of practice.
+[EMT] Assist with a patient's nitroglycerin | Apply CPAP
+[AEMT or paramedic] Start an IV line | Insert a supraglottic airway
+: The national model gives EMTs CPAP and assisted nitroglycerin. IVs and supraglottic airways start at AEMT. States can differ.
+
+@safety
+
+sc1 What is the most effective way to prevent the spread of infection?
+= Washing your hands
+- Wearing two pairs of gloves
+- Taking antibiotics after calls
+- Wearing a gown on every call
+: Handwashing beats every other measure, and you still do it after wearing gloves.
+
+sc2 You are treating a patient with a fever, a stiff neck and a purple rash. Besides gloves, which PPE is most important?
+= A mask and eye protection
+- Steel-toed boots
+- A hearing protector
+- Nothing more is needed
+: This may be bacterial meningitis, which spreads by droplets. Protect your nose, mouth and eyes, and mask the patient if tolerated.
+
+sc2 Blood splashes into your eye while you control bleeding. What should you do first, once you can safely hand off care?
+= Flush the eye with water for about 20 minutes
+- Finish the shift, then report it to your supervisor
+- Apply antibiotic ointment
+- Rub the eye with a clean towel
+: Flush first, then report to your infection control officer and get medical follow-up without delay.
+
+sc1 Which disease has an effective vaccine that EMTs should receive because of blood exposure?
+= Hepatitis B
+- Hepatitis C
+- HIV
+- Malaria
+: There is no vaccine for hepatitis C or HIV.
+
+op1 What is the correct body position for a power lift?
+= Back straight and locked, lifting with the legs
+- Back bent, lifting with the arms
+- Knees locked, lifting with the back
+- Feet together, twisting toward the ambulance
+: The strong muscles of the legs do the work while the spine stays straight.
+
+tx2 A car is on fire and the driver is unresponsive inside. How should you move him?
+= Emergency move
+- Non-urgent move with a scoop stretcher
+- Extrication with a vest device
+- Wait until a collar has been applied
+: Immediate danger justifies an emergency move before any assessment or spinal precautions, as long as you can reach him safely.
+
+tx2 Which patient is the best candidate for a stair chair?
+= An alert man with chest pain on the third floor
+- An unresponsive woman on the third floor
+- A man with neck pain after falling down the stairs
+- A woman in cardiac arrest in a bedroom
+: The patient must be able to sit up and have no need for spinal motion restriction or CPR.
+
+op2 A coworker has become irritable, isolates himself and has started drinking heavily after a pediatric death three weeks ago. What is the best response?
+= Talk with him privately and encourage him to get professional help
+- Tell him that stress is part of the job
+- Report him to the licensing board immediately
+- Give him space for a few months and see whether he improves by himself
+: These are signs of a stress injury. Early support from peers and professionals works.
+
+op1 What should you do with a needle right after using it?
+= Place it in a sharps container
+- Recap it with both hands
+- Set it on the bench seat until the call is done
+- Bend it and put it in the trash
+: Recapping and loose needles cause most needlestick injuries.
+
+op2 Which level of cleaning is needed for a stretcher between patients?
+= Disinfection
+- Sterilization
+- A dry wipe
+- No cleaning unless blood is visible
+: Surfaces that touch intact skin are cleaned and then disinfected after every patient.
+
+sc2 Which TWO conditions call for an N95 respirator?
+= Tuberculosis
+= Measles
+- Hepatitis B
+- HIV
+- Food poisoning
+: Tuberculosis and measles are airborne. The others do not spread through the air in ordinary contact.
+
+op2 What does the term "cumulative stress" mean?
+= Stress that builds up over many exposures
+- Stress that comes on during a single call
+- Stress that first appears years later
+- Stress that always leads to PTSD
+: Acute stress happens at the time, delayed stress shows up later, and cumulative stress adds up over time.
+
+@legal
+
+op2 A 30-year-old woman who is alert and oriented refuses care after a crash. Which TWO must you do?
+= Make sure she understands the risks of refusing
+= Document the refusal
+- Call police to make her go
+- Treat her under implied consent
+- Leave as soon as she says no
+: A capable adult can refuse, but the refusal has to be informed and written down.
+
+op1 An unresponsive man is found on a sidewalk. Under what type of consent do you treat him?
+= Implied
+- Expressed
+- Informed
+- Involuntary
+: The law assumes that an unresponsive person would want lifesaving care.
+
+op2 You leave a patient in the emergency department hallway without giving a report to anyone. What have you committed?
+= Abandonment
+- Battery
+- Slander
+- Assault
+: Care must be handed over to someone of equal or higher training.
+
+op2 Which four elements must be shown to prove negligence?
+= Duty, breach, damages, causation
+- Duty, consent, damages, intent
+- Assault, battery, breach, injury
+- Contract, breach, intent, damages
+: All four must be present. A bad outcome alone is not negligence.
+
+op2 You arrive to find an elderly man in cardiac arrest. His daughter says he has a DNR, but she cannot find it. What should you do?
+= Begin CPR while she looks and contact medical control
+- Withhold CPR because she is family
+- Withhold CPR for 10 minutes while she looks for the form
+- Give oxygen only
+: Without a valid order in front of you, start resuscitation. You can always stop later.
+
+pa2 In which patient should you withhold CPR?
+= A man with rigor mortis and dependent lividity
+- A woman with no pulse and warm skin
+- A child pulled from a cold lake 20 minutes ago
+- A man with agonal breathing and no pulse
+: Rigor and lividity are definitive signs of death. The others get full resuscitation.
+
+op1 Which of these is allowed under HIPAA?
+= Telling the receiving nurse about the patient's condition
+- Posting a photo of the scene online if no names are shown
+- Telling a neighbor what happened
+- Discussing the call with a friend
+: Sharing information for treatment is allowed. A photo of the scene can still identify a patient.
+
+op2 You make an error on a paper care report. How do you correct it?
+= Draw one line through it, initial it, and write the correction
+- Erase it and write over it
+- Cover it with correction fluid and write the new information on top
+- Throw the report away and begin again
+: The original entry has to stay readable.
+
+op2 You suspect that a 4-year-old has been abused. What are you required to do?
+= Report your suspicion as state law directs
+- Confront the parents about the injuries
+- Collect proof before you tell anyone
+- Mention it only if the hospital asks you
+: EMTs are mandated reporters in nearly every state. You need reasonable suspicion, not proof.
+
+op1 Which statement belongs in the objective part of your report?
+= Skin is pale and moist
+- "I feel like I am going to die"
+- Patient says pain is 8 out of 10
+- Patient states he feels nauseated
+: Objective findings are ones you can see, hear, feel or measure.
+
+op3 A 16-year-old has a broken arm and is stable. The parents cannot be reached. A friend's mother is present. What is the best action?
+= Treat and transport under implied consent while trying to reach the parents
+- Have the friend's mother sign the consent form, since she is an adult
+- Refuse to treat until a parent arrives
+- Let the teen sign a refusal
+: For a minor with a condition that needs care, implied consent covers treatment when no parent or guardian can be reached.
+
+sc3 At a shooting scene secured by police, your patient has a bullet hole in his shirt. How should you remove the shirt?
+= Cut around the hole, leaving it intact
+- Cut directly through the hole
+- Pull it over his head
+- Leave the shirt on and dress over it
+: Preserve evidence without delaying care. Keep the clothing in a paper bag if possible.
+
+op2 Match each term to its meaning.
+[Assault] Threatening a patient so they fear being touched
+[Battery] Applying a splint after a capable adult said no
+[False imprisonment] Transporting a capable adult against their will
+: Assault is the threat, battery is the touch, and false imprisonment is the holding.
+
+op2 A patient with a DNR order is short of breath and in pain. What should you do?
+= Provide oxygen and comfort care
+- Withhold all treatment and transport
+- Call the coroner
+- Start CPR as a precaution
+: A DNR applies to cardiac or respiratory arrest. It is not an order to do nothing.
+
+@comms
+
+op1 What should you do right after medical control gives you an order?
+= Repeat it back word for word
+- Say "copy" and proceed
+- Write it down after the call
+- Ask your partner whether it sounds right
+: Echoing the order closes the loop and catches mistakes.
+
+op1 What does the prefix "brady-" mean?
+= Slow
+- Fast
+- Without
+- Difficult
+: Bradycardia is a slow heart rate. Tachy- means fast.
+
+sa1 A wound on the thigh is closer to the knee than to the hip. How do you describe its location?
+= Distal thigh
+- Proximal thigh
+- Medial thigh
+- Superior thigh
+: Distal means farther from the trunk.
+
+sa1 Which term means difficult or labored breathing?
+= Dyspnea
+- Apnea
+- Tachypnea
+- Eupnea
+: Dys- means difficult. Apnea is no breathing and tachypnea is fast breathing.
+
+sa2 An alert patient with trouble breathing is sitting upright on the stretcher at about 50 degrees. Which position is this?
+= Fowler
+- Supine
+- Prone
+- Trendelenburg
+: Fowler is sitting up. Supine is flat on the back and prone is face down.
+
+op2 Which item should you leave out of a radio report to the hospital?
+= The patient's name
+- The patient's age
+- The chief complaint
+- Your estimated arrival time
+: Radio traffic is public, so protect the patient's identity.
+
+pa1 What is the best way to begin talking with an anxious, responsive patient?
+= Introduce yourself and ask what is bothering them
+- Tell them that there is nothing to worry about
+- Begin the physical exam without speaking
+- Ask the family to answer for them
+: Rapport starts with a name and an open question. False reassurance destroys trust.
+
+op2 You need a history from a patient who speaks only Spanish. Which option is best?
+= Use a professional interpreter service by phone
+- Speak English slowly and loudly
+- Ask the patient's 9-year-old child to interpret
+- Skip the history
+: Children and family may leave out or change details, and some questions are not suitable for them.
+
+op1 What does "NPO" mean in a care report?
+= Nothing by mouth
+- Normal pulse oximetry
+- No previous operations
+- Not physically oriented
+: NPO comes from the Latin nil per os.
+
+sa2 What does hematuria mean?
+= Blood in the urine
+- Blood in the stool
+- Vomiting blood
+- Bruising under the skin
+: -uria refers to urine. Vomiting blood is hematemesis.
+
+op2 Put these parts of a radio report in the usual order.
++ Your unit and level of care
++ Patient age, sex and chief complaint
++ History of the present illness
++ Vital signs and exam findings
++ Treatment and response
+: Identify yourself, give the headline, then the story, the findings and what you have done.
+
+pa2 How should you speak with an older patient who has hearing loss?
+= Face them and speak clearly at a normal pace
+- Shout into the better ear
+- Speak to the family and have them repeat it
+- Exaggerate each word slowly
+: Facing the patient lets them read your lips. Shouting distorts speech.
+
+@anatomy
+
+pa1 Where does gas exchange take place in the lungs?
+= Alveoli
+- Bronchi
+- Trachea
+- Bronchioles
+: Oxygen and carbon dioxide cross the thin wall between the alveoli and capillaries.
+
+pa1 Which structure covers the trachea during swallowing?
+= Epiglottis
+- Uvula
+- Larynx
+- Cricoid cartilage
+: The epiglottis is a leaf-shaped flap that keeps food out of the airway.
+
+pa2 Which chamber of the heart pumps blood to the body?
+= Left ventricle
+- Right ventricle
+- Left atrium
+- Right atrium
+: The left ventricle has the thickest wall because it pumps against the highest pressure.
+
+pa2 What is the normal stimulus to breathe in a healthy person?
+= A rise in carbon dioxide
+- A drop in carbon dioxide
+- A rise in oxygen
+- A drop in blood glucose
+: Chemoreceptors respond mainly to carbon dioxide. Hypoxic drive, from low oxygen, is the backup.
+
+pa2 A patient breathes 12 times a minute with a tidal volume of 200 mL. What is wrong?
+= The minute volume is too low
+- The respiratory rate is too fast
+- The dead space is too small
+- Nothing, because the rate is normal
+: The rate looks fine, but each breath is far below the normal 500 mL. Always judge depth along with rate.
+
+sa1 Which organ is in the left upper quadrant?
+= Spleen
+- Liver
+- Appendix
+- Gallbladder
+: The liver and gallbladder are right upper. The appendix is right lower.
+
+sa2 Which TWO are solid organs that bleed heavily when injured?
+= Liver
+= Spleen
+- Stomach
+- Bladder
+- Small intestine
+: Solid organs are full of blood. Hollow organs leak their contents.
+
+pa2 Which part of the brain controls breathing and heart rate?
+= Brainstem
+- Cerebellum
+- Cerebrum
+- Frontal lobe
+: Pressure on the brainstem is what kills patients with rising skull pressure.
+
+pa2 Which response comes from the sympathetic nervous system?
+= Fast heart rate and wide pupils
+- Slow heart rate and small pupils
+- Increased digestion
+- Constricted airways
+: Fight or flight raises heart rate, widens pupils and airways, and shifts blood away from the skin and gut.
+
+pa1 Which part of the blood carries oxygen?
+= Red blood cells
+- Platelets
+- White blood cells
+- Plasma
+: Hemoglobin in red cells carries nearly all of the oxygen.
+
+sa1 How many cervical vertebrae are there?
+= 7
+- 5
+- 12
+- 4
+: Seven cervical, twelve thoracic, five lumbar, five sacral, four coccygeal.
+
+pa3 Put these structures in the order that blood passes through them, starting from the body.
++ Right atrium
++ Right ventricle
++ Lungs
++ Left atrium
++ Left ventricle
+: Blood goes through the right side to the lungs, then through the left side to the body.
+
+pa3 What happens when cells do not get enough oxygen?
+= They switch to anaerobic metabolism and produce acid
+- They store extra glucose for later use
+- They make extra energy to compensate for the shortage
+- They release oxygen into the bloodstream
+: Anaerobic metabolism makes little energy and leaves lactic acid. This is what makes shock so damaging.
+
+sa2 Where can you feel a central pulse?
+= Femoral artery
+- Radial artery
+- Dorsalis pedis artery
+- Posterior tibial artery
+: The carotid and femoral are central. The others are peripheral.
+
+@lifespan
+
+pa2 What is the minimum acceptable systolic pressure for a 6-year-old?
+= 82 mmHg
+- 70 mmHg
+- 100 mmHg
+- 60 mmHg
+: 70 + (2 x 6) = 82.
+
+pa1 Where should you check the pulse of an unresponsive 6-month-old?
+= Brachial artery
+- Carotid artery
+- Radial artery
+- Pedal artery
+: An infant's short, chubby neck makes the carotid hard to find.
+
+pa1 Which respiratory rate is normal for an adult at rest?
+= 16
+- 8
+- 26
+- 34
+: The normal adult range is 12 to 20.
+
+pa2 Which heart rate is normal for a newborn?
+= 140
+- 70
+- 90
+- 210
+: Newborns normally run 100 to 180. A rate under 100 at birth calls for ventilation.
+
+sa2 A blood pressure cuff is much too small for the patient's arm. How will this affect the reading?
+= It will read falsely high
+- It will read falsely low
+- It will not change the reading
+- Only the diastolic will change
+: A small cuff needs more pressure to squeeze the artery. A cuff that is too large reads low.
+
+sa2 Which patient may have a falsely normal pulse oximetry reading?
+= A man rescued from a house fire
+- A woman with mild asthma
+- A man with a sprained ankle
+- A woman with a fever
+: Carbon monoxide binds to hemoglobin and the sensor reads it as oxygen.
+
+pa2 A sunken fontanelle in an infant suggests what?
+= Dehydration
+- Rising pressure in the skull
+- A skull fracture
+- A normal finding while crying
+: Bulging at rest suggests pressure. Sunken suggests fluid loss.
+
+sa2 How often should you reassess the vital signs of an unstable patient?
+= Every 5 minutes
+- Every 10 minutes
+- Every 15 minutes
+- Once before arrival
+: Every 5 minutes if unstable and every 15 if stable.
+
+pa2 What is the best way to assess a frightened 2-year-old?
+= On the parent's lap, starting at the feet
+- On the stretcher, starting at the head
+- Away from the parents
+- After restraining the arms
+: Toddlers fear separation and strangers. Begin with the least threatening part.
+
+sa2 You want an accurate respiratory rate from an alert patient. What should you do?
+= Count without telling the patient
+- Ask the patient to breathe normally
+- Count for 5 seconds and multiply by 12
+- Ask the patient what the rate usually is
+: People change how they breathe when they know they are being watched.
+
+sa2 Classify each set of vital signs.
+<Normal for age> Newborn: heart rate 150, breathing 44 | 8-year-old: heart rate 90, breathing 18 | Adult: heart rate 76, breathing 14
+<Abnormal for age> 4-year-old: heart rate 60, breathing 10 | Adult: heart rate 126, breathing 28
+: A heart rate of 60 with slow breathing in a small child is an emergency.

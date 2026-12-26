@@ -1,0 +1,146 @@
+# ob | Pregnancy, childbirth and newborns
+> Most births need very little from you. Know the few that do.
+## Terms
+[cards]
+Fundus :: The top of the uterus. At the navel by about 20 weeks.
+Cervix :: The opening that thins and opens during labor.
+Placenta :: Feeds the baby. Passes oxygen and nutrients, not blood cells.
+Umbilical cord :: Two arteries and **one vein**. The vein carries oxygen-rich blood to the baby.
+Amniotic sac :: The bag of waters.
+Crowning :: The baby's head shows at the opening. Birth is about to happen.
+Bloody show :: The mucus plug coming out as labor begins.
+Gravida and para :: Number of pregnancies, and number of births after viability.
+Meconium :: The baby's first stool. Green or brown fluid is a warning sign.
+**Stages of labor:** first, contractions until the cervix is fully open. Second, until the **baby** is born. Third, until the **placenta** is delivered.
+Pregnancy changes vitals: heart rate goes up, blood pressure drops slightly, and blood volume rises up to 50%. **A pregnant woman can lose a lot of blood before showing shock.**
+**Supine hypotensive syndrome:** the uterus presses on the vena cava. Lay patients over 20 weeks on their **left side**, or push the uterus to the left.
+## Stay or go?
+Prepare to deliver on scene if there is **crowning**, contractions **under 2 minutes apart**, an **urge to push**, or she says the baby is coming.
+## Normal delivery
+[order] Assist with a normal birth
+Put gentle pressure on the head to prevent an explosive birth
+Check for a cord around the neck and slip it over
+Guide the head down to free the upper shoulder
+Guide up to free the lower shoulder
+Hold the baby firmly, dry, warm and stimulate
+Wait at least 60 seconds, then clamp and cut the cord
+Deliver the placenta and bring it to the hospital
+: If the cord is too tight to slip over, clamp it in two places and cut between. Do not pull on the baby or the cord.
+- The placenta usually arrives within **30 minutes**. Do not wait on scene for it.
+- Up to 500 mL of blood loss is normal. For more than that, **massage the fundus** firmly, let the baby nurse, treat for shock, and transport.
+- Do not suction routinely. Suction the **mouth, then the nose**, only if there is an obstruction or you need to ventilate.
+## The newborn
+Dry, warm, position, stimulate. Then:
+| Finding | Action |
+| Breathing well, heart rate over 100 | Skin to skin with mother, keep warm |
+| Heart rate **under 100**, gasping or not breathing | **Ventilate with BVM**, 30 to 60 a minute, room air at first |
+| Heart rate **under 60** after 30 seconds of good ventilation | **Compressions 3:1**, 120 events a minute |
+! The 2025 AHA and AAP guideline gives newborn ventilation as 30 to 60 breaths a minute. Many textbooks still say 40 to 60, so a rate of 40 to 60 is right by either source.
+Blue hands and feet (acrocyanosis) are normal at first. A blue chest or face is not.
+**APGAR** at **1 and 5 minutes**. Never delay resuscitation to score it.
+[widget:apgar]
+## Complications
+[sort] What do you do?
+Go now, lift the baby off the cord: Prolapsed cord
+Support the body, make an airway with your fingers: Breech with the head stuck
+Knees to chest and push above the pubic bone: Shoulder dystocia
+Left side, dim lights, no siren if possible: Severe preeclampsia
+: **Prolapsed cord:** knees to chest or hips raised, gloved hand holds the baby's head off the cord, keep the cord moist, transport quickly. A single arm or leg showing cannot be delivered in the field.
+[cards]
+Placenta previa :: The placenta covers the cervix. **Painless bright red** bleeding.
+Placental abruption :: The placenta tears off early. **Severe pain**, rigid belly, little visible blood, shock. Often after trauma or with high blood pressure.
+Preeclampsia :: After 20 weeks. Pressure of **140/90 or more**, headache, vision changes, swelling.
+Eclampsia :: Preeclampsia **with seizures**. Left side, oxygen, protect the airway, call ALS for magnesium.
+Uterine rupture :: Sudden tearing pain in labor, then contractions stop. Shock.
+Miscarriage :: Loss before 20 weeks. Bring any tissue to the hospital. Be kind.
+Nuchal cord :: The cord is around the baby's neck.
+Never pack the vagina. Put pads on the outside. Preeclampsia can happen up to 6 weeks **after** birth.
+?q A newborn is dry and warm but limp, with a heart rate of 80 and gasping. What do you do?
+= Ventilate with a BVM at 30 to 60 a minute
+* Start chest compressions
+* Give blow-by oxygen and wait 5 minutes
+* Finish the APGAR score first
+: A heart rate under 100 or gasping needs ventilation. Most newborns improve with this alone. Compressions are for a rate under 60 after good ventilation.
+
+# peds | Children
+> Children are not small adults. They compensate well, then crash fast.
+## The pediatric assessment triangle
+Do this from the doorway, before touching the child.
+[cards]
+Appearance :: **TICLS**: tone, interactiveness, consolability, look or gaze, speech or cry.
+Work of breathing :: Nasal flaring, retractions, head bobbing, grunting, tripod position, noisy breathing.
+Circulation to skin :: Pale, mottled or blue.
+| Findings | Likely problem |
+| Normal appearance, more work of breathing | Respiratory distress |
+| Abnormal appearance, abnormal breathing | Respiratory **failure** |
+| Abnormal appearance, abnormal skin | Shock |
+| Only appearance abnormal | Brain, sugar, or poisoning |
+## What is different
+- Large **tongue**, small airway, floppy epiglottis. A little swelling matters a lot.
+- Large **head**: heavy heat loss, more head injuries, pad **under the shoulders** when lying flat.
+- Soft ribs, so lungs can be injured **without broken ribs**.
+- Belly breathers. Anything that pushes on the abdomen makes breathing harder.
+- Large skin surface: they lose heat quickly.
+- **Respiratory failure is the usual cause of cardiac arrest in children.** Fix breathing and you prevent arrest.
+!! A **slow heart rate in a sick child means low oxygen** until proven otherwise. Ventilate first. If it stays under 60 with poor perfusion, start CPR.
+**Grunting** is a child trying to hold the alveoli open. It means severe distress.
+## Shock in children
+Low blood pressure is a **late** sign. Early signs: fast pulse, capillary refill over 2 seconds, cool mottled skin, sleepiness, fewer wet diapers, no tears, sunken fontanelle. The most common cause worldwide is dehydration from vomiting and diarrhea.
+## Common problems
+[sort] Croup or epiglottitis?
+Croup: Barking cough | Slow start after a cold | Low fever
+Epiglottitis: Drooling | Sudden high fever | Sits forward and will not speak
+: Keep both calm and on a parent's lap. Do not look in the throat of a drooling child.
+- **Fever with a stiff neck or purple spots** suggests **meningitis**. Put on a mask.
+- **SIDS:** unexplained death under age 1, usually during sleep. Start resuscitation unless there are clear signs of death, look at the scene without accusing, and support the family.
+- **BRUE:** a brief event in an infant with color change, limpness or not breathing that has stopped. Always transport, even if the baby looks fine.
+## Suspected abuse
+Look for injuries that do not fit the story or the child's age, bruises at different stages, burns with clean edges (immersion), bruises on the torso, ears or neck, a delay in seeking care, or a story that changes. **Shaken infants** may have a bulging fontanelle and no visible injury. Do not confront the caregiver. Treat, transport, document facts and **report** as your state requires.
+## Working with children
+Get to eye level, keep the parent close, explain honestly, show the equipment on a toy, and do the scary parts last. Assess young children **toe to head**. Use a **length-based tape** for size and doses.
+?q A 2-year-old with trouble breathing is limp and pale with a heart rate of 54 and shallow breaths. What do you do first?
+= Ventilate with a BVM and oxygen
+* Apply the AED at once
+* Give blow-by oxygen
+* Take a blood pressure
+: Slow heart rate in a child is caused by low oxygen. Ventilate first. If the rate stays under 60 with poor perfusion, begin compressions.
+
+# geri | Older adults and special needs
+> Quiet symptoms, many medications, and patients who know their own equipment better than you do.
+## What aging changes
+- Stiff vessels and a weaker heart: slower to compensate. **Beta blockers can keep the pulse normal in shock.**
+- Weak cough and stiff chest: more pneumonia.
+- Thin skin and brittle bones (**osteoporosis**): minor falls cause fractures.
+- Brain shrinks: more space for a slow **subdural** bleed.
+- Less pain sensation: silent heart attacks, mild pain with a serious belly problem.
+- Weaker immune system: **sepsis with no fever**.
+**Polypharmacy** means taking many medications. Bring all of them or a list.
+The **GEMS diamond**: **G**eriatric patient, **E**nvironment, **M**edical assessment, **S**ocial assessment.
+[sort] Delirium or dementia?
+Delirium: Started today | Comes and goes | Often reversible
+Dementia: Years of slow decline | Usually permanent
+: Ask the family, "Is this normal for them?" A sudden change is an emergency.
+## Falls
+Always ask **why** they fell. A heart rhythm problem, stroke, low sugar or a new medication may be the real call. Ask about **blood thinners**.
+## Elder abuse
+Watch for unexplained bruises, poor hygiene, pressure sores, dehydration, a caregiver who will not let the patient speak, or missing money. Abuse can be physical, emotional, sexual, financial or neglect. Report it.
+## Patients with special equipment
+[cards]
+Tracheostomy trouble: DOPE :: **D**islodged, **O**bstructed, **P**neumothorax, **E**quipment. Suction first. If that does not work, ventilate through or over the stoma.
+Home ventilator failing :: Take the patient off it and use a **BVM**. Fix the patient, not the machine.
+Feeding tube :: Risk of aspiration. Transport sitting up. Stop the feeding.
+VP shunt :: Drains fluid from the brain. A blockage causes headache, vomiting and sleepiness.
+Central line :: If it is bleeding or broken, clamp it or press on it. Do not use it.
+Ostomy bag :: Collects stool or urine on the abdomen. Keep it clean and upright.
+- **Autism:** reduce noise and light, use one calm voice, short sentences, and explain before you touch. Ask the caregiver what works.
+- **Intellectual disability:** speak to the patient first, then the caregiver.
+- **Hearing loss:** face them, write notes, use an interpreter.
+- **Obesity:** position with the head raised, use the right size equipment, call early for lifting help.
+- **Hospice:** comfort is the goal. Find the DNR or POLST and be gentle with the family.
+**The caregiver is your best resource.** Ask, "What is different today?"
+?q A home ventilator alarm is sounding and the patient is turning blue. What do you do first?
+= Disconnect the ventilator and use a BVM
+* Look for the ventilator's instruction manual
+* Reset the ventilator and wait
+* Call the equipment company
+: The patient needs air now. Ventilate by hand, then work out what is wrong with the machine.

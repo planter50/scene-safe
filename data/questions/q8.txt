@@ -1,0 +1,715 @@
+@scene
+
+sc2 Sort each finding by what you should do about it.
+[Do not approach] Armed person in the yard | Smoke and a chemical smell from a truck
+[Approach with standard precautions] Alert man with a cut hand in a kitchen | Woman with a cough in a quiet home
+: If the scene can hurt you, stage until it is controlled.
+
+sc3 You are inside treating a man with chest pain when you hear two people begin to fight in the next room. What is the best action?
+= Move the patient out with you if you can do so quickly, and call police
+- Keep treating, since the fight does not involve him
+- Send your partner to break up the fight
+- Lock the door and finish your full assessment
+: Scene safety is ongoing. If you cannot move him at once, leave and come back with police.
+
+sc3 A two-car crash has four patients. You have one ambulance with two EMTs. What should you do first after confirming safety?
+= Call for more ambulances and begin triage
+- Load the two worst patients and go to the hospital
+- Begin CPR on the driver who has no pulse
+- Ask uninjured bystanders to drive the others
+: Your resources do not match your patients, so call for more and find out who is the most critical.
+
+sc2 Which TWO clues at the scene suggest a medical cause for a fall?
+= Pill bottles for a heart rhythm problem on the counter
+= A witness who saw him pass out before he fell
+- A wet floor with a mop nearby
+- A loose rug at the top of the stairs
+- A broken stair rail
+: The last three suggest a trip or slip. The first two suggest that he lost consciousness first.
+
+sc2 You are first at a crash on a dark highway. Put your actions in order.
++ Put on a high-visibility vest and gloves
++ Park to block the scene from traffic
++ Look for hazards such as fuel, fire and power lines
++ Count the patients
++ Request additional help
+: Vest and PPE go on before you step out.
+
+sc2 How far should you stay from a downed power line until the utility company arrives?
+= Well back, at least one full span between poles
+- About 5 feet
+- About 10 feet, as long as it is not sparking
+- Any distance is safe if you wear rubber gloves
+: Lines can jump or energize the ground around them. A quiet line can still be live.
+
+sc1 What does "nature of illness" describe?
+= The general type of medical problem
+- The way that a person was injured
+- The patient's medical history
+- The severity of the pain
+: Mechanism of injury is for trauma. Nature of illness is for medical calls.
+
+sc3 A man collapsed in a grain silo, and a coworker who climbed in after him also collapsed. What does this tell you?
+= The air inside is probably dangerous
+- Both have the same heart condition
+- The second man fainted from stress
+- The ladder is probably unstable
+: More than one victim in an enclosed space means toxic gas or lack of oxygen. Nobody goes in without breathing equipment.
+
+sc2 Match the PPE to the situation.
+[Gloves only] Taking a blood pressure on a patient with dry intact skin and no cough
+[Gloves, mask, eye protection and gown] Assisting with childbirth
+[N95 respirator and gloves] Transporting a patient with suspected tuberculosis
+: Think about what could splash and what could float.
+
+sc3 Your ambulance arrives at a shooting. Dispatch says that police are "on scene." What should you confirm before going in?
+= That police have told you the scene is secure
+- That the shooter has left the state
+- That the victim is still alive
+- That a supervisor is on the way
+: On scene and secure are different things. Wait for a clear statement.
+
+@safety
+
+sc2 Which TWO are correct when lifting a heavy patient?
+= Keep the weight close to your body
+= Call for more help before you lift
+- Twist at the waist to save time
+- Hold your breath during the whole lift
+- Lift with your arms extended
+: Most EMS back injuries are preventable.
+
+op2 Three weeks after a hard call, an EMT has nightmares and avoids the street where it happened. What is this most likely?
+= A delayed stress reaction
+- An acute stress reaction
+- Normal fatigue
+- Cumulative stress from years of work
+: Symptoms that appear or persist well after a single event suggest a delayed reaction and deserve professional help.
+
+sc2 Put the steps after a needlestick in order.
++ Hand off patient care if it is safe
++ Wash the area with soap and water
++ Report to the infection control officer
++ Get a medical evaluation
++ Complete the documentation
+: Treatment for possible HIV exposure works best within hours, so do not wait until the end of your shift.
+
+op1 Which vaccine should an EMT get every year?
+= Influenza
+- Hepatitis B
+- Tetanus
+- Measles
+: Tetanus boosters are about every 10 years. Hepatitis B and measles are given as a series.
+
+tx2 Match each move to the situation.
+[Emergency move] Patient beside a burning car
+[Urgent move] Patient in shock in a stable crashed car
+[Non-urgent move] Stable patient with knee pain on a couch
+: Immediate danger, urgent patient condition, or no rush.
+
+@legal
+
+op3 Which TWO patients may legally refuse care?
+= A 40-year-old who is alert, oriented and understands the risks
+= A 17-year-old who is emancipated and understands the risks
+- A 50-year-old with a glucose of 38 who is confused
+- A 30-year-old who is too drunk to say where he is
+- A 15-year-old who does not want his parents called
+: Refusal needs both legal standing and decision-making capacity.
+
+op2 You arrive on a call off duty in a state where you have no duty to act. You begin to help. What are you now expected to do?
+= Continue until someone of equal or higher training takes over
+- Leave whenever you like, because you are off duty
+- Provide paramedic-level care if you know how
+- Transport the patient in your own car
+: Once you begin care, you have a duty to continue. Good Samaritan laws generally protect care given in good faith and within your training.
+
+op2 Which statement is written most professionally in a care report?
+= "Patient states he drank six beers. Speech is slurred, and breath smells of alcohol."
+- "Patient is a drunk and was being difficult."
+- "Patient seems intoxicated as usual."
+- "Patient was lying about how much he drank."
+: Record what you see and what the patient says. Leave out judgments.
+
+op2 Classify each item in a care report.
+<Subjective> "My stomach hurts" | Pain 6 out of 10
+<Objective> Pulse 104 | Abdomen is rigid | Vomited once in the ambulance
+: What the patient tells you, and what you can observe or measure.
+
+op3 A patient in police custody has chest pain and is alert. He refuses transport. What is the best approach?
+= Assess his capacity, explain the risks, and involve medical control and the officer
+- Let the officer decide without assessing him
+- Transport him by force, since prisoners cannot refuse
+- Leave, because he is the responsibility of the police
+: Being in custody does not automatically remove the right to refuse. Rules vary, so get medical control involved and document everything.
+
+@primary
+
+pa3 A 60-year-old is sitting upright, alert, and breathing 28 times a minute with SpO2 86%. Skin is pale and radial pulse is 118. What is the first treatment?
+= High-flow oxygen by non-rebreather
+- Lie him flat and raise his legs
+- BVM ventilation at 10 a minute
+- Oral glucose
+: He is alert and moving air. The priority is oxygenation, in a position of comfort.
+
+pa3 Which TWO patients should be treated as "load and go"?
+= Alert woman with chest pain and BP 88/50
+= Man with a stab wound to the abdomen and a pulse of 126
+- Man with a closed ankle fracture and good pulses
+- Woman with a two-day headache and normal vital signs
+- Teen with a cut chin and controlled bleeding
+: Signs of poor perfusion or a wound in the trunk need fast transport.
+
+pa3 An unresponsive woman has a carotid pulse, breathes 14 times a minute with good chest rise, and has an SpO2 of 97%. No trauma is suspected. What is the best position?
+= On her side in the recovery position
+- Sitting upright
+- Flat on her back with legs raised
+- Face down
+: She is breathing well, so the main threat is vomit or her tongue. Keep checking her breathing.
+
+pa2 A patient responds only when you shout. Which letter describes him?
+= V
+- A
+- P
+- U
+: Verbal covers any response to a voice, including shouting.
+
+pa3 You control an arterial bleed, open the airway and find a patient breathing at 6 a minute. In what order do you handle the rest?
++ Ventilate with a BVM and oxygen
++ Check the pulse and skin
++ Cover the patient to keep them warm
++ Move the patient to the ambulance
++ Take a full set of vital signs on the way
+: Breathing is next in line, then circulation, then transport. Vital signs can be taken while moving.
+
+pa2 Which finding means the airway is partly blocked by swelling?
+= High-pitched sound on breathing in
+- Whistling on breathing out
+- Fine popping at the bottom of the lungs
+- Low rattling that clears with a cough
+: That is stridor, from the upper airway.
+
+pa3 A man was pulled from a pool. He is breathing 30 times a minute, coughing up foam, with SpO2 88%. He can answer questions. What does he need now?
+= High-flow oxygen and close monitoring
+- Abdominal thrusts to clear the water
+- Compressions and an AED
+- To rest while you wait and see
+: His breathing is adequate but he is hypoxic. He may tire, so keep the BVM within reach.
+
+pa2 Sort each patient by priority.
+[High priority] Cannot speak because of shortness of breath | Pale with a rigid abdomen after a fall
+[Lower priority] Twisted knee with a strong foot pulse | Sore throat for three days, eating and drinking
+: ABC problems and signs of shock go first.
+
+pa3 A patient's radial pulse was strong ten minutes ago. Now you cannot feel it, but the carotid is present. What does this suggest?
+= Blood pressure is falling
+- The patient has calmed down
+- The wrist is injured
+- The patient is in cardiac arrest
+: Losing a peripheral pulse is a sign of worsening perfusion. Treat for shock and speed up transport.
+
+pa2 Which patient needs an immediate jaw thrust?
+= Unresponsive cyclist with snoring breaths after a crash
+- Alert cyclist with neck pain who is speaking
+- Unresponsive man with snoring breaths after an overdose at home
+- Alert woman who is hoarse after a bee sting
+: The jaw thrust is for an unresponsive patient with an airway problem and a possible spine injury.
+
+@secondary
+
+sa3 Which TWO questions best help you tell a heart problem from a muscle strain?
+= "What were you doing when the pain started?"
+= "Does the pain change when you press on it or move?"
+- "Do you exercise every day?"
+- "What did you have for dinner?"
+- "Have you had surgery on your knee?"
+: Onset and provocation help the most. Never rule out a heart attack because of one answer.
+
+sa2 Match each finding to the body system you should examine.
+[Respiratory] Wheezing and retractions
+[Neurologic] Facial droop and arm drift
+[Cardiovascular] Swollen ankles and JVD
+[Digestive] Tender, rigid belly and vomiting
+: A focused exam follows the chief complaint.
+
+sa3 A patient's vital signs are BP 132/84, then 124/86, then 112/88 over 15 minutes. What does the trend show?
+= Narrowing pulse pressure, which suggests worsening shock
+- Improvement, because the pressure is coming down
+- Normal changes from resting
+- Rising pressure in the skull
+: Pulse pressure went from 48 to 38 to 24. One set of vitals would have looked fine.
+
+sa2 In which order do you examine the abdomen?
+= Look first, then feel
+- Feel first, then look
+- Percuss, then feel deeply
+- Press on the painful quadrant and then the rest
+: Look for bruising, swelling and scars, and then feel gently with the painful area last.
+
+sa2 A patient has one pupil that is larger than the other and has been that way since childhood. She is alert with no complaint of headache. What does this mean?
+= It may be normal for her
+- She is having a stroke
+- She has a severe head injury
+- She has taken opioids
+: A small share of people have unequal pupils normally. In an alert patient with a clear history, it is not an emergency.
+
+sa3 Put the assessment of an unresponsive medical patient in order.
++ Primary assessment
++ Rapid head-to-toe exam
++ Baseline vital signs and glucose
++ History from family or bystanders
++ Reassessment every 5 minutes
+: The patient cannot talk, so the exam comes before the history.
+
+@airway
+
+pa3 An infant is choking and becomes limp and unresponsive. Put your actions in order.
++ Lay the infant on a firm surface and begin compressions
++ Look in the mouth before giving breaths
++ Remove the object only if you can see it
++ Give 2 breaths
++ Continue CPR
+: Compressions can push the object out. Never sweep blindly.
+
+pa2 Which TWO are signs of a severe airway obstruction?
+= Silent cough
+= Unable to speak
+- Forceful cough
+- Wheezing between coughs
+- Speaking in a hoarse voice
+: If a person can cough hard or talk, air is moving. Encourage them and watch.
+
+pa2 A pregnant woman in her third trimester is choking and cannot speak. After 5 back blows, what comes next?
+= 5 chest thrusts
+- 5 abdominal thrusts
+- A blind finger sweep
+- 2 rescue breaths
+: Chest thrusts replace abdominal thrusts in late pregnancy.
+
+pa2 Classify each suction decision.
+<Correct> Suctioning an adult for 10 seconds | Applying suction while withdrawing
+<Incorrect> Suctioning an infant for 15 seconds | Pushing the tip past where you can see
+: Adult 15 seconds, child 10, infant 5, and never beyond what you can see.
+
+@vent
+
+pa3 A man with a history of COPD is unresponsive and breathing 4 times a minute. Your partner says not to give him oxygen because of hypoxic drive. What do you do?
+= Ventilate with a BVM and high-flow oxygen
+- Give 2 L/min by nasal cannula
+- Withhold oxygen and only ventilate with room air
+- Wait to see whether his breathing speeds up
+: Hypoxic drive does not matter when he is barely breathing. He needs ventilation and oxygen.
+
+tx3 You place CPAP on a woman with heart failure. Five minutes later her BP is 84/50 and she is drowsy. What should you do?
+= Remove the CPAP and ventilate with a BVM if needed
+- Raise the CPAP pressure
+- Lay her flat and leave the CPAP on
+- Give her a nitroglycerin tablet
+: CPAP can lower blood pressure, and she can no longer protect her airway.
+
+pa2 Sort each sign during BVM ventilation.
+[Ventilation is working] Chest rises and falls | Heart rate of a slow child rises | Skin color improves
+[Ventilation is not working] Stomach swells | Air leaks around the mask
+: Check the chest first, every time.
+
+tx2 Put the steps for starting oxygen with a non-rebreather in order.
++ Open the cylinder and check the pressure
++ Attach the mask to the regulator
++ Set the flow to 15 L/min
++ Let the reservoir bag fill
++ Place the mask on the patient
+: An empty bag means that the patient breathes in resistance instead of oxygen.
+
+@cpr
+
+pa3 You arrive to find a bystander doing CPR on a 9-year-old. You and your partner take over. What ratio do you use?
+= 15:2
+- 30:2
+- 3:1
+- 5:1
+: Two rescuers and a child who has not reached puberty: 15:2.
+
+pa3 A 4-month-old has no pulse. You are alone and did not see the collapse. What do you do first?
+= Give about 2 minutes of CPR and then call for help if nobody has
+- Leave at once to find an AED
+- Give abdominal thrusts
+- Give 5 back blows
+: Infant arrests are usually from low oxygen, so begin CPR right away. If you have a phone, call on speaker while you work.
+
+pa2 Classify each AED decision.
+<Correct> Drying a wet chest before applying pads | Using adult pads on a child when no child pads are available
+<Incorrect> Checking for a pulse right after a shock | Placing a pad on top of a pacemaker
+: Compressions restart immediately after a shock.
+
+pa2 Which TWO reduce survival in cardiac arrest?
+= Long pauses in compressions
+= Ventilating too fast
+- Full chest recoil
+- Switching compressors every 2 minutes
+- Early defibrillation
+: Both reduce blood flow to the heart and brain.
+
+@shock
+
+pa3 A patient with vomiting blood has cool skin, a pulse of 126 and BP 104/86. What is his pulse pressure, and what does it mean?
+= 18, which suggests compensated shock
+- 190, which suggests a stroke
+- 18, which is healthy
+- 40, which is normal
+: 104 - 86 = 18, well under 25% of 104. His body is squeezing the vessels to hold up the pressure.
+
+pa2 Classify the skin you would expect.
+<Pale, cool, sweaty> Bleeding ulcer | Large heart attack
+<Warm, flushed> Early septic shock | Anaphylaxis
+: Fluid and pump problems make vessels tighten. Distributive shock makes them open.
+
+tx3 Which TWO actions help a trauma patient's blood to clot?
+= Remove wet clothing and cover with blankets
+= Warm the patient compartment
+- Give cold water to drink
+- Raise the legs above the heart
+- Ventilate at 24 breaths a minute
+: Hypothermia is part of the lethal triad and is easy to prevent.
+
+@pharm
+
+tx3 A woman with an allergy to aspirin has chest pain. BP is 142/88. She has her own nitroglycerin and has taken no other drugs. What do you do?
+= Withhold aspirin and assist with nitroglycerin
+- Give half of the usual aspirin dose
+- Withhold both drugs
+- Give aspirin and watch for hives
+: The allergy rules out aspirin only. Nitroglycerin is still allowed.
+
+tx2 Classify each route by the drug an EMT gives that way.
+<Intramuscular> Epinephrine for anaphylaxis
+<Sublingual> Nitroglycerin
+<Oral> Aspirin | Glucose gel
+<Intranasal> Naloxone spray
+: Know the route along with the dose.
+
+tx3 Which TWO findings mean that you should not give oral glucose?
+= The patient cannot swallow
+= The patient does not follow commands
+- Glucose is 48
+- The patient takes insulin
+- The patient is sweating
+: The last three are reasons to give it.
+
+@resp
+
+pa3 Which TWO findings point to a pulmonary embolism?
+= Sudden shortness of breath with clear lungs
+= A swollen, painful calf
+- Slow onset over a week with fever
+- Barking cough
+- Wheezing after exercise
+: A clot from the leg travels to the lung.
+
+pa3 A 3-year-old was playing with small beads when he suddenly began to cough and make a high-pitched noise. He has no fever. He can cry. What should you do?
+= Let him cough, keep him calm, and transport
+- Give abdominal thrusts right away
+- Do a finger sweep
+- Lay him flat and look with a tongue depressor
+: He is moving air, so the obstruction is partial. Interfering could make it complete.
+
+tx2 Match each patient to the best treatment.
+[CPAP] Alert, crackles, BP 170/96, SpO2 85%
+[Albuterol] Alert, wheezing, history of asthma
+[BVM] Drowsy, silent chest, breathing 6 a minute
+[Coach slow breathing] Tingling fingers after bad news, SpO2 100%
+: Treat what you find, and rule out serious causes before you coach breathing.
+
+@cardiac
+
+pa2 Classify each finding by the side of the heart that is failing.
+<Left side> Crackles in the lungs | Wakes at night unable to breathe
+<Right side> Swollen legs | Bulging neck veins
+: Left backs up into the lungs. Right backs up into the body.
+
+tx3 A man with chest pain becomes unresponsive while you are taking a history. He is gasping and has no pulse. What do you do?
+= Begin compressions and attach the AED
+- Assist with his nitroglycerin
+- Give oxygen by non-rebreather
+- Finish the history with his wife
+: Gasping is not breathing. A heart attack can lead to ventricular fibrillation at any time, which is why the AED stays close.
+
+@neuro
+
+pa3 A 7-year-old has been seizing for 8 minutes. What is the greatest danger?
+= He is not breathing well enough
+- He may bite his tongue
+- He may be embarrassed
+- He may have a headache afterwards
+: This is status epilepticus. Suction, oxygen and BVM support matter most. Call ALS for medication.
+
+sa2 Which TWO are part of the BE-FAST stroke check?
+= Balance
+= Speech
+- Fever
+- Blood pressure
+- Appetite
+: Balance, eyes, face, arms, speech, time.
+
+pa2 Classify each patient.
+<Likely seizure> Bitten tongue and 20 minutes of confusion
+<Likely syncope> Felt faint while standing in a hot room and woke up within a minute
+: Recovery time is the best clue.
+
+@endo
+
+pa3 Which TWO findings suggest diabetic ketoacidosis?
+= Deep, rapid breathing
+= Fruity breath odor
+- Pale, sweaty skin
+- Sudden onset over minutes
+- Slow, shallow breathing
+: DKA develops over days, with dehydration and acid build-up.
+
+tx2 Put the care of a confused diabetic who can swallow in order.
++ Check the airway and breathing
++ Measure blood glucose
++ Give oral glucose
++ Recheck glucose and mental status
++ Offer food once alert
+: ABCs always come before the glucometer.
+
+@allergy
+
+tx3 A 6-year-old who weighs 20 kg has anaphylaxis. The only auto-injector on hand is an adult 0.3 mg. What is the best course?
+= Contact medical control or follow protocol right away about using it
+- Wait for a child injector, even if it takes 30 minutes
+- Give half of the injector by pulling it out early
+- Give diphenhydramine and watch
+: Many protocols allow the 0.3 mg dose if no child dose is available, because the danger of no treatment is far greater. Know your local rule.
+
+@tox
+
+pa3 Which TWO signs point to a cholinergic poison such as a pesticide?
+= Drooling and tears
+= Pinpoint pupils
+- Dry mouth
+- Wide pupils
+- Hot, dry skin
+: The last three are anticholinergic signs.
+
+sc3 A worker at a pool supply store is coughing in the parking lot. She says that two chemicals spilled together in the back room and a coworker is still inside. What should you do?
+= Stay upwind, keep others out, and call the fire department and hazmat team
+- Put on an N95 mask and go in with your partner for the coworker
+- Send the first worker back in to show you where the spill is
+- Open the back door to air out the room before you call anyone
+: Mixed pool chemicals can release chlorine gas. An N95 does not filter gases.
+
+@trauma
+
+tx3 Which TWO meet red criteria for the highest-level trauma center?
+= Suspected pelvic fracture
+= Breathing 34 times a minute after a crash
+- Fell 12 feet, with normal vital signs
+- Motorcyclist thrown at 30 mph, with normal vital signs
+- Pregnant 24 weeks, with a sore shoulder
+: The last three are yellow. Suspected pelvic fracture and a rate over 29 are red.
+
+pa3 A driver was hit on her side in a T-bone crash. Which TWO injuries should you look for most carefully?
+= Chest injury on the struck side
+= Pelvic fracture
+- Burned airway
+- Both wrists fractured
+- Broken nose only
+: There is little crush space in a side impact.
+
+@bleeding
+
+tx3 Put the care for a junctional wound in the groin in order.
++ Put on PPE and expose the wound
++ Pack gauze deep into the wound
++ Hold firm pressure for at least 3 minutes
++ Apply a pressure dressing
++ Treat for shock and transport
+: Junctional wounds cannot take a standard tourniquet.
+
+tx2 Classify each statement about tourniquets.
+<True> Write the time on it | Add a second one above if it still bleeds
+<False> Loosen it every 15 minutes | Cover it so that it stays clean
+: Leave it tight and in plain view.
+
+@burns
+
+tx3 Which TWO are correct for a man splashed with a liquid chemical?
+= Remove contaminated clothing
+= Flush with large amounts of water for 20 minutes or longer
+- Neutralize it with a different chemical
+- Cover it with ointment
+- Flush for 1 minute and transport
+: Protect yourself, and do not let the runoff reach clean skin.
+
+pa2 Classify each burn by depth.
+<Superficial> Red and dry with no blisters
+<Partial thickness> Moist with blisters
+<Full thickness> White and leathery with little pain
+: Only partial and full thickness burns count toward the percentage.
+
+@headspine
+
+pa3 Which TWO signs suggest that the brain is being squeezed downward (herniation)?
+= One wide pupil that does not react
+= Stiff extension of the arms
+- Pulse of 130
+- BP 84/50
+- Repeating the same question
+: Low pressure and a fast pulse suggest shock. Repeating questions is common in a concussion.
+
+tx3 A woman was stabbed once in the neck. She is alert and moves all limbs, and the wound is bleeding. What is the best plan?
+= Occlusive dressing, bleeding control and rapid transport
+- Full spinal motion restriction before anything else
+- A tight bandage around the neck
+- A collar to hold the dressing in place
+: Penetrating trauma without nerve signs does not need spinal precautions, and a collar can hide a growing hematoma.
+
+@chest
+
+pa3 Classify each finding.
+<Tension pneumothorax> No breath sounds on one side
+<Cardiac tamponade> Muffled heart sounds with equal breath sounds
+<Hemothorax> Silent side with flat neck veins
+: Check lung sounds and neck veins together.
+
+@ortho
+
+tx3 Which TWO rule out a traction splint?
+= Suspected pelvic fracture
+= Open fracture of the lower leg on the same side
+- Pain in the middle of the thigh
+- Swelling of the thigh
+- A strong foot pulse
+: The splint pulls against the hip and ankle, so nearby injuries would be made worse.
+
+@environ
+
+tx2 Classify each patient.
+<Heat exhaustion> Sweaty, weak and nauseated with normal thinking
+<Heat stroke> Confused with a temperature of 105 F
+<Mild hypothermia> Shivering and alert after a fall in a stream
+<Severe hypothermia> Not shivering, stiff and confused in the snow
+: Mental status is the key in both heat and cold.
+
+tx3 Which TWO are right for a snakebite on the hand?
+= Remove rings and watch
+= Mark the edge of the swelling with the time
+- Pack the hand in ice
+- Cut over the fang marks
+- Apply a tourniquet above the elbow
+: Swelling can trap rings within minutes.
+
+@ob
+
+tx3 Put your actions for a prolapsed cord in order.
++ Position the mother with hips raised or knees to chest
++ Insert a gloved hand to lift the baby's head off the cord
++ Check for a pulse in the cord
++ Give the mother high-flow oxygen
++ Transport quickly, keeping your hand in place
+: Tell her not to push. This is one of only two times that you place a hand in the vagina. The other is a breech birth with the head stuck.
+
+pa3 Which TWO are signs of severe preeclampsia?
+= Headache with vision changes
+= Blood pressure of 170/112
+- Heart rate of 96
+- Mild ankle swelling with normal pressure
+- Back pain that comes and goes
+: She could seize at any moment. Keep the environment quiet and call ALS.
+
+@peds
+
+pa3 Put your approach to a sick 2-year-old in order.
++ Look from the doorway: appearance, breathing, skin
++ Support the airway and ventilation if they are failing
++ Check the pulse and capillary refill
++ Examine from toe to head on the parent's lap
++ Transport in a child restraint
+: The triangle takes seconds and tells you how fast to move.
+
+pa3 A 9-month-old has a heart rate of 70 and is gray and limp. What does the heart rate tell you?
+= It is dangerously slow and likely caused by low oxygen
+- It is normal for his age
+- It is fast because he is afraid
+- It means that he is asleep
+: Normal is 100 to 160. Ventilate now, and start compressions if it falls below 60 with poor perfusion.
+
+@geri
+
+sa3 Which TWO make shock harder to recognize in an 80-year-old?
+= Beta blockers that hold the pulse down
+= A usual blood pressure that is high
+- Better circulation than younger adults
+- A stronger heart
+- A faster metabolism
+: A systolic of 118 could be a big drop for someone who normally runs 170.
+
+@ops
+
+op2 Which TWO should be done before the ambulance is available again?
+= Disinfect the stretcher
+= Replace used supplies
+- Write a review of the hospital
+- Call the patient's family
+- Repaint the scratches
+: Clean, restock, report available.
+
+op3 Classify each driving decision.
+<Safe> Coming to a full stop at a red light with the siren on | Passing on the left after others have pulled right
+<Unsafe> Passing a stopped school bus with its red lights flashing | Following another ambulance closely through an intersection
+: Drivers do not expect a second emergency vehicle.
+
+op2 While checking the ambulance you find that the AED pads expired last month. What should you do?
+= Replace the pads and report it before going in service
+- Leave them, since they usually still work
+- Make a note for the next shift
+- Use the pads from a hospital
+: Dry pads may fail to stick or deliver a shock.
+
+op2 What should you do with expired naloxone found during a check?
+= Remove it, replace it and document it by policy
+- Keep it as a spare
+- Throw it in the regular trash
+- Use it first so that it is not wasted
+: Inventory and expiration dates are part of the operations domain.
+
+op2 Why does an equipment checklist matter at the start of a shift?
+= It finds missing or broken items before a patient needs them
+- It gives the crew something to do
+- It replaces the need for restocking
+- It is needed only for new employees
+: Equipment readiness is one of the operations tasks on the NREMT test plan.
+
+@mci
+
+sc3 Put these patients in the order that they should be transported.
++ Man with a radial pulse absent and breathing 28 times a minute
++ Woman with a broken femur who follows commands
++ Boy walking with a cut arm
+: Red, then yellow, then green.
+
+op2 Match each job to the officer.
+[Triage] Sorts patients and applies tags
+[Treatment] Runs the area where patients receive care
+[Transportation] Tracks which patient goes to which hospital
+[Staging] Holds arriving ambulances until they are needed
+: Clear roles keep the scene from becoming a free-for-all.
+
+@hazmat
+
+sc2 Put your actions at a hazmat scene in order.
++ Stop uphill and upwind at a distance
++ Identify the material from the placard with binoculars
++ Call for the hazmat team
++ Keep people out of the area
++ Treat patients in the cold zone after decontamination
+: Recognize, isolate, call, and wait.
+
+sc3 Which TWO suggest a chemical attack instead of an ordinary illness?
+= Many people with the same symptoms at the same time
+= Dead birds and an unusual odor
+- One person with a fever
+- A single patient with chest pain
+- A family with colds over a week
+: Look for patterns, and protect yourself first.
