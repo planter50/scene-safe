@@ -486,3 +486,213 @@ Her temperature is now 101.8 F, and she knows her name and where she is. What ne
 - Release her to her family :: She needs blood tests and observation.
 ## end
 Cool first, transport second. Immersion brought her back in about 15 minutes.
+
+# ectopic | Fainted in the break room | gyn | medium
+> Dispatch: 27-year-old woman who fainted at a warehouse. She is awake now. The scene is reported safe.
+## HR 118 | BP 104/72 | RR 22 | SpO2 98 | Skin pale and cool | Mind alert, anxious
+She sits against a wall and holds the lower right side of her belly. What is your first impression?
++ Sick: pale skin and a fast pulse mean possible shock :: Her blood pressure still looks fine. That is compensated shock, and it can end suddenly.
+- Not sick: she is awake and her pressure is normal :: The pressure falls last. Her skin and pulse already tell the truth.
+- She stood up too fast, so help her walk around :: She could faint again. Lay her flat.
+~ It is too early to say anything :: You will learn more, but pale skin and a fast pulse already say "sick."
+## HR 120 | BP 102/72 | RR 22 | SpO2 98 | Skin pale and cool | Mind alert, anxious
+Which question matters most now?
++ "When was your last period, and could you be pregnant?" :: Seven weeks ago. She took a home test two days ago, and it was positive.
+- "What did you have for lunch?" :: Part of SAMPLE, but it does not explain shock.
+- "Do you have a headache?" :: It has little to do with her belly pain.
+~ "Have you had this pain before?" :: Useful, but one other question points to the cause at once.
+## HR 126 | BP 96/70 | RR 24 | SpO2 97 | Skin pale and sweaty | Mind alert, scared
+The pain is sharp and on one side. She has a few spots of blood. What do you suspect?
++ A ruptured ectopic pregnancy :: The bleeding is inside, so what you see on the outside does not matter.
+- A normal period :: She has a positive test, and she is in shock.
+- A bladder infection :: Infections do not make a young woman pale and faint in an hour.
+~ Appendicitis :: Pain in the same place, but it does not explain the bleeding and the shock.
+## HR 134 | BP 84/60 | RR 26 | SpO2 96 | Skin pale and wet | Mind slower to answer
+What do you do?
++ Lay her flat, give oxygen, keep her warm, call ALS and go now :: She needs an operating room. You are moving within minutes.
+- Examine her again from head to toe before you leave :: Every minute on scene costs blood.
+- Let her drink water for the low pressure :: She may need surgery. Nothing by mouth.
+- Pack the vagina with gauze :: Never. It does not stop internal bleeding, and it can do harm.
+## HR 132 | BP 86/60 | RR 26 | SpO2 98 | Skin pale and wet | Mind sleepy, answers to voice
+On the way, what do you tell the hospital?
++ "27-year-old, 7 weeks pregnant, one-sided belly pain, in shock. Possible ruptured ectopic. 6 minutes out" :: The surgeon and blood are ready when you roll in.
+- "Woman with belly pain, stable" :: She is not stable. The hospital would not be ready.
+- Nothing, because you are busy :: One short call saves time at the other end.
+~ "We have a sick patient and will explain when we arrive" :: They need the likely cause in order to call the right team.
+## end
+A ruptured ectopic pregnancy. In any woman of childbearing age with belly pain, think of pregnancy until it is ruled out. The clues were the missed period, the pain on one side, and shock with very little visible blood.
+
+# limpbaby | Too quiet | newborn | hard
+> Dispatch: birth at home, baby is out and not crying. The mother is awake.
+## HR ? | RR ? | Skin blue | Tone limp
+The baby lies on a towel between the mother's legs, limp and silent. What do you do first?
++ Dry, warm, position the head, and rub the back :: Many babies start to breathe with this alone. It takes less than 30 seconds.
+- Hold the baby by the feet and slap the back :: An old picture from the movies. It is dangerous.
+- Start chest compressions :: The heart usually just needs air. Breathing comes first.
+~ Suction the nose and mouth deeply :: Suction only if something blocks the airway. Deep suction can slow the heart.
+## HR 70 | RR gasping | Skin blue | Tone limp
+After 30 seconds the baby gasps now and then. You feel a pulse of 70 at the cord. What now?
++ Ventilate with a newborn BVM and room air, 30 to 60 a minute :: Gentle puffs, just enough to see the chest rise.
+- Blow oxygen past the face and wait :: Air that does not reach the lungs does not help.
+- Start compressions right away :: Not yet. The pulse is over 60, and you have not ventilated.
+~ Keep rubbing the back for two more minutes :: You already tried. More rubbing only loses time.
+## HR 64 | RR none | Skin blue | Tone limp
+You squeeze the bag, but the chest does not rise. What do you do?
++ Reseat the mask, reposition the head in the sniffing position and try again :: A folded towel under the shoulders helps. The chest rises now.
+- Squeeze as hard as you can :: It fills the stomach and can tear the lungs.
+- Begin compressions, since the breaths do not work :: Fix the airway first. Without air, compressions do not help.
+- Give up on the mask and only transport :: The baby needs air now, and not in 12 minutes.
+## HR 48 | RR none | Skin blue | Tone limp
+You have given good breaths for 30 seconds, and the chest rises each time. The pulse is 48. What next?
++ Compressions with two thumbs, 3 to 1 with breaths, and 100% oxygen :: 90 compressions and 30 breaths a minute, and you count out loud.
+- Keep ventilating alone for 5 more minutes :: Under 60 after good ventilation means compressions.
+- 30 compressions to 2 breaths :: That is for older patients. A newborn needs more air: 3 to 1.
+- Attach the AED :: The problem is a lack of oxygen and not the rhythm.
+## HR 136 | RR 44, crying | Skin pink, hands blue | Tone moving
+After one minute the baby cries. What now?
++ Skin to skin with the mother, dry blanket and hat, watch closely and go :: Warmth is treatment. Check the breathing, color and pulse again and again.
+- Leave the baby unwrapped, so that you can watch the skin :: A wet, bare newborn cools in minutes.
+- Keep up compressions to be safe :: Over 60 you stop compressions. This pulse is 136.
+~ Put the baby on the bench, and care only for the mother :: The baby needs constant watching, and must be secured for the ride.
+## end
+A newborn who needed help to breathe. Warm, dry, position, stimulate, and then ventilate within the first minute. Air is the most important medicine for a newborn. The blue hands were normal.
+
+# motorcycle | Rider down | multi | hard
+> Dispatch: motorcycle against car at an intersection. Rider thrown. Police are stopping traffic.
+## HR ? | BP ? | RR ? | Skin not seen yet | Mind not seen yet
+The road is blocked by police, and there is no fuel on the ground. The rider lies 30 feet from the motorcycle. What do you see first?
++ Dark red blood pumping through his torn pants at the thigh :: XABC: massive bleeding comes before everything else.
+- His bent wrist :: It looks bad, and it can wait.
+- His broken helmet :: It tells you about the force, and nothing is bleeding there.
+~ Whether he answers you :: Important, and next. But you can see his life running out on the road.
+## HR 134 | BP 96/70 | RR 28 | SpO2 93 | Skin pale and wet | Mind confused
+What do you do about the thigh?
++ Tourniquet high on the thigh, tight until the bleeding stops, and write the time :: The bleeding stops within a minute.
+- A bandage, and check it again later :: Pumping blood goes straight through a bandage.
+~ Pack the wound with gauze :: It would work in the groin. On a limb a tourniquet is faster and surer.
+- Raise the leg :: This does not stop arterial bleeding.
+## HR 136 | BP 92/68 | RR 32 | SpO2 88 | Skin pale and wet | Mind confused
+He breathes fast. The right side of the chest moves less, and you hear almost nothing there. What next?
++ High-flow oxygen, look for a wound, and watch for tension :: No hole. The trachea is in the middle, and the neck veins are flat for now.
+- Wrap the chest tightly :: It keeps him from breathing.
+- Raise his legs :: It pushes the belly against the lungs.
+~ A full head-to-toe exam on the road :: Do a rapid exam, and the rest on the way.
+## HR 138 | BP 88/64 | RR 32 | SpO2 92 | Skin pale and wet | Mind confused
+The pelvis moves when you press on it once. His wrist is bent. You have been on scene for 5 minutes. What is the plan?
++ Pelvic binder, collar, board, blanket, and go within 10 minutes :: The wrist rides on the board as its splint.
+- Splint the wrist well, and then load :: The wrist will not kill him. The pelvis can.
+- Rock the pelvis again to be sure :: Once is enough. Each time can start new bleeding.
+~ Wait on scene for the paramedics :: Meet them on the way. Waiting is lost time.
+## HR 140 | BP 84/60 | RR 34 | SpO2 90 | Skin pale and wet | Mind drowsy
+The closest hospital is 6 minutes away, and the level I trauma center is 14 minutes away. His airway is open. Where do you go?
++ The trauma center, with an early trauma alert :: He needs surgeons, blood and an operating room. All of them are waiting.
+- The closest hospital, because closer is always better :: Without surgeons they would only send him on. Go there if you cannot keep the airway open.
+- A clinic with a helipad :: He would lie there and wait.
+- Any place, without a call :: A trauma team needs a few minutes to get ready.
+## end
+Several injuries at once. The order saved him: bleeding, airway, breathing, pelvis, warmth and speed. The bent wrist was the most visible injury, and the least important one.
+
+# flashpulm | Drowning in his own bed | sounds | medium
+> Dispatch: 74-year-old man, trouble breathing, 3 a.m. His wife let you in.
+## HR 122 | BP 196/108 | RR 36 | SpO2 82 | Skin pale and sweaty | Mind anxious, alert
+He sits on the edge of the bed, leans on his hands, and gets out one word at a time. What do you do first?
++ Leave him upright and give high-flow oxygen :: Sitting up lets the fluid sink and the chest move.
+- Lay him flat to examine him :: He would panic, and he could stop breathing.
+- Take a full history first :: He cannot talk. His wife can, while you treat him.
+~ Listen to the lungs, and then decide about oxygen :: 82% cannot wait. Do both at the same time.
+## HR 122 | BP 192/106 | RR 36 | SpO2 87 | Skin pale and sweaty | Mind anxious, alert
+Now you listen. You hear fine, wet popping on both sides, halfway up the back. What does it mean?
++ Fluid in the lungs, most likely from heart failure :: His ankles are swollen, and he has slept on three pillows for a week.
+- Asthma :: That would be a whistle, mostly on breathing out.
+- Something stuck in the windpipe :: You would hear stridor at the neck.
+~ Pneumonia :: Possible, but that is usually on one side, with a fever, and it does not start in minutes at night.
+## HR 120 | BP 190/104 | RR 34 | SpO2 87 | Skin pale and sweaty | Mind alert, follows commands
+What helps him most now?
++ CPAP :: He is awake, he protects his airway, and his pressure is high enough. The pressure pushes the fluid out of the alveoli.
+- Albuterol :: It opens tight airways. His problem is fluid.
+- A lot of water, because he is sweating :: He already has too much fluid.
+~ Stay with the oxygen mask :: Better than nothing, but he is working too hard and is still at 87%.
+## HR 108 | BP 168/94 | RR 26 | SpO2 94 | Skin less sweaty | Mind alert
+After five minutes he is better. What do you watch most closely?
++ His alertness, his blood pressure and the mask :: CPAP can lower the blood pressure. If he gets sleepy, take it off and use a BVM.
+- His toes :: The swelling will not change tonight.
+- The battery of your radio :: Good to know, but it is not what could kill him now.
+- Nothing, because CPAP works by itself :: He can tire at any moment.
+## HR 112 | BP 164/92 | RR 28 | SpO2 92 | Skin pale | Mind sleepy, hard to wake
+In the ambulance his eyes close, and his head falls forward. What do you do?
++ Take off CPAP and ventilate with a BVM :: He no longer protects his airway. You ventilate, and ALS is one minute away.
+- Turn up the CPAP :: CPAP needs an awake patient.
+- Let him rest, since he was up all night :: This is respiratory failure and not sleep.
+- Lay him flat and only watch him :: The fluid would spread, and he is not breathing enough.
+## end
+Acute pulmonary edema from heart failure. The sounds told you: fine crackles on both sides. Upright position, oxygen and CPAP helped. When he got sleepy, you changed to the BVM without waiting.
+
+# refusal | "I am fine, go away" | docs | medium
+> Dispatch: car against a parked car, low speed. Driver is out and walking around.
+## HR 96 | BP 138/84 | RR 18 | SpO2 98 | Skin pink and dry | Mind alert, annoyed
+A 52-year-old man stands beside his car. He says, "I am fine. I did not call you." What do you do?
++ Introduce yourself, and ask if you may talk and take a quick look :: He agrees. A calm start solves half of all refusals.
+- Leave at once, since he said no :: You do not yet know if he can make this decision.
+- Tell him that the law makes him go :: That is not true, and it is a threat.
+~ Hand him the refusal form right away :: The form comes last, after the assessment and an explanation.
+## HR 96 | BP 138/84 | RR 18 | SpO2 98 | Skin pink and dry | Mind alert
+How do you find out if he can refuse?
++ Check that he knows who, where, when and what happened, and look for drugs, low sugar and head injury :: He answers everything. No alcohol, glucose 104, no blow to the head.
+- Ask his friend :: The friend cannot judge his capacity, and cannot refuse for him.
+- He can stand, so he can refuse :: Standing says nothing about thinking.
+~ Ask only his name :: Knowing your name is not enough.
+## HR 94 | BP 136/84 | RR 18 | SpO2 98 | Skin pink and dry | Mind alert
+He has a red mark from the seat belt across his chest and belly. He still says no. What do you tell him?
++ What you found, what it could mean, and what could happen, even death, if he does not go :: "A mark like this can mean bleeding inside that you do not feel yet." Now he is listening.
+- "You will probably be fine" :: You do not know that, and it takes away his reason to be careful.
+- "Do what you want, just sign here" :: This is not an informed refusal.
+~ Only that he should see a doctor someday :: He needs to know the risk today.
+## HR 94 | BP 136/82 | RR 18 | SpO2 98 | Skin pink and dry | Mind alert
+He says, "I understand that I could be bleeding inside. I still want to go home. My wife is on her way." What next?
++ Call medical control, offer transport again, and say that he can call 911 at any time :: The doctor agrees with your plan. He says no again.
+- Take him anyway, for his own good :: He has capacity. That would be false imprisonment.
+- Drive off while he is on the phone :: Finish the talk, the form and the handover to his wife.
+~ Have him sign at once, before he changes his mind :: You want him to change his mind.
+## HR 92 | BP 134/82 | RR 16 | SpO2 98 | Skin pink and dry | Mind alert
+What goes into your report?
++ Your exam and vital signs, his capacity, the risks that you explained, his own words, the doctor's name, and a witness :: Anyone who reads it can see that he understood.
+- "Patient refused" :: Two words will not help him or you.
+- "Patient was stubborn and rude" :: An opinion. Write facts and quotes.
+- Nothing, since you did not transport him :: Every patient contact needs a report. Refusals need the best ones.
+## end
+An informed refusal, done right. Capacity, information, a real offer of transport, medical control, a witness and a careful report. Many lawsuits begin with a refusal that was two words long.
+
+# trach | The alarm at the bedside | special | hard
+> Dispatch: 9-year-old girl on a home ventilator, turning blue. Her father is with her.
+## HR 148 | RR 8 | SpO2 78 | Skin gray | Mind restless
+The ventilator is beeping, and the father is pale. What do you do first?
++ Disconnect the ventilator and squeeze a BVM on the tracheostomy tube :: If it is the machine, she gets better at once. Now you know that it is not only the machine: the bag is very hard to squeeze.
+- Read the manual of the ventilator :: She is at 78%. Take the machine out of the picture.
+- Turn off the alarm and watch the numbers :: The alarm is right.
+~ Ask the father about her whole history :: Ask him one thing: "What is different?" And ventilate while he answers.
+## HR 152 | RR 6 | SpO2 74 | Skin gray | Mind fading
+The bag is hard to squeeze, and the chest barely rises. What is the most likely cause?
++ Mucus blocks the tube :: The father says that she has had thick mucus since yesterday.
+- She holds her breath on purpose :: Not in this condition.
+- The ventilator is on the wrong setting :: You have already disconnected it.
+~ Asthma :: Possible, but first check the tube itself.
+## HR 140 | RR 6 | SpO2 72 | Skin gray | Mind fading
+What do you do?
++ Suction the tube, not longer than 10 seconds, and ventilate again :: A thick plug comes out. The bag is easy to squeeze now.
+- Suction for a full minute, to be thorough :: Suction takes away oxygen too. Short, and then breaths.
+- Put an oral airway in her mouth :: She breathes through her neck.
+~ Remove the whole tube at once :: Only if suction fails, and best with the father, who changes it every week.
+## HR 118 | RR 16 | SpO2 95 | Skin pink | Mind awake, looks at her father
+She is pink again. The father wants to come along. What do you say?
++ "Yes. You know her best, please sit beside her, and bring her go bag" :: The bag has spare tubes in her size, the suction machine and her papers.
+- "No, parents make us nervous" :: He is the best source of help that you have.
+- "Follow us in your car as fast as you can" :: Dangerous for him, and she loses her expert.
+~ "Only if you sit in front" :: Better than nothing, but his place is where she can see him.
+## HR 112 | RR 16 | SpO2 97 | Skin pink | Mind awake, calm
+What do you do on the way?
++ Keep the suction in your hand, and check the breathing and the tube again and again :: The next plug can come at any time.
+- Pack away the equipment, since the problem is solved :: It took a day to build up and one minute to kill.
+- Give her a drink :: Ask first how she eats. Many of these children are fed by a tube.
+- Lay her head far back :: It can move the tube.
+## end
+A blocked tracheostomy tube. The way to think is always the same: take the machine away, ventilate by hand, and if that does not work, suction the tube. And listen to the parent.

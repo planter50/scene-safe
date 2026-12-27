@@ -29,6 +29,7 @@ Insert with the tip pointing at the roof of the mouth
 Rotate 180 degrees as it passes the soft palate
 Check that the flange rests on the lips
 : Too small pushes the tongue back. Too large presses the epiglottis over the airway.
+[widget:adjunct]
 ## Choking
 The 2025 American Heart Association guidelines changed the steps for adults and children. If you learned CPR before October 2025, this is new.
 | Patient | Severe obstruction, still responsive |
@@ -78,6 +79,7 @@ If the chest does not rise: **reposition** the airway, check the seal, check for
 ## CPAP
 CPAP pushes air in under steady pressure, holds the alveoli open and moves fluid out of them. It suits **heart failure with pulmonary edema** and COPD or asthma in moderate to severe distress.
 Do **not** use it when the patient is not breathing adequately, cannot follow commands, is vomiting, has a pneumothorax or facial trauma, or has a **systolic pressure under 90**. CPAP can lower blood pressure.
+[widget:cpapok]
 ## Oxygen cylinder safety
 - Never use oil or grease near oxygen. No smoking or flames.
 - Never leave a cylinder standing on its own.
@@ -170,6 +172,7 @@ Cardiogenic: Large heart attack
 Obstructive: Cardiac tamponade | Tension pneumothorax
 Distributive: Sepsis | Anaphylaxis | High spinal cord injury
 : Neurogenic shock is the odd one: low blood pressure with a **slow or normal pulse** and warm, dry skin below the injury.
+[widget:shocktypes]
 ## Stages
 [cards]
 Compensated :: The body is keeping up. Anxious, fast pulse, fast breathing, pale cool skin, thirst, narrowing pulse pressure. **Blood pressure is still normal.**
@@ -177,6 +180,7 @@ Decompensated :: The body is losing. **Blood pressure falls**, mental state drop
 Irreversible :: Organs are dying. Even full treatment may not work.
 ! A falling blood pressure is a **late** sign. If a question describes a fast pulse, pale sweaty skin and anxiety with a normal pressure, call it compensated shock and move.
 **Pulse pressure** is systolic minus diastolic. It narrows in hypovolemic and obstructive shock. Under about 25% of the systolic is a warning.
+[widget:shockstage]
 ## Treatment
 [order] Treat a patient in shock from blood loss
 Control the external bleeding

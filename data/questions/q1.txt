@@ -258,34 +258,6 @@ op1 What should you do right after medical control gives you an order?
 - Ask your partner whether it sounds right
 : Echoing the order closes the loop and catches mistakes.
 
-op1 What does the prefix "brady-" mean?
-= Slow
-- Fast
-- Without
-- Difficult
-: Bradycardia is a slow heart rate. Tachy- means fast.
-
-sa1 A wound on the thigh is closer to the knee than to the hip. How do you describe its location?
-= Distal thigh
-- Proximal thigh
-- Medial thigh
-- Superior thigh
-: Distal means farther from the trunk.
-
-sa1 Which term means difficult or labored breathing?
-= Dyspnea
-- Apnea
-- Tachypnea
-- Eupnea
-: Dys- means difficult. Apnea is no breathing and tachypnea is fast breathing.
-
-sa2 An alert patient with trouble breathing is sitting upright on the stretcher at about 50 degrees. Which position is this?
-= Fowler
-- Supine
-- Prone
-- Trendelenburg
-: Fowler is sitting up. Supine is flat on the back and prone is face down.
-
 op2 Which item should you leave out of a radio report to the hospital?
 = The patient's name
 - The patient's age
@@ -306,20 +278,6 @@ op2 You need a history from a patient who speaks only Spanish. Which option is b
 - Ask the patient's 9-year-old child to interpret
 - Skip the history
 : Children and family may leave out or change details, and some questions are not suitable for them.
-
-op1 What does "NPO" mean in a care report?
-= Nothing by mouth
-- Normal pulse oximetry
-- No previous operations
-- Not physically oriented
-: NPO comes from the Latin nil per os.
-
-sa2 What does hematuria mean?
-= Blood in the urine
-- Blood in the stool
-- Vomiting blood
-- Bruising under the skin
-: -uria refers to urine. Vomiting blood is hematemesis.
 
 op2 Put these parts of a radio report in the usual order.
 + Your unit and level of care

@@ -42,6 +42,7 @@ export function sizeUp() { // one medium question from every topic
 // --- Adaptive exam: a one-parameter (Rasch) model with a grid estimate of ability ---
 const B = { 1: -1, 2: 0, 3: 1 };
 export const CUT = 1; // ability at which a medium question is answered right about 73% of the time. Set a little strict on purpose.
+export const scaled = th => Math.round(Math.max(100, Math.min(1500, 950 + (th > CUT ? 180 : 170) * (th - CUT))) / 10) * 10; // 100 to 1500, with 950 as the passing line, as on the real scale
 const GRID = Array.from({ length: 81 }, (_, i) => -4 + i * .1);
 const P = (th, b) => 1 / (1 + Math.exp(b - th));
 export function ability(answers) {
@@ -59,7 +60,7 @@ export function nextExamQuestion(ex) {
   const dom = Object.keys(DOMAINS).sort((a, b) => (DOMAINS[b].mid * (n + 1) - (have[b] || 0)) - (DOMAINS[a].mid * (n + 1) - (have[a] || 0)))[0];
   const used = new Set(ex.items.map(a => a.id)), tcount = {}; ex.items.forEach(a => tcount[a.topic] = (tcount[a.topic] || 0) + 1);
   const gused = {}; ex.items.forEach(a => { if (a.id.startsWith('gen:')) { const g = a.id.split(':')[1]; gused[g] = (gused[g] || 0) + 1; } });
-  const gens = Object.keys(GENS).filter(g => GENS[g].dom === dom && (gused[g] || 0) < 2);
+  const gens = Object.keys(GENS).filter(g => g !== 'vocab' && GENS[g].dom === dom && (gused[g] || 0) < 2);
   if (gens.length && Math.random() < .15) return generate(gens[Math.floor(Math.random() * gens.length)]);
   const now = Date.now(), pool = D.qs.filter(q => q.dom === dom && !used.has(q.id)), special = ex.items.filter(a => a.type && a.type !== 'mc').length / Math.max(8, n);
   if (!pool.length) return gens.length ? generate(gens[0]) : D.qs.find(q => !used.has(q.id));

@@ -1,0 +1,852 @@
+## Body
+Abdomen [AB-duh-men] :: The belly, between the chest and the pelvis.
+Acetabulum [as-uh-TAB-yuh-lum] :: The hip socket.
+Alimentary canal :: The digestive tube from the mouth to the anus.
+Anatomical position :: Standing, facing you, palms forward. All direction words start from here.
+Anterior :: Toward the front of the body.
+Appendicular skeleton :: The bones of the arms, legs, shoulders and pelvis.
+Appendix :: A small pouch on the large intestine, in the right lower belly.
+Axial skeleton :: The skull, spine and rib cage.
+Axilla [ak-SIL-uh] :: The armpit.
+Bilateral :: On both sides.
+Bladder :: The sac that stores urine.
+Calcaneus [kal-KAY-nee-us] :: The heel bone.
+Carpals :: The eight small bones of the wrist.
+Cartilage [KAR-tuh-lij] :: Firm, smooth tissue that cushions joints and shapes the nose and ears.
+Cervical spine [SUR-vuh-kul] :: The seven neck bones, C1 to C7.
+Clavicle [KLAV-uh-kul] :: The collarbone.
+Coccyx [KOK-siks] :: The tailbone.
+Contralateral :: On the opposite side of the body.
+Cranium :: The part of the skull that holds the brain.
+Dermis :: The deep layer of the skin, with vessels, nerves and sweat glands.
+Distal :: Farther from the trunk.
+Dorsal :: Toward the back. On the foot, the top.
+Duodenum [doo-uh-DEE-num] :: The first part of the small intestine.
+Epidermis :: The outer layer of the skin.
+Esophagus [ih-SOF-uh-gus] :: The tube from the throat to the stomach.
+Extension :: Straightening a joint.
+Femur [FEE-mur] :: The thigh bone, the longest bone in the body.
+Fibula [FIB-yuh-luh] :: The thin bone on the outer side of the lower leg.
+Flexion [FLEK-shun] :: Bending a joint.
+Foramen magnum :: The large opening at the base of the skull, where the spinal cord leaves.
+Fowler position :: Sitting up at 45 to 60 degrees.
+Gallbladder :: Stores bile, under the liver.
+Greater trochanter [troh-KAN-tur] :: The bump of bone that you feel at the side of the hip.
+Humerus [HYOO-mur-us] :: The bone of the upper arm.
+Ilium :: The large, upper part of the hip bone.
+Inferior :: Toward the feet.
+Ipsilateral :: On the same side of the body.
+Ischium [IS-kee-um] :: The part of the pelvis that you sit on.
+Kidneys :: Two organs that filter the blood and make urine.
+Large intestine :: Takes water out of waste. Also called the colon.
+Lateral :: Away from the midline.
+Lateral recumbent :: Lying on the side. Also called the recovery position.
+Ligament :: Joins bone to bone.
+Liver :: The large organ in the right upper belly. It cleans the blood and helps it clot.
+Lumbar spine :: The five bones of the lower back.
+Mandible [MAN-duh-bul] :: The lower jaw.
+Maxilla [mak-SIL-uh] :: The upper jaw.
+Medial [MEE-dee-ul] :: Toward the midline.
+Mesentery [MEZ-un-tair-ee] :: The sheet of tissue that holds the intestines and carries their vessels.
+Metacarpals :: The bones of the palm.
+Metatarsals :: The bones of the middle of the foot.
+Occiput [OK-suh-put] :: The back of the head.
+Olecranon [oh-LEK-ruh-non] :: The bony tip of the elbow.
+Orbit :: The eye socket.
+Palmar :: On the palm side of the hand.
+Pancreas [PAN-kree-us] :: The organ behind the stomach that makes insulin and digestive juices.
+Patella [puh-TEL-uh] :: The kneecap.
+Pelvis :: The ring of bones that joins the spine and the legs.
+Peritoneum [pair-uh-tuh-NEE-um] :: The thin lining of the belly.
+Phalanges [fuh-LAN-jeez] :: The bones of the fingers and toes.
+Plantar :: On the sole of the foot.
+Posterior :: Toward the back of the body.
+Prone :: Lying face down.
+Proximal [PROK-suh-mul] :: Closer to the trunk.
+Pubic symphysis [SIM-fuh-sis] :: The joint at the front of the pelvis.
+Quadrants :: The four parts of the belly, divided at the navel: RUQ, LUQ, RLQ, LLQ.
+Radius [RAY-dee-us] :: The bone on the thumb side of the forearm.
+Retroperitoneal :: Behind the lining of the belly, where the kidneys and pancreas lie.
+Sacrum [SAY-krum] :: The five joined bones at the back of the pelvis.
+Scapula [SKAP-yuh-luh] :: The shoulder blade.
+Skeletal muscle :: Muscle that you move on purpose.
+Smooth muscle :: Muscle that works without your control, as in vessels, airways and the gut.
+Sphincter [SFINK-tur] :: A ring of muscle that opens and closes a passage.
+Spleen :: Filters blood, in the left upper belly. Bleeds heavily when it is injured.
+Sternum :: The breastbone.
+Subcutaneous [sub-kyoo-TAY-nee-us] :: Under the skin, in the layer of fat.
+Superior :: Toward the head.
+Supine [soo-PINE] :: Lying on the back.
+Symphysis :: A joint that hardly moves.
+Tarsals :: The bones of the ankle and heel.
+Tendon :: Joins muscle to bone.
+Thoracic spine [thuh-RAS-ik] :: The twelve bones that hold the ribs, T1 to T12.
+Thorax :: The chest.
+Tibia [TIB-ee-uh] :: The shin bone.
+Torso :: The trunk: chest, belly and pelvis.
+Trendelenburg position :: On the back with the feet higher than the head. No longer recommended for shock.
+Ulna [UL-nuh] :: The bone on the little finger side of the forearm.
+Umbilicus [um-BIL-uh-kus] :: The navel.
+Ureter [YOOR-uh-tur] :: The tube from a kidney to the bladder.
+Urethra [yoo-REE-thruh] :: The tube from the bladder to the outside.
+Ventral :: Toward the front of the body.
+Vertebrae [VUR-tuh-bray] :: The 33 bones of the spine.
+Xiphoid process [ZY-foid] :: The tip at the bottom of the breastbone. Keep your hands off it in CPR.
+Zygoma [zy-GOH-muh] :: The cheekbone.
+
+## Airway and breathing
+Accessory muscles :: Neck, chest and belly muscles that help when breathing is hard.
+Agonal breathing [AG-uh-nul] :: Occasional gasps in a dying patient. It is not breathing.
+Alveoli [al-VEE-uh-ly] :: Tiny air sacs where oxygen and carbon dioxide trade places.
+Apnea [AP-nee-uh] :: No breathing.
+Aspiration [as-puh-RAY-shun] :: Vomit, food or fluid that gets into the lungs.
+Asthma :: Swelling and spasm of the small airways, with wheezing.
+Atelectasis [at-uh-LEK-tuh-sis] :: Collapsed alveoli.
+Bag-valve mask :: A hand-squeezed bag with a mask that breathes for the patient.
+Bradypnea [brad-ip-NEE-uh] :: Slow breathing.
+Bronchi [BRONG-ky] :: The two main branches of the windpipe.
+Bronchioles :: The small airways that squeeze shut in asthma.
+Bronchiolitis [brong-kee-oh-LY-tis] :: Infection of the small airways in babies, often from RSV.
+Bronchitis :: Inflamed large airways with mucus and cough.
+Bronchospasm :: Sudden narrowing of the airways.
+Carina [kuh-RY-nuh] :: The point where the windpipe splits in two.
+Cheyne-Stokes breathing [chain-stokes] :: Breathing that grows, fades and stops, over and over. Seen in brain injury and near death.
+Chronic obstructive pulmonary disease :: Lasting lung damage, mostly from smoking. Includes emphysema and chronic bronchitis. Called COPD.
+CPAP :: Continuous positive airway pressure. A tight mask that holds the airways open.
+Crackles :: Wet popping sounds from fluid in the alveoli. Also called rales.
+Cricoid cartilage [KRY-koid] :: The full ring of cartilage below the Adam's apple.
+Croup [kroop] :: A virus that swells the upper airway in small children. Barking cough.
+Cyanosis [sy-uh-NOH-sis] :: Blue skin or lips from low oxygen.
+Dead space :: Air in the airways that never reaches the alveoli, about 150 mL.
+Diaphragm [DY-uh-fram] :: The main breathing muscle, below the lungs.
+Diffusion :: Movement from where there is much to where there is little. How oxygen enters the blood.
+Dyspnea [disp-NEE-uh] :: Trouble breathing.
+Emphysema [em-fuh-SEE-muh] :: Lung disease in which the alveoli are destroyed.
+Epiglottis [ep-uh-GLOT-is] :: The flap that covers the airway when you swallow.
+Epiglottitis [ep-uh-gluh-TY-tis] :: Swelling of the flap over the airway. Drooling, high fever. Keep the patient calm and sitting.
+Eupnea [yoop-NEE-uh] :: Normal breathing.
+Exhalation :: Breathing out. Normally passive.
+Expiratory reserve :: The air you can still push out after a normal breath out.
+Gag reflex :: The reflex that protects the airway when the throat is touched.
+Gastric distention :: Air in the stomach, often from squeezing the bag too hard or too fast.
+Grunting :: A short sound at the end of a breath in a sick baby. A sign of severe distress.
+Head tilt-chin lift :: Opens the airway when no spine injury is suspected.
+Hemoptysis [hih-MOP-tuh-sis] :: Coughing up blood.
+Hypercapnia [hy-pur-KAP-nee-uh] :: Too much carbon dioxide in the blood.
+Hyperventilation :: Breathing more than the body needs.
+Hypoventilation :: Not breathing enough.
+Hypoxemia [hy-pok-SEE-mee-uh] :: Too little oxygen in the blood.
+Hypoxia [hy-POK-see-uh] :: Too little oxygen in the tissues.
+Hypoxic drive :: In a few patients with severe COPD, breathing is driven by low oxygen. Never hold back oxygen from someone in distress.
+Inhalation :: Breathing in. Uses muscles.
+Intercostal muscles :: The muscles between the ribs.
+Intubation :: Placing a tube in the windpipe. An ALS skill.
+Jaw thrust :: Opens the airway without moving the neck.
+Kussmaul breathing [KOOS-mowl] :: Deep, fast breathing that blows off acid in ketoacidosis.
+Laryngospasm [luh-RING-guh-spaz-um] :: Sudden closing of the vocal cords.
+Larynx [LAIR-inks] :: The voice box.
+Lower airway :: Everything below the voice box.
+Minute volume :: Air moved in one minute: breaths x size of each breath.
+Nasal cannula [KAN-yuh-luh] :: Soft prongs in the nose, 1 to 6 L/min.
+Nasal flaring :: Nostrils that open wide with each breath. A sign of distress in children.
+Nasopharyngeal airway [nay-zoh-fuh-RIN-jee-ul] :: A soft tube through the nose to the throat. Tolerated with a gag reflex. Called NPA.
+Nebulizer :: Turns liquid medicine into a mist to breathe.
+Non-rebreather mask :: A mask with a bag that gives the most oxygen without ventilation, 10 to 15 L/min.
+Oropharyngeal airway [or-oh-fuh-RIN-jee-ul] :: A curved plastic device that holds the tongue away. Only with no gag reflex. Called OPA.
+Orthopnea [or-THOP-nee-uh] :: Trouble breathing when lying flat.
+Oxygenation :: Loading oxygen into the blood.
+Paroxysmal nocturnal dyspnea :: Waking at night short of breath. Typical of heart failure. Called PND.
+Patent airway [PAY-tunt] :: An open airway.
+Pertussis [pur-TUS-is] :: Whooping cough.
+Pharynx [FAIR-inks] :: The throat.
+Pleura [PLOOR-uh] :: The two thin linings around each lung.
+Pleural effusion :: Fluid around the lung.
+Pleuritic pain [ploo-RIT-ik] :: Sharp pain that worsens with a breath.
+Pneumonia [nuh-MOH-nyuh] :: Infection of the lung. Fever, cough, crackles on one side.
+Positive pressure ventilation :: Pushing air into the lungs, as with a BVM.
+Pulmonary edema [ih-DEE-muh] :: Fluid in the lungs.
+Pulmonary embolism [EM-buh-liz-um] :: A clot in a lung artery. Sudden trouble breathing with clear lungs.
+Pulse oximetry [ok-SIM-uh-tree] :: Measures the oxygen in the blood with light. Written as SpO2.
+Purulent [PYOOR-uh-lunt] :: Containing pus.
+Rales [rahlz] :: Another word for crackles.
+Residual volume :: Air that stays in the lungs after you breathe out as far as you can.
+Respiration :: The exchange of oxygen and carbon dioxide.
+Respiratory arrest :: Breathing has stopped, but there is a pulse.
+Respiratory distress :: Working hard to breathe, and still coping.
+Respiratory failure :: The patient is tiring and no longer breathes enough. Ventilate.
+Retractions :: Skin that pulls in between or under the ribs with each breath.
+Rhonchi [RONG-ky] :: Low rattling sounds from mucus in large airways.
+RSV :: Respiratory syncytial virus. The usual cause of bronchiolitis in babies.
+Sniffing position :: Head slightly forward, as if smelling a flower. Best airway position for infants.
+Sputum [SPYOO-tum] :: Mucus coughed up from the lungs.
+Stoma [STOH-muh] :: An opening in the skin, such as in the neck, for breathing.
+Stridor [STRY-dor] :: High sound on breathing in, from a narrow upper airway.
+Suction :: Clearing fluid from the airway. Adult 15 seconds, child 10, infant 5.
+Surfactant [sur-FAK-tunt] :: The substance that keeps alveoli open. Preterm babies lack it.
+Tachypnea [tak-ip-NEE-uh] :: Fast breathing.
+Tension pneumothorax :: Trapped air that squeezes the lung and the heart. Kills fast.
+Tidal volume :: The air in one normal breath, about 500 mL.
+Trachea [TRAY-kee-uh] :: The windpipe.
+Tracheal deviation :: A windpipe pushed to one side. A late sign.
+Tracheostomy [tray-kee-OS-tuh-mee] :: An opening in the neck into the windpipe, with a tube.
+Tripod position :: Sitting, leaning forward on the hands, to breathe better.
+Upper airway :: Nose, mouth, throat and voice box.
+Ventilation :: Moving air in and out of the lungs.
+Venturi mask :: A mask that gives an exact amount of oxygen.
+Vital capacity :: The most air you can breathe out after a full breath in.
+V/Q mismatch :: Air and blood do not meet in the lungs.
+Wheezing :: Whistling sound from narrow small airways, mostly on breathing out.
+
+## Heart and circulation
+Acute coronary syndrome :: Sudden lack of blood to the heart muscle: unstable angina or a heart attack.
+Afterload :: The pressure that the heart must push against.
+Aneurysm [AN-yuh-riz-um] :: A weak, bulging part of an artery that can burst.
+Angina pectoris [an-JY-nuh] :: Chest pain from too little oxygen for the heart. Eases with rest.
+Aorta [ay-OR-tuh] :: The largest artery. It leaves the left side of the heart.
+Aortic dissection :: The wall of the aorta tears in layers. Sudden, tearing pain in the back.
+Arrhythmia [uh-RITH-mee-uh] :: An abnormal heart rhythm. Also called dysrhythmia.
+Arteriole :: The smallest artery. It opens and closes to control pressure.
+Artery :: Carries blood away from the heart.
+Asystole [ay-SIS-tuh-lee] :: No electrical activity. Flat line.
+Atherosclerosis [ath-uh-roh-skluh-ROH-sis] :: Fatty buildup that narrows the arteries.
+Atrial fibrillation [fib-ruh-LAY-shun] :: Uneven quivering of the upper chambers. Can cause clots and strokes.
+Atrium [AY-tree-um] :: An upper chamber of the heart. The plural is atria.
+Automaticity :: The heart's ability to make its own beat.
+Beck's triad :: Low blood pressure, full neck veins and muffled heart sounds. Points to tamponade.
+Bradycardia [brad-ih-KAR-dee-uh] :: A heart rate under 60 in an adult.
+Capillary [KAP-uh-lair-ee] :: The tiniest vessel, where blood feeds the cells.
+Capillary refill :: Press and let go. Color should return within 2 seconds.
+Cardiac arrest :: The heart no longer pumps. No pulse, no normal breathing.
+Cardiac output :: Blood pumped in one minute: heart rate x stroke volume.
+Cardiac tamponade [tam-puh-NAYD] :: Blood or fluid squeezes the heart from outside.
+Cardiogenic shock [kar-dee-oh-JEN-ik] :: Shock because the heart pumps too weakly.
+Cardiomyopathy :: A sick heart muscle.
+Coagulation [koh-ag-yuh-LAY-shun] :: Blood clotting.
+Compensated shock :: The body still holds up the blood pressure. Fast pulse, pale and cool skin.
+Congestive heart failure :: The heart pumps too weakly, and fluid backs up into lungs or legs. Called CHF.
+Coronary arteries :: The arteries that feed the heart muscle.
+Decompensated shock :: The blood pressure has fallen. The body can no longer cope.
+Deep vein thrombosis :: A clot in a deep vein, usually of the leg. It can travel to the lung. Called DVT.
+Defibrillation :: An electric shock that stops a deadly rhythm.
+Diastolic pressure [dy-uh-STOL-ik] :: The bottom number. The pressure while the heart rests.
+Distributive shock :: Vessels open too wide: sepsis, anaphylaxis, spinal cord injury.
+Edema [ih-DEE-muh] :: Swelling from fluid.
+Electrocardiogram :: A tracing of the heart's electricity. Called ECG or EKG.
+Embolus [EM-buh-lus] :: A clot, air or fat that travels and blocks a vessel.
+Hemoglobin [HEE-muh-gloh-bin] :: The part of a red cell that carries oxygen.
+Hemophilia [hee-muh-FIL-ee-uh] :: An inherited disease in which blood does not clot well.
+Hemostasis [hee-moh-STAY-sis] :: Stopping bleeding.
+Hypertension :: High blood pressure.
+Hypertensive emergency :: Very high pressure, usually over 180/120, with signs of organ damage.
+Hypoperfusion :: Too little blood flow to the tissues. Shock.
+Hypotension :: Low blood pressure.
+Hypovolemia [hy-poh-vuh-LEE-mee-uh] :: Too little blood or fluid in the vessels.
+Hypovolemic shock [hy-poh-vuh-LEE-mik] :: Shock from the loss of blood or fluid.
+Implanted defibrillator :: A device under the skin that shocks a deadly rhythm. Called ICD.
+Infarction [in-FARK-shun] :: Tissue death from lost blood supply.
+Ischemia [is-KEE-mee-uh] :: Too little blood reaches a tissue.
+Jugular vein distention :: Swollen neck veins. Called JVD.
+Mean arterial pressure :: The average pressure in the arteries. Called MAP.
+Myocardial infarction [my-uh-KAR-dee-ul] :: A heart attack. Part of the heart muscle dies.
+Myocardium :: The heart muscle.
+Neurogenic shock :: A spinal cord injury opens the vessels. Low pressure, **slow** pulse, warm dry skin.
+Obstructive shock :: Something blocks the blood flow: tamponade, tension pneumothorax or a clot in the lung.
+Orthostatic hypotension :: The pressure falls when the patient stands up.
+Pacemaker :: A device that starts heartbeats. Also the SA node.
+Palpitations :: Feeling your own heart beat fast or oddly.
+Perfusion [pur-FYOO-zhun] :: Blood flow that brings oxygen to the tissues.
+Pericardium [pair-uh-KAR-dee-um] :: The sac around the heart.
+Peripheral vascular resistance :: How tight the vessels are.
+Plasma :: The yellow, liquid part of the blood.
+Platelets [PLAYT-luts] :: Cell pieces that start a clot.
+Preload :: How full the heart is before it squeezes.
+Pulse deficit :: Heartbeats that you hear but cannot feel at the wrist.
+Pulse pressure :: The top number minus the bottom number.
+Pulseless electrical activity :: A rhythm on the screen, with no pulse. Called PEA.
+Pulsus paradoxus :: The systolic pressure falls more than 10 mmHg on breathing in.
+Return of spontaneous circulation :: The pulse is back after cardiac arrest. Called ROSC.
+Saccular :: Shaped like a sac, as some aneurysms are.
+Septic shock :: Shock from an infection that has spread through the body.
+Sinus rhythm :: The normal rhythm, started by the SA node.
+STEMI [STEM-ee] :: A major heart attack seen on the ECG as ST elevation.
+Stroke volume :: Blood pushed out with one beat, about 70 mL.
+Syncope [SING-kuh-pee] :: Fainting, with a quick recovery.
+Systolic pressure [sis-TOL-ik] :: The top number. The pressure when the heart squeezes.
+Tachycardia [tak-ih-KAR-dee-uh] :: A heart rate over 100 in an adult.
+Thready pulse :: A weak, fast pulse that is hard to feel.
+Thrombus [THROM-bus] :: A clot that stays where it formed.
+Varicose veins :: Swollen, twisted veins, usually in the legs.
+Vasoconstriction :: Vessels get narrow.
+Vasodilation :: Vessels get wide.
+Vein :: Carries blood back to the heart.
+Vena cava [VEE-nuh KAY-vuh] :: The two largest veins, which empty into the right atrium.
+Ventricle [VEN-truh-kul] :: A lower, pumping chamber of the heart.
+Ventricular fibrillation :: Chaotic quivering with no pulse. Needs a shock. Called VF.
+Ventricular tachycardia :: Fast, wide beats from the lower chambers. May have no pulse. Called VT.
+
+## Brain, nerves and mind
+Altered mental status :: Not thinking or responding as usual. Called AMS.
+Amnesia :: Loss of memory. Retrograde is before the event, and anterograde is after it.
+Aneurysm, cerebral :: A weak vessel in the brain. When it bursts: the worst headache of the patient's life.
+Aphasia [uh-FAY-zhuh] :: Trouble speaking or understanding speech.
+Ataxia [uh-TAK-see-uh] :: Poor coordination. Stumbling.
+Aura [OR-uh] :: A strange feeling, smell or light that warns of a seizure or migraine.
+Autonomic nervous system :: Runs the body without your thinking: heart rate, sweating, digestion.
+AVPU :: Alert, verbal, pain, unresponsive. A quick check of consciousness.
+Bell's palsy [PAWL-zee] :: Weakness of one side of the face, forehead included. Not a stroke.
+Brainstem :: Controls breathing, heart rate and consciousness.
+Cerebellum [sair-uh-BEL-um] :: The part of the brain for balance and coordination.
+Cerebrospinal fluid :: The clear fluid around the brain and spinal cord. Called CSF.
+Cerebrum [suh-REE-brum] :: The largest part of the brain, for thought and movement.
+Coma :: Deep unconsciousness. The patient cannot be woken.
+Concussion :: A brain injury with no visible damage. Confusion, headache, lost memory.
+Cushing's triad :: High blood pressure, slow pulse and irregular breathing. The pressure in the skull is dangerously high.
+Decerebrate posturing [dee-SAIR-uh-brut] :: Arms stretched and turned outward. A very bad sign.
+Decorticate posturing [dee-KOR-tuh-kut] :: Arms bent toward the chest. A bad sign.
+Delirium [dih-LEER-ee-um] :: Sudden confusion from an illness or drug. Often can be reversed.
+Delusion :: A false belief that facts do not change.
+Dementia [dih-MEN-shuh] :: Slow, lasting loss of memory and thinking.
+Diplopia [dih-PLOH-pee-uh] :: Double vision.
+Dysarthria [dis-AR-three-uh] :: Slurred speech.
+Dysphagia [dis-FAY-juh] :: Trouble swallowing.
+Encephalitis [en-sef-uh-LY-tis] :: Inflammation of the brain.
+Epidural hematoma :: Arterial bleeding between skull and brain cover. The patient may wake up, and then crash.
+Epilepsy :: A disorder with repeated seizures.
+Fight or flight :: The body's alarm: adrenaline, fast heart, wide pupils.
+Glasgow Coma Scale :: A score of 3 to 15 for eyes, speech and movement. Called GCS.
+Hallucination :: Seeing or hearing something that is not there.
+Hematoma :: A collection of blood in tissue.
+Hemiparesis [hem-ee-puh-REE-sis] :: Weakness on one side.
+Hemiplegia [hem-ih-PLEE-juh] :: Paralysis on one side.
+Hemorrhagic stroke :: A stroke from bleeding in the brain.
+Incontinence :: Loss of control of urine or stool.
+Intracranial pressure :: The pressure inside the skull. Called ICP.
+Ischemic stroke [is-KEE-mik] :: A stroke from a blocked artery. The most common kind.
+Last known well :: The last time that the patient was seen normal. The most important question in a stroke.
+Meninges [muh-NIN-jeez] :: The three layers that cover the brain and spinal cord.
+Meningitis [men-in-JY-tis] :: Infection of the covers of the brain. Fever, headache, stiff neck.
+Migraine :: A severe, throbbing headache with nausea and trouble with light.
+Nystagmus [nih-STAG-mus] :: Fast, jerking movement of the eyes.
+Paralysis :: Loss of movement.
+Paranoia :: A false belief that others want to harm you.
+Paraplegia [pair-uh-PLEE-juh] :: Paralysis of both legs.
+Parasympathetic nervous system :: "Rest and digest." Slows the heart.
+Paresthesia [pair-us-THEE-zhuh] :: Tingling or pins and needles.
+Peripheral nervous system :: All nerves outside the brain and spinal cord.
+Photophobia :: Light hurts the eyes.
+Postictal state [post-IK-tul] :: Sleepy and confused after a seizure.
+Psychosis [sy-KOH-sis] :: Loss of touch with reality.
+Quadriplegia [kwod-ruh-PLEE-juh] :: Paralysis of both arms and both legs.
+Schizophrenia [skit-suh-FREE-nee-uh] :: A mental illness with false beliefs, voices and disordered thinking.
+Sciatica [sy-AT-ih-kuh] :: Pain that runs down the leg from a pinched nerve.
+Seizure [SEE-zhur] :: A sudden electrical storm in the brain.
+Spinal cord :: The bundle of nerves in the spine. Messages between brain and body.
+Status epilepticus [STAY-tus ep-uh-LEP-tuh-kus] :: A seizure over 5 minutes, or several with no recovery between them.
+Subarachnoid hemorrhage [sub-uh-RAK-noid] :: Bleeding around the brain. Sudden, terrible headache.
+Subdural hematoma :: Slow bleeding from veins under the brain's cover. Common in older adults, days after a fall.
+Sympathetic nervous system :: "Fight or flight." Speeds the heart and closes skin vessels.
+Tonic-clonic seizure :: Stiffening and then jerking of the whole body, with loss of consciousness.
+Transient ischemic attack :: Stroke signs that go away, often within an hour. A warning. Called TIA.
+Unconscious :: Not awake, and cannot be woken by normal means.
+Vertigo [VUR-tih-goh] :: A feeling that the room is spinning.
+
+## Illness and medical problems
+Acidosis [as-ih-DOH-sis] :: Too much acid in the blood.
+Acute :: Sudden and new.
+Acute abdomen :: Sudden, severe belly pain that may need surgery.
+Aerobic metabolism :: Making energy with oxygen. Efficient.
+AIDS :: The late stage of HIV infection.
+Anaerobic metabolism :: Making energy without oxygen. Little energy and a lot of acid.
+Anaphylaxis [an-uh-fuh-LAK-sis] :: A severe allergic reaction with trouble breathing or low blood pressure. Give epinephrine.
+Anemia [uh-NEE-mee-uh] :: Too few red blood cells.
+Appendicitis [uh-pen-dih-SY-tis] :: An inflamed appendix. Pain moves to the right lower belly.
+Arthritis :: Painful, swollen joints.
+Ascites [uh-SY-teez] :: Fluid in the belly, often from liver disease.
+Cholecystitis [koh-luh-sis-TY-tis] :: An inflamed gallbladder. Pain after fatty food.
+Chronic :: Lasting a long time.
+Cirrhosis [suh-ROH-sis] :: A scarred liver, often from alcohol or hepatitis.
+Communicable :: Can spread from person to person.
+Cystitis :: An infection of the bladder.
+Dehydration :: Too little water in the body.
+Delirium tremens [TREM-unz] :: Dangerous alcohol withdrawal: shaking, confusion, seizures. Called DTs.
+Diabetes mellitus [muh-LY-tus] :: High blood sugar because insulin is missing or does not work.
+Diabetic ketoacidosis [kee-toh-as-ih-DOH-sis] :: High sugar and acid in the blood. Fruity breath, deep breathing. Called DKA.
+Dialysis [dy-AL-uh-sis] :: A machine or fluid that cleans the blood when the kidneys fail.
+Diverticulitis [dy-vur-tik-yuh-LY-tis] :: Infected pouches in the colon. Pain in the left lower belly.
+Dysuria [dis-YOOR-ee-uh] :: Painful urination.
+Endocrine glands [EN-duh-krin] :: Glands that send hormones into the blood.
+Epistaxis [ep-uh-STAK-sis] :: A nosebleed.
+Esophageal varices [VAIR-uh-seez] :: Swollen veins in the esophagus that can bleed heavily. Seen in liver disease.
+Febrile [FEB-ryl] :: Having a fever.
+Gastritis :: An inflamed stomach.
+Gastroenteritis [gas-troh-en-tuh-RY-tis] :: "Stomach flu." Vomiting and diarrhea.
+Gastrointestinal bleeding :: Bleeding in the stomach or bowel. Bloody or black stool, or vomited blood.
+Glucose :: Sugar in the blood. The brain's fuel.
+Hematemesis [hee-muh-TEM-uh-sis] :: Vomiting blood.
+Hematochezia [hee-muh-tuh-KEE-zee-uh] :: Bright red blood in the stool.
+Hematuria [hee-muh-TOOR-ee-uh] :: Blood in the urine.
+Hepatitis [hep-uh-TY-tis] :: An inflamed liver.
+Hernia [HUR-nee-uh] :: Tissue that pushes through a weak spot in the muscle wall.
+Hives :: Raised, itchy bumps. Also called urticaria.
+Hormone :: A chemical message carried by the blood.
+Hyperglycemia [hy-pur-gly-SEE-mee-uh] :: High blood sugar.
+Hyperthermia :: Dangerously high body temperature.
+Hypoglycemia [hy-poh-gly-SEE-mee-uh] :: Low blood sugar.
+Hypothermia :: Core temperature under 95 F (35 C).
+Icterus [IK-tur-us] :: Yellow skin and eyes. Jaundice.
+Insulin [IN-suh-lin] :: The hormone that moves sugar from the blood into the cells.
+Jaundice [JAWN-dis] :: Yellow skin and eyes from liver or blood disease.
+Kidney stone :: A hard crystal that causes waves of flank pain.
+Lyme disease :: A bacterial illness from tick bites. Often a ring-shaped rash.
+Malaise [muh-LAYZ] :: A general feeling of being unwell.
+Meconium [mih-KOH-nee-um] :: A newborn's first stool.
+Melena [muh-LEE-nuh] :: Black, tarry stool from bleeding high in the gut.
+Metabolism :: How the body turns food into energy.
+MRSA [MUR-suh] :: A staph infection that many antibiotics do not kill.
+Nausea :: Feeling that you will vomit.
+Necrosis [nuh-KROH-sis] :: Dead tissue.
+Pancreatitis [pan-kree-uh-TY-tis] :: An inflamed pancreas. Pain goes through to the back.
+Pathogen :: A germ that causes disease.
+Peritonitis [pair-uh-tuh-NY-tis] :: An inflamed lining of the belly. Rigid and very painful.
+Polydipsia [pol-ee-DIP-see-uh] :: Great thirst.
+Polyphagia [pol-ee-FAY-juh] :: Great hunger.
+Polyuria [pol-ee-YOOR-ee-uh] :: Passing a lot of urine.
+Renal failure [REE-nul] :: The kidneys no longer clean the blood.
+Sepsis :: The body's harmful reaction to an infection. Organs begin to fail.
+Sickle cell disease :: Red cells bend into a sickle shape and block vessels. Severe pain.
+Tuberculosis [too-bur-kyuh-LOH-sis] :: A lung infection that spreads through the air. Called TB.
+Ulcer :: An open sore, on the skin or in the stomach.
+Uremia [yoo-REE-mee-uh] :: Waste builds up in the blood when the kidneys fail.
+Urinary tract infection :: Infection of the bladder or kidneys. In older adults it may cause only confusion. Called UTI.
+
+## Injury and trauma
+Abrasion [uh-BRAY-zhun] :: A scrape.
+Amputation :: A body part is cut or torn off. Keep the part dry, wrapped and cool, and not directly on ice.
+Avulsion [uh-VUL-shun] :: Skin or tissue torn loose, often hanging as a flap.
+Battle's sign :: Bruising behind the ear. A late sign of a skull base fracture.
+Blunt trauma :: A forceful hit with no hole in the skin.
+Cavitation [kav-uh-TAY-shun] :: The space that a bullet opens in tissue as it passes.
+Closed fracture :: A broken bone with the skin unbroken.
+Comminuted fracture [KOM-uh-noo-tid] :: A bone broken into more than two pieces.
+Compartment syndrome :: Pressure builds in a muscle and cuts off its blood. Pain that seems too strong for the injury.
+Contusion [kun-TOO-zhun] :: A bruise.
+Crepitus [KREP-uh-tus] :: Grating of broken bones, or crackling of air under the skin.
+Crush syndrome :: Poison from crushed muscle floods the blood when the weight is lifted.
+Dislocation :: A bone has moved out of its joint.
+Ecchymosis [ek-uh-MOH-sis] :: A bruise. Blue or purple color under the skin.
+Evisceration [ih-vis-uh-RAY-shun] :: Organs stick out through a wound. Cover with a moist sterile dressing.
+Exsanguination [ek-sang-gwuh-NAY-shun] :: Bleeding to death.
+Flail chest :: Two or more ribs broken in two or more places. That part moves the wrong way.
+Fracture :: A broken bone.
+Frostbite :: Frozen tissue. White, hard and numb.
+Full-thickness burn :: Through all layers of skin. White, brown or black, dry, little pain.
+Golden hour :: The idea that surgery within an hour of a severe injury saves lives.
+Greenstick fracture :: A bone that bends and cracks on one side. Seen in children.
+Hemostatic dressing :: Gauze with a substance that speeds clotting.
+Hemothorax [hee-moh-THOR-aks] :: Blood in the space around the lung.
+Impaled object :: Something stuck in the body. Leave it in, unless it blocks the airway or CPR.
+Incision :: A cut with smooth edges.
+Kehr's sign [kairz] :: Pain in the left shoulder from blood in the belly, often from the spleen.
+Kinetic energy :: The energy of motion. Doubling the speed makes it four times as large.
+Laceration [las-uh-RAY-shun] :: A cut with jagged edges.
+Mechanism of injury :: How the injury happened. Called MOI.
+Occlusive dressing [uh-KLOO-siv] :: An airtight cover, for chest and neck wounds.
+Open fracture :: A broken bone with a wound over it.
+Paradoxical motion :: Part of the chest moves in when the rest moves out.
+Partial-thickness burn :: Blisters, wet and very painful.
+Penetrating trauma :: Something breaks through the skin, such as a knife or a bullet.
+Periorbital ecchymosis :: "Raccoon eyes." Bruising around both eyes. Points to a skull base fracture.
+Pneumothorax [noo-moh-THOR-aks] :: Air in the space around the lung.
+Position of function :: Hand slightly curled, foot at a right angle. How you splint them.
+Rule of nines :: A quick way to estimate the size of a burn.
+Spinal motion restriction :: Keeping the spine in line with a collar and straps. Called SMR.
+Splint :: Anything that keeps an injured part from moving.
+Sprain :: A stretched or torn ligament.
+Strain :: A stretched or torn muscle or tendon.
+Subcutaneous emphysema :: Air under the skin that crackles when you touch it.
+Subluxation [sub-luk-SAY-shun] :: A joint that is partly out of place.
+Superficial burn :: Red, dry and painful, like a sunburn.
+Swathe [swahth] :: A band that ties the arm to the chest over a sling.
+Tourniquet [TUR-nih-kit] :: A tight band that stops all blood flow to a limb.
+Traction splint :: Pulls gently on a broken thigh bone. Only for closed fractures in the middle of the femur.
+Trauma center :: A hospital ready for severe injuries. Level I is the highest.
+Traumatic asphyxia [as-FIK-see-uh] :: Sudden crushing of the chest. Blue face and neck, red eyes.
+Traumatic brain injury :: Damage to the brain from a hit or a jolt. Called TBI.
+
+## Medicines and treatment
+Absorption :: How a medicine gets into the blood.
+Activated charcoal :: Binds some swallowed poisons. Used less and less.
+Adsorption [ad-SORP-shun] :: Sticking to a surface, as poison sticks to charcoal.
+Agonist [AG-uh-nist] :: A drug that turns a receptor on.
+Albuterol [al-BYOO-tuh-rol] :: Opens the small airways.
+Analgesic [an-ul-JEE-zik] :: A pain medicine.
+Antagonist :: A drug that blocks a receptor. Naloxone is one.
+Antibiotic :: A medicine that kills bacteria. It does nothing against viruses.
+Anticoagulant :: A blood thinner, such as warfarin or apixaban. Small falls can cause big bleeds.
+Antidote :: A medicine that works against a poison.
+Antiemetic [an-tee-uh-MET-ik] :: A medicine against vomiting.
+Antiplatelet :: Keeps platelets from sticking. Aspirin is one.
+Aspirin :: Given for a suspected heart attack, 162 to 324 mg, chewed.
+Atropine [AT-ruh-peen] :: Used against nerve agents. Dries secretions and speeds the heart.
+Auto-injector :: A spring-loaded needle with one measured dose.
+Beta blocker :: Slows the heart and lowers the pressure. It can hide shock. Names end in -olol.
+Bolus [BOH-lus] :: One dose given at once.
+Bronchodilator :: A medicine that opens the airways.
+Buccal [BUK-ul] :: Between the cheek and the gum.
+Contraindication :: A reason not to give a medicine.
+Diuretic [dy-yuh-RET-ik] :: A "water pill" that makes the body lose fluid. Furosemide is one.
+Dose :: How much to give.
+Elixir :: A liquid medicine with alcohol.
+Enteral [EN-tur-ul] :: Given through the gut, as by mouth.
+Epinephrine [ep-uh-NEF-rin] :: Adrenaline. Given into the thigh muscle for anaphylaxis.
+Fentanyl :: A very strong opioid, often hidden in street drugs.
+Generic name :: The official name of a drug. The trade name is the brand.
+Indication :: A reason to give a medicine.
+Inhalation route :: Breathed in, such as oxygen or albuterol.
+Intramuscular :: Into the muscle. Called IM.
+Intranasal :: Sprayed into the nose. Called IN.
+Intraosseous [in-truh-OS-ee-us] :: Into the bone marrow. An ALS route. Called IO.
+Intravenous [in-truh-VEE-nus] :: Into a vein. Called IV.
+Metered-dose inhaler :: A small can that sprays an exact dose. Called MDI.
+Naloxone [nuh-LOK-sohn] :: Reverses opioids. Ventilate first.
+Nitroglycerin [ny-troh-GLIS-ur-in] :: Opens the vessels in cardiac chest pain. Check the pressure and ask about erection drugs first.
+NSAID [EN-sed] :: A pain medicine such as ibuprofen. It lowers swelling and fever.
+Opioid [OH-pee-oid] :: A strong pain drug that can stop breathing.
+Oral glucose :: Sugar gel for low blood sugar, if the patient can swallow.
+Over-the-counter :: Sold without a prescription. Called OTC.
+Parenteral [puh-REN-tur-ul] :: Given outside the gut, as by needle.
+Pharmacodynamics :: What the drug does to the body.
+Pharmacokinetics :: What the body does to the drug.
+Pharmacology :: The study of medicines.
+Placebo :: A treatment with no active medicine.
+Polypharmacy :: Taking many medicines at once. Common in older adults.
+Pralidoxime [pral-ih-DOK-seem] :: Used with atropine against nerve agents. Also called 2-PAM.
+Route :: The way that a medicine enters the body.
+Side effect :: An effect that you do not want.
+Solution :: A drug dissolved in liquid.
+Standing order :: Written permission to treat without calling first.
+Sublingual [sub-LING-gwul] :: Under the tongue. Called SL.
+Suspension :: Small particles in a liquid. Shake it first.
+Therapeutic effect :: The effect that you want.
+Topical :: Put on the skin.
+Toxicity :: How poisonous something is, or harm from too much of it.
+Transdermal :: Through the skin, as with a patch.
+Vaccine :: Teaches the body to fight a disease.
+Withdrawal :: Illness when a drug that the body is used to is stopped.
+
+## Signs and exam
+Asymmetry :: The two sides do not look the same.
+Auscultation [aw-skul-TAY-shun] :: Listening with a stethoscope.
+Baseline vital signs :: The first full set. You compare all later ones with it.
+Capnography [kap-NOG-ruh-fee] :: Shows the carbon dioxide in each breath as a number and a wave.
+Chief complaint :: The main reason for the call, in the patient's own words.
+Clammy :: Cool and moist skin.
+Conjunctiva [kon-junk-TY-vuh] :: The thin lining of the eyelids. Pale in blood loss.
+DCAP-BTLS :: Deformities, contusions, abrasions, punctures, burns, tenderness, lacerations, swelling.
+Diaphoresis [dy-uh-fuh-REE-sis] :: Heavy sweating.
+Differential diagnosis :: The list of things that it could be.
+Emesis [EM-uh-sis] :: Vomit.
+Field impression :: Your best judgment of what is wrong.
+Focused assessment :: An exam of the part that matters for the complaint.
+General impression :: What you think within the first seconds: sick or not sick.
+Guarding :: The patient tenses the belly when you touch it.
+Lethargic [luh-THAR-jik] :: Very sleepy and slow.
+Miosis [my-OH-sis] :: Small pupils.
+Mottled [MOT-uld] :: Patchy pink, white and blue skin. Poor blood flow.
+Mydriasis [mih-DRY-uh-sis] :: Wide pupils.
+Nature of illness :: What kind of medical problem it is. Called NOI.
+OPQRST :: Onset, provocation, quality, region or radiation, severity, time. Questions about pain.
+Pallor [PAL-ur] :: Pale skin.
+Palpation [pal-PAY-shun] :: Examining by touch.
+PERRL :: Pupils equal, round, reactive to light.
+Pertinent negative :: An important sign that the patient does not have.
+Petechiae [puh-TEE-kee-eye] :: Tiny red or purple dots under the skin that do not fade.
+Pitting edema :: Swelling that keeps the dent of your finger.
+Priapism [PRY-uh-piz-um] :: A lasting erection. Can be a sign of a spinal cord injury.
+Primary assessment :: The first check for life threats: airway, breathing, circulation.
+Prognosis [prog-NOH-sis] :: The likely outcome.
+Pruritus [proo-RY-tus] :: Itching.
+Radiating pain :: Pain that spreads, such as from the chest to the arm.
+Reassessment :: Checking again: every 5 minutes if unstable, every 15 if stable.
+Rebound tenderness :: Pain that is worse when you let go than when you press.
+Referred pain :: Pain felt far from the sick organ, such as shoulder pain from the gallbladder.
+SAMPLE :: Signs and symptoms, allergies, medications, past history, last oral intake, events.
+Sclera [SKLAIR-uh] :: The white of the eye.
+Secondary assessment :: History and a closer exam, after the life threats.
+Sign :: Something that you can see, hear, feel or measure.
+Sphygmomanometer [sfig-moh-muh-NOM-uh-tur] :: A blood pressure cuff.
+Symptom :: Something that only the patient can feel, such as pain.
+Tenderness :: Pain when you press.
+Tenting :: Pinched skin that stays up. Dehydration.
+Trending :: Watching how vital signs change over time.
+Turgor [TUR-gur] :: The stretch of the skin. Poor in dehydration.
+Urticaria [ur-tih-KAIR-ee-uh] :: Hives.
+Vital signs :: Pulse, breathing, blood pressure, skin, pupils and oxygen level.
+
+## Mothers and children
+Abruptio placentae [uh-BRUP-shee-oh pluh-SEN-tee] :: The placenta tears off early. Severe pain, rigid belly, shock.
+Acrocyanosis [ak-roh-sy-uh-NOH-sis] :: Blue hands and feet in a newborn. Normal at first.
+Amniotic sac [am-nee-OT-ik] :: The bag of water around the baby.
+APGAR :: Appearance, pulse, grimace, activity, respirations. A score at 1 and 5 minutes.
+Birth canal :: The vagina and lower uterus.
+Bloody show :: Pink mucus as labor begins.
+Braxton Hicks contractions :: Practice contractions that stop with rest.
+Breech :: Bottom or feet come first.
+Bulging fontanelle :: A soft spot that stands out. High pressure in the skull.
+Cervix [SUR-viks] :: The neck of the uterus. It opens in labor.
+Congenital [kun-JEN-uh-tul] :: Present at birth.
+Contraction :: A tightening of the uterus.
+Crowning :: The baby's head shows at the opening. Birth is close.
+Eclampsia [ih-KLAMP-see-uh] :: Preeclampsia with seizures.
+Ectopic pregnancy [ek-TOP-ik] :: A pregnancy outside the uterus. Can rupture and bleed.
+Embryo :: The baby in the first 8 weeks.
+Fetus [FEE-tus] :: The baby from week 9 until birth.
+Fontanelle [fon-tuh-NEL] :: A soft spot on a baby's skull.
+Fundus :: The top of the uterus. Rub it after birth to slow bleeding.
+Gestation [jes-TAY-shun] :: The time of pregnancy, about 40 weeks.
+Gestational diabetes :: Diabetes that begins in pregnancy.
+Gravida [GRAV-ih-duh] :: The number of times pregnant.
+Infant :: One month to one year old.
+Miscarriage :: Loss of a pregnancy before 20 weeks. The medical term is spontaneous abortion.
+Multigravida :: Pregnant more than once.
+Neonate [NEE-oh-nayt] :: A baby in the first month.
+Nuchal cord [NOO-kul] :: The cord is around the baby's neck.
+Oxytocin [ok-sih-TOH-sin] :: The hormone that makes the uterus contract. Breastfeeding releases it.
+Para [PAIR-uh] :: The number of births after 20 weeks.
+Pediatric assessment triangle :: Appearance, work of breathing, circulation to the skin. Called PAT.
+Perineum [pair-uh-NEE-um] :: The skin between the vagina and the anus.
+Placenta [pluh-SEN-tuh] :: The organ that feeds the baby. It is born last, and is also called the afterbirth.
+Placenta previa [PREE-vee-uh] :: The placenta covers the cervix. Painless, bright red bleeding.
+Postpartum :: After birth.
+Preeclampsia [pree-ih-KLAMP-see-uh] :: High blood pressure after 20 weeks, with headache, swelling or vision trouble.
+Premature :: Born before 37 weeks.
+Presenting part :: The part of the baby that comes first.
+Primigravida :: Pregnant for the first time.
+Prolapsed cord [PROH-lapst] :: The cord comes out before the baby. Lift the baby off it.
+Shoulder dystocia [dis-TOH-shuh] :: The baby's shoulder is stuck behind the pubic bone.
+SIDS :: Sudden infant death syndrome. No cause is found.
+Supine hypotensive syndrome :: The heavy uterus presses on the large vein. Turn her to her left side.
+Trimester :: One third of a pregnancy, about three months.
+Umbilical cord [um-BIL-uh-kul] :: Joins the baby and the placenta. Two arteries and one vein.
+Uterus [YOO-tur-us] :: The womb.
+Vernix [VUR-niks] :: The white, creamy coat on a newborn.
+
+## Operations and safety
+Ambulance bay :: Where ambulances park at the hospital.
+Automatic vehicle locator :: Shows dispatch where each ambulance is.
+Backboard :: A long, stiff board to move a patient. Not for a long ride.
+Bariatric [bair-ee-AT-rik] :: About the care of very heavy patients.
+Cold zone :: The safe area of a hazmat or violent scene, where EMTs work.
+Command post :: Where the leader of the scene works.
+Contamination :: Dirt, germs or chemicals on a person or thing.
+CQI :: Continuous quality improvement. Regular review to make care better.
+Cross-contamination :: Spreading contamination from one person or thing to another.
+Decontamination :: Removing dangerous material from people and equipment. Called "decon."
+Designated infection control officer :: The person to tell after an exposure.
+Disinfection :: Killing most germs on surfaces.
+Dispatch :: The center that takes 911 calls and sends units.
+Due regard :: Driving with care for everybody's safety, even with lights and siren.
+Emergency medical dispatcher :: A dispatcher trained to give first aid advice by phone. Called EMD.
+Extrication [ek-struh-KAY-shun] :: Freeing a trapped patient.
+Fomite [FOH-myt] :: An object that carries germs, such as a stretcher rail.
+Freelancing :: Working on your own without orders at a scene. Dangerous.
+Golden period :: Another name for the golden hour.
+Hazardous material :: Any substance that can harm people or the environment. Called hazmat.
+Hot zone :: The most dangerous area. Only trained teams with the right gear.
+Hydroplaning :: Tires lose the road on a film of water.
+Incident command system :: A standard way to run any emergency. Called ICS.
+JumpSTART :: Triage for children aged about 1 to 8.
+Landing zone :: Where a helicopter lands. 100 by 100 feet, flat and clear.
+Mass casualty incident :: More patients than your resources can handle. Called MCI.
+Medical control :: The doctor who guides your care, by radio or by protocol.
+Mutual aid :: Help from neighboring services.
+N95 :: A tight mask that filters tiny airborne germs.
+NIMS :: National Incident Management System.
+Personal protective equipment :: Gloves, mask, eye protection and gown. Called PPE.
+Placard [PLAK-ard] :: The diamond-shaped hazard sign on trucks and tanks.
+Post-exposure prophylaxis [proh-fuh-LAK-sis] :: Medicine to stop an infection after contact. Called PEP.
+Rapid extrication :: A fast way to take an unstable patient out of a car.
+Rescue task force :: Medics who enter a warm zone with police.
+Safety data sheet :: Tells the dangers of a chemical and what to do. Called SDS.
+Sharps :: Needles and anything else that cuts. They go in a hard container.
+Size-up :: The first look at a scene: safety, cause, number of patients, help needed.
+Span of control :: How many people one leader can manage. Three to seven, best at five.
+Staging area :: Where units wait until they are called.
+Standard precautions :: Treat all blood and body fluids as infectious.
+START triage :: Simple triage and rapid treatment. Uses breathing, blood flow and mental status.
+Sterilization :: Killing all germs, spores included.
+Triage tag :: Red immediate, yellow delayed, green minor, black dead or expected to die.
+Triage [TREE-ahzh] :: Sorting patients by how urgently they need care.
+Universal precautions :: An older term for standard precautions.
+Warm zone :: Between hot and cold. Decontamination happens here.
+
+## Law and ethics
+Abandonment :: Leaving a patient without consent, or without handing off to equal or higher care.
+Advance directive :: Written wishes for future care, such as a living will or DNR.
+Assault :: Making someone fear harmful contact.
+Battery :: Touching or treating without consent.
+Breach of duty :: Not acting as a reasonable EMT would.
+Capacity :: The ability to understand and decide about one's own care.
+Certification :: Proof that you met a standard, such as the NREMT exam.
+Confidentiality :: Keeping patient information private.
+Defamation :: A false statement that hurts someone's reputation. Libel is written, and slander is spoken.
+Do not resuscitate order :: An order not to start CPR. It does not mean "do not treat." Called DNR.
+Duty to act :: Your legal duty to give care when on the job.
+Emancipated minor :: Someone under 18 with an adult's legal rights.
+EMTALA [em-TAH-luh] :: The law that makes emergency departments examine and stabilize everybody.
+Expressed consent :: The patient says or shows yes.
+False imprisonment :: Holding or transporting someone against their will without legal reason.
+Good Samaritan law :: Protects people who help in good faith without pay.
+HIPAA [HIP-uh] :: The federal law on health privacy.
+Implied consent :: Assumed when a patient cannot answer and is in danger.
+In loco parentis [in LOH-koh puh-REN-tis] :: Acting in place of a parent, as a school may.
+Informed consent :: The patient knows the risks, benefits and choices.
+Involuntary consent :: Treatment that the law orders.
+Libel :: A false, harmful statement in writing.
+Licensure :: Permission from a state to practice.
+Mandatory reporting :: Laws that make you report abuse of children, older adults and others.
+Medical director :: The physician who authorizes and oversees your care.
+Negligence :: Harm from care below the standard. Needs duty, breach, damage and cause.
+Patient care report :: Your legal record of the call. Called PCR.
+POLST :: Medical orders for life-sustaining treatment, for the seriously ill. Some states say MOLST.
+Protocol :: Written rules for care, approved by the medical director.
+Proximate cause :: The act led directly to the harm.
+Refusal of care :: A patient with capacity says no. Explain, document and offer to return.
+Scope of practice :: What you are allowed to do.
+Standard of care :: What a reasonable EMT would do in the same place.
+
+## Death and dying
+Biological death :: Brain cells begin to die, 4 to 6 minutes after the heart stops.
+Clinical death :: No pulse and no breathing. It may still be reversed.
+Decapitation :: The head is cut off. A sign of certain death.
+Decomposition :: Decay after death. A sign of certain death.
+Dependent lividity [lih-VID-ih-tee] :: Purple color where blood settles after death.
+Hospice [HOS-pis] :: Comfort care at the end of life.
+Palliative care [PAL-ee-uh-tiv] :: Care that eases suffering in serious illness.
+Rigor mortis [RIG-ur MOR-tis] :: Stiffening after death. Begins in the face and jaw.
+Stages of grief :: Denial, anger, bargaining, depression, acceptance. In any order.
+
+## Abbreviations
+ABC :: Airway, breathing, circulation.
+ACS :: Acute coronary syndrome.
+AED :: Automated external defibrillator.
+AEMT :: Advanced EMT.
+A-fib :: Atrial fibrillation.
+ALS :: Advanced life support.
+AMA :: Against medical advice.
+AMI :: Acute myocardial infarction. A heart attack.
+AMS :: Altered mental status.
+ASA :: Aspirin.
+BGL :: Blood glucose level.
+bid :: Twice a day.
+BLS :: Basic life support.
+BP :: Blood pressure.
+BSA :: Body surface area, for burns.
+BSI :: Body substance isolation. An older name for standard precautions.
+BVM :: Bag-valve mask.
+c with a line over it :: With.
+CABG [KAB-ij] :: Coronary artery bypass graft. Heart bypass surgery.
+CC :: Chief complaint.
+CHF :: Congestive heart failure.
+CNS :: Central nervous system.
+CO :: Carbon monoxide. Also cardiac output.
+c/o :: Complains of.
+CO2 :: Carbon dioxide.
+COPD :: Chronic obstructive pulmonary disease.
+CPR :: Cardiopulmonary resuscitation.
+CSF :: Cerebrospinal fluid.
+CVA :: Cerebrovascular accident. A stroke.
+D/C :: Discontinue, or discharge.
+DKA :: Diabetic ketoacidosis.
+DNR :: Do not resuscitate. An order not to start CPR. Comfort care goes on.
+DOA :: Dead on arrival.
+DOB :: Date of birth.
+DOE :: Dyspnea on exertion.
+DVT :: Deep vein thrombosis.
+Dx :: Diagnosis.
+ED :: Emergency department.
+EMR :: Emergency medical responder.
+EMS :: Emergency medical services.
+EMT :: Emergency medical technician.
+ETA :: Estimated time of arrival.
+EtCO2 :: End-tidal carbon dioxide.
+ETOH :: Alcohol.
+Fx :: Fracture.
+GCS :: Glasgow Coma Scale.
+GI :: Gastrointestinal.
+GSW :: Gunshot wound.
+gtt :: Drops.
+GU :: Genitourinary.
+H/A :: Headache.
+HEENT :: Head, eyes, ears, nose and throat.
+HR :: Heart rate.
+HTN :: Hypertension.
+Hx :: History.
+ICP :: Intracranial pressure.
+ICU :: Intensive care unit.
+IM :: Intramuscular, into a muscle.
+IN :: Intranasal, into the nose.
+IO :: Intraosseous, into the bone.
+IV :: Intravenous, into a vein.
+JVD :: Jugular vein distention.
+kg :: Kilogram. One kilogram is 2.2 pounds.
+KVO :: Keep vein open. A slow IV drip. Also TKO, to keep open.
+LKW :: Last known well.
+LMP :: Last menstrual period.
+LOC :: Level of consciousness, or loss of consciousness.
+LVAD [EL-vad] :: Left ventricular assist device. A heart pump.
+mcg :: Microgram. 1,000 mcg are 1 mg.
+MCI :: Mass casualty incident.
+MDI :: Metered-dose inhaler.
+mg :: Milligram. 1,000 mg are 1 g.
+MI :: Myocardial infarction. A heart attack.
+mmHg :: Millimeters of mercury. The unit of blood pressure.
+MOI :: Mechanism of injury.
+MVC :: Motor vehicle collision.
+NKDA :: No known drug allergies.
+NOI :: Nature of illness.
+NPA :: Nasopharyngeal airway.
+NPO :: Nothing by mouth.
+NRB :: Non-rebreather mask.
+NSR :: Normal sinus rhythm.
+N/V/D :: Nausea, vomiting, diarrhea.
+O2 :: Oxygen.
+OB :: Obstetrics.
+OD :: Overdose.
+OPA :: Oropharyngeal airway.
+P :: Pulse.
+PCR :: Patient care report.
+PE :: Pulmonary embolism. Also physical exam.
+PEA :: Pulseless electrical activity.
+PMHx :: Past medical history.
+PMS :: Pulse, motor, sensation. Before and after each splint.
+PND :: Paroxysmal nocturnal dyspnea.
+PO :: By mouth.
+PPE :: Personal protective equipment.
+prn :: As needed.
+Pt :: Patient.
+q :: Every. q4h is every 4 hours.
+qid :: Four times a day.
+R/O :: Rule out.
+ROM :: Range of motion.
+ROSC :: Return of spontaneous circulation.
+RR :: Respiratory rate.
+Rx :: Prescription or treatment.
+s with a line over it :: Without.
+SBAR [ES-bar] :: Situation, background, assessment, recommendation. A fixed order for a handoff.
+SL :: Sublingual, under the tongue.
+SMR :: Spinal motion restriction.
+SOB :: Shortness of breath.
+SpO2 :: Oxygen level by pulse oximeter.
+stat :: At once.
+Sx :: Symptoms.
+TBI :: Traumatic brain injury.
+TIA :: Transient ischemic attack.
+tid :: Three times a day.
+Tx :: Treatment.
+UTI :: Urinary tract infection.
+VF :: Ventricular fibrillation.
+VS :: Vital signs.
+VT :: Ventricular tachycardia.
+WNL :: Within normal limits.
+y/o :: Years old.

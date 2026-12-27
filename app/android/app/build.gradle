@@ -14,7 +14,7 @@ android {
         applicationId "io.github.planter50.scenesafe"
         minSdkVersion rootProject.ext.minSdkVersion
         versionCode ((findProperty("buildNumber") ?: "1") as int)
-        versionName "1.0.${findProperty("buildNumber") ?: "0"}"
+        versionName "1.1.${findProperty("buildNumber") ?: "0"}"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.

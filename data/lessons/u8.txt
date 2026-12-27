@@ -1,0 +1,489 @@
+# lifting | Lifting, moving and equipment
+> More EMTs are hurt by lifting than by anything else on the job. Learn it like a skill.
+## Before you lift
+Know three things: **the weight, your limits and the path.** Then use a plan and one leader who counts.
+[order] A two-person power lift
+Decide who leads and what the count is
+Set your feet shoulder width apart
+Lock your back in its normal curve
+Grip with palms up
+Lift on the count, with your legs
+Walk smoothly, and do not twist
+: The legs are strong and the back is not. If you must turn, move your feet.
+## Three speeds of moving
+| Move | When | Examples |
+| **Emergency** | Danger right now, or you cannot reach a dying patient | Clothes drag, blanket drag, arm drag |
+| **Urgent** | The patient has a life threat | Rapid extrication from a car |
+| **Non-urgent** | Everything is stable | Direct ground lift, draw sheet, slide board |
+In an emergency drag, always pull along the **long axis of the body**, so the spine stays in line.
+## Pick the device
+[widget:carry]
+[cards]
+Wheeled stretcher :: The standard. Keep it low, and never leave the patient alone on it. **Two people** hold it whenever it moves.
+Stair chair :: Stairs, when the patient can sit up. Not for a patient who is unresponsive or may have a spine injury.
+Scoop stretcher :: Splits in two and closes under the patient. Good for a hip fracture, because there is little rolling.
+Long backboard :: Best for getting someone **out**. Not for a long ride: it causes pain and pressure sores.
+Vest device (KED) :: A stable, seated patient with a possible spine injury.
+Basket stretcher (Stokes) :: Rough ground, water and rope rescue.
+Portable or flexible stretcher :: Narrow halls and small rooms.
+## Stairs and heavy patients
+Going **down**, the feet go first. Going **up**, the head goes first. Either way the head stays higher, and the stronger lifter takes the head end, where most of the weight is.
+A **bariatric** patient needs more hands and a stretcher rated for the weight. Ask for help early, and protect the patient's dignity.
+!! A tip-over is a serious event. Uneven ground, a raised stretcher and a patient who reaches out all cause it. Lower the stretcher before you cross rough ground.
+~ A fireman's carry is fine under fire. In civilian EMS it is a last resort, because it risks your back and the patient's spine.
+?q A patient with a possible hip fracture is lying on a kitchen floor. Which device moves her with the least pain?
+= A scoop stretcher
+* A stair chair
+* A vest device
+* A clothes drag
+: The scoop comes in from both sides, so she is hardly rolled.
+
+# docs | Documentation and handoffs
+> If you did not write it down, it is hard to prove that it happened.
+## What the report is for
+The **patient care report (PCR)** tells the next clinician what happened. It is also a legal record, a billing record and data that improves EMS.
+Every report has two parts: the **minimum data** (times, vitals, codes) and the **narrative**, your story of the call.
+## Write what you saw
+[widget:pcrfix]
+[cards]
+Objective :: What you can see, hear, feel or measure. "BP 88/50. Skin pale and cool."
+Subjective :: What someone tells you. Put it in quotation marks. "I feel like I'm dying."
+Pertinent negative :: Something important that is **not** there. "Denies chest pain or trouble breathing."
+SOAP :: Subjective, objective, assessment, plan. One common way to order a narrative.
+CHART :: Chief complaint, history, assessment, treatment, transport. Another common way.
+## Fixing mistakes
+On paper, draw **one line** through the error, write the right words beside it, and add your initials and the date. In an electronic report, add a dated correction. Never erase, cover up or change what happened.
+!! **Falsification** is writing something that is not true, such as vital signs that you never took. It harms patients, and it can end your career.
+If you forgot something, say so. "Blood pressure not taken because of the short transport" is honest.
+## Refusals
+[widget:refusal]
+A refusal is the call most likely to end in court. Write down the patient's **capacity**, what you found, what you warned them about, in their own words what they understood, and that they can call back.
+## The handoff
+[order] Give a handoff that gets heard
+Say who the patient is and the main problem
+Give the most important finding first
+Tell the short story and past history
+Give the vital signs and how they changed
+Say what you did and whether it helped
+Ask for questions
+: Thirty to sixty seconds. Then get a name, because care passes to a person and not to a room.
+[widget:handoff]
+~ This is your MIST report with a history added. Lead with what will kill the patient.
+?q You wrote the wrong heart rate on a paper report. What do you do?
+= Draw one line through it, write the right number and add your initials
+* Cover it with correction fluid
+* Throw the report away and say nothing
+* Leave it, because the number is close
+: The old entry must stay readable. Hiding an error looks worse than the error.
+
+# terms | Medical language
+> Learn about 60 word parts, and you can decode thousands of words.
+## How a word is built
+**Prefix** (where, when, how much) + **root** (the body part) + **suffix** (what is wrong or what is done).
+[widget:wordbuild]
+Read it from the **end**: *hemat-ur-ia* is a condition (-ia) of the urine (ur) with blood (hemat).
+## Prefixes to know
+| Prefix | Means | Example |
+| **brady-, tachy-** | slow, fast | tachypnea: fast breathing |
+| **hypo-, hyper-** | too low, too high | hypothermia: low body temperature |
+| **a-, an-** | without | apnea: no breathing |
+| **dys-** | bad, difficult, painful | dysphagia: trouble swallowing |
+| **sub-, supra-** | under, above | sublingual: under the tongue |
+| **inter-, intra-** | between, inside | intercostal: between the ribs |
+| **peri-, epi-** | around, on top of | pericardium: the sac around the heart |
+| **hemi-, quadri-** | half, four | hemiplegia: one side paralyzed |
+| **poly-, oligo-** | many or much, few or little | polyuria: a lot of urine |
+| **post-, pre-** | after, before | postictal: after a seizure |
+## Roots for the body
+[sort] Which organ?
+Heart or vessels: cardi | angi | phleb
+Lungs or breathing: pneum | bronch | pulmon
+Belly: gastr | hepat | enter
+Nerves or head: cerebr | neur | crani
+: angi is any vessel, phleb is a vein, hepat is the liver and enter is the intestine.
+## Suffixes that name the problem
+| Suffix | Means | Example |
+| **-itis** | inflammation | meningitis |
+| **-emia** | in the blood | hypoglycemia |
+| **-uria** | in the urine | hematuria |
+| **-algia, -dynia** | pain | neuralgia |
+| **-pnea** | breathing | orthopnea |
+| **-rrhage, -rrhea** | bursting out, flowing out | hemorrhage, diarrhea |
+| **-ectomy, -ostomy** | cut out, make an opening | appendectomy, colostomy |
+| **-megaly** | large | cardiomegaly |
+| **-penia** | too few | thrombocytopenia: few platelets |
+| **-plasty, -scopy** | repair, look inside | angioplasty, bronchoscopy |
+## Words that sound alike
+[cards]
+hypo or hyper :: **Hypo** is low, like a hypodermic needle that goes **under** the skin. **Hyper** is high.
+-ectomy or -ostomy :: Ec**tom**y takes it out. An **o**stomy leaves an **o**pening.
+ilium or ileum :: Il**i**um is the h**i**p bone. Il**e**um is part of the int**e**stine.
+dysphagia or dysphasia :: Pha**g**ia is swallowing (think **g**ulp). Pha**s**ia is **s**peech.
+abduction or adduction :: **Ab**duct takes away from the midline. **Add**uct brings back to it.
+## Body directions and positions
+All of these assume the **anatomical position**: standing, facing you, palms forward. Right and left are always the **patient's** right and left.
+[cards]
+Anterior and posterior :: Front and back. Ventral and dorsal mean nearly the same.
+Superior and inferior :: Toward the head and toward the feet.
+Medial and lateral :: Toward the midline and away from the midline.
+Proximal and distal :: Closer to the trunk and farther from the trunk. The elbow is proximal to the wrist.
+Supine and prone :: On the back and face down.
+Fowler position :: Sitting up at 45 to 60 degrees. Often best for trouble breathing.
+Recovery position :: On the side, so the airway drains. For unresponsive patients who are breathing well with no spinal injury suspected.
+[widget:directions]
+[widget:positions]
+~ Acronyms and grid coordinates are a language too, and you learned those. This one follows stricter rules, and it is the same in every hospital.
+?q A chart says that the patient has oliguria. What does this mean?
+= The patient makes very little urine
+* The patient has blood in the urine
+* The patient has pain when passing urine
+* The patient has sugar in the urine
+: Oligo- is little, and -uria is urine. It can be a sign of shock or kidney failure.
+
+# patho | Why patients crash
+> Every emergency is a failure of oxygen, blood flow or both. See which one, and the treatment follows.
+## Cells need two things
+Cells burn **sugar with oxygen** to make energy. That is **aerobic** metabolism. Without oxygen they switch to **anaerobic** metabolism, which makes little energy and a lot of **acid**.
+Acid builds up, the breathing speeds up to blow it off, and then the organs begin to fail. The brain is hurt within **4 to 6 minutes** without oxygen.
+## The heart, the pipes and the fluid
+[widget:perfusion]
+Blood pressure depends on three parts: the **pump** (heart), the **pipes** (vessels) and the **fluid** (blood).
+**Cardiac output = heart rate x stroke volume.** Blood pressure is cardiac output x resistance of the vessels.
+[cards]
+Preload :: How full the heart is before it squeezes. Low after blood loss.
+Afterload :: The pressure that the heart must push against. High with high blood pressure.
+Contractility :: How hard the heart squeezes. Low after a big heart attack.
+Stroke volume :: Blood pushed out with one beat, about 70 mL in an adult.
+## Breathing and blood must meet
+[sort] Is it a ventilation problem or a perfusion problem?
+Ventilation: Asthma | Pneumonia | Blocked airway
+Perfusion: Pulmonary embolism | Massive bleeding | Cardiac arrest
+: Air must reach the alveoli, and blood must flow past them. This match is called the **V/Q ratio**.
+**Dead space** is air that never reaches the alveoli, about 150 mL of each 500 mL breath. That is why fast, shallow breaths of 200 mL hardly help at all.
+[widget:minutevol]
+## The body fights back
+When the pressure falls, the brain sends **adrenaline**. The heart speeds up, the skin vessels close, and the sweat glands turn on. So the first signs of shock are a **fast pulse and pale, cool, sweaty skin**. The blood pressure is the **last** thing to fall.
+!! Beta blockers, a pacemaker or old age can hide the fast pulse. Children hide shock well, and then crash.
+~ In CLS you watch for confusion and a weak radial pulse. Now you know why: the brain and the hand are losing their blood supply.
+?q A man breathes 40 times a minute, but each breath is very shallow. His color is getting worse. Why?
+= Most of each breath only fills the dead space
+* Fast breathing always brings in too much oxygen
+* His blood pressure is too high for the lungs
+* His diaphragm is working too well
+: Little air reaches the alveoli. Assist him with a BVM.
+
+# vitals | Vital signs and monitors
+> A monitor helps you see. It does not replace looking at the patient.
+## The set
+**Pulse, breathing, skin, pupils, blood pressure, SpO2** and mental status. The first set is the **baseline**. The trend matters more than any one number.
+Repeat them every **5 minutes** in an unstable patient, and every **15 minutes** in a stable one.
+[widget:vitalage]
+## Pulse and breathing
+Count for 30 seconds and double it. If the rhythm is uneven, count for a **full minute**. Note the **rate, rhythm and quality**.
+Count breathing without telling the patient, because people change it when they know.
+## Blood pressure
+[cards]
+Systolic :: The top number. The pressure when the heart squeezes.
+Diastolic :: The bottom number. The pressure when the heart rests.
+Pulse pressure :: Top minus bottom. **Narrow** in tamponade, tension pneumothorax and early blood loss. **Wide** with rising skull pressure.
+By auscultation :: With a stethoscope. Gives both numbers.
+By palpation :: By feeling the radial pulse come back. Gives only the top number, such as 110/P.
+Wrong cuff size :: **Too small reads too high. Too big reads too low.** The cuff should cover about two thirds of the upper arm.
+Do not take it on an arm with a dialysis fistula, an injury, or the side of a mastectomy.
+## Skin and pupils
+[widget:skin]
+[widget:pupils]
+## Pulse oximetry
+SpO2 shows how much of the hemoglobin is carrying something. Aim for **94% or more**, or **88 to 92%** in many patients with COPD.
+[widget:spo2]
+It can be wrong with cold hands, shock, nail polish or movement. In **carbon monoxide** poisoning it can read 100% while the patient is starving for oxygen. It may also read too high in people with darker skin, so trust the signs.
+## Carbon dioxide
+**Capnography** shows the carbon dioxide in each breath. Normal is **35 to 45 mmHg**.
+[widget:capno]
+~ In the field you learned to check breathing and pulse by hand. Keep that habit. Batteries die, and cold fingers fool a sensor.
+?q You use a cuff that is too small for a large man's arm. What will happen?
+= The reading will be too high
+* The reading will be too low
+* The reading will be exact
+* You will hear no sounds at all
+: A small cuff needs more pressure to close the artery.
+
+# sounds | Lung sounds and ECG rhythms
+> Two skills that make sense only when you hear them and see them. So here they are.
+## Listen
+Place the stethoscope on **bare skin**. Compare **left and right** at the same level, and listen to a full breath in and out.
+[widget:lungsounds]
+| Sound | Where it comes from | Think of |
+| **Wheeze** | Narrow small airways | Asthma, COPD, anaphylaxis |
+| **Crackles** (rales) | Fluid in the alveoli | Heart failure, pneumonia, drowning |
+| **Rhonchi** | Mucus in large airways | Bronchitis, COPD, pneumonia |
+| **Stridor** | Narrow **upper** airway, heard on breathing in | Croup, choking, swelling, burns |
+| **Nothing on one side** | Air or blood around the lung | Pneumothorax, hemothorax |
+!! A severe asthma attack that **goes quiet** is not getting better. Hardly any air is moving. Ventilate.
+## Look at the rhythm
+EMTs in most systems place ECG leads and send the tracing. Reading it is an ALS skill, but you should know the rhythms that kill.
+[widget:strips]
+The AED decides for you. It shocks **ventricular fibrillation** and **ventricular tachycardia without a pulse**. It does not shock asystole or PEA, because a shock cannot help them.
+## The parts of a beat
+[cards]
+P wave :: The atria are told to squeeze.
+QRS complex :: The ventricles are told to squeeze.
+T wave :: The ventricles recharge.
+SA node :: The normal pacemaker, in the right atrium. 60 to 100 a minute.
+AV node :: The gate between atria and ventricles. Backup rate 40 to 60.
+Purkinje fibers :: The wiring of the ventricles. Backup rate 20 to 40.
+## Where the leads go
+| Lead | Place |
+| **White** | Right arm |
+| **Black** | Left arm |
+| **Green** | Right leg |
+| **Red** | Left leg |
+A common hook is "white on right, smoke over fire": black above red on the left side.
+~ In a noisy vehicle you may hear nothing. Watch the chest rise, feel it with your hands, and use the capnograph if you have one.
+?q You hear crackles at the bottom of both lungs in a woman who cannot lie flat. What do you suspect?
+= Heart failure with fluid in the lungs
+* A collapsed lung on one side
+* Something stuck in the throat
+* A simple cold in the nose
+: Crackles on both sides are fluid. Sit her up, and think of CPAP.
+
+# infect | Infectious disease
+> You will meet infections every day. Know how they travel, and they will not travel with you.
+## How germs travel
+[widget:isolation]
+| Precaution | Used for | You wear |
+| **Standard** | Everyone | Gloves, plus more if fluids may splash |
+| **Contact** | MRSA, *C. difficile*, scabies | Gown and gloves |
+| **Droplet** | Influenza, meningitis, whooping cough | Surgical mask and eye protection |
+| **Airborne** | Tuberculosis, measles, chickenpox | N95 or better |
+In the ambulance, open the vents and run the exhaust fan in the back. Put a surgical mask on the patient if they can breathe well with it.
+## Illnesses to recognize
+[cards]
+Tuberculosis :: Cough over 3 weeks, night sweats, weight loss, bloody sputum. **N95.**
+Meningitis :: Fever, headache, **stiff neck**, light hurts the eyes, sometimes a purple rash that does not fade. Mask early.
+Influenza and COVID-19 :: Fever, cough, body aches. Worst in the very old, the very young and people with lung or heart disease.
+Measles :: Fever, cough, red eyes, then a rash that begins on the face. One of the most contagious diseases known.
+Hepatitis B and C :: Tired, yellow skin and eyes, dark urine. Spread by blood. There is a vaccine for **B**, and none for C.
+HIV :: Attacks the immune system. The risk from a needlestick is small, and medicine soon after exposure lowers it further.
+MRSA :: A hard-to-treat skin infection that looks like a boil. Contact precautions.
+*C. difficile* :: Severe diarrhea after antibiotics. Soap and water, not gel.
+Whooping cough :: Long fits of coughing, then a "whoop." Dangerous for infants.
+## Sepsis: infection that causes organ failure
+[widget:sepsis]
+Look for **an infection plus signs of poor perfusion**: fast breathing, fast pulse, confusion, low blood pressure, high **or low** temperature. The skin may be warm and red at first.
+Give oxygen if needed, keep the patient warm, call ALS and **tell the hospital "possible sepsis."** Early antibiotics save lives.
+## If you are exposed
+[order] After a needlestick
+Move the needle to a sharps container
+Wash the wound with soap and water
+Tell your infection control officer or supervisor
+Get medical care right away
+Write an exposure report
+: Speed matters. Medicine against HIV and hepatitis B works best within hours.
+~ Field sanitation is the same fight: clean hands, clean water, distance. Disease has beaten more armies than bullets have.
+?q A nursing home patient is confused, warm and flushed. Pulse 122, breathing 28, BP 86/50, with a bladder infection. What is it most likely?
+= Septic shock
+* An allergic reaction
+* A heart attack
+* Dehydration only
+: An infection, and signs of poor perfusion. Warm skin does not rule out shock.
+
+# gyn | Gynecologic emergencies
+> Few exam questions, but patients who need both skill and kindness.
+## Anatomy in one minute
+**Ovaries** release eggs. The **fallopian tubes** carry them. The **uterus** holds the pregnancy. The **cervix** is its neck, and the **vagina** is the birth canal.
+## One question first
+**Any woman of childbearing age with belly pain or bleeding is pregnant until proven otherwise.** Ask when her last period was, and whether it was normal.
+[widget:gynpain]
+[cards]
+Ectopic pregnancy :: The egg grows outside the uterus, usually in a tube. Pain on one side, 5 to 10 weeks after the last period, little bleeding, and then **shock**. A true emergency.
+Pelvic inflammatory disease (PID) :: Infection of the uterus and tubes. Lower belly pain, fever, discharge. She may walk bent over, in small steps.
+Ruptured ovarian cyst :: Sudden, sharp pain on one side, often during activity.
+Ovarian torsion :: The ovary twists. Sudden severe pain with vomiting. It needs surgery fast.
+Endometriosis :: Tissue like the lining of the uterus grows elsewhere. Pain around the period.
+## Vaginal bleeding
+Ask how many pads in an hour. **More than one pad an hour is heavy.** Place pads on the outside, **never inside**. Keep used pads for the hospital. Watch for shock, give oxygen, keep her warm and go.
+## Sexual assault
+[sort] What helps, and what harms?
+Do: Treat life threats first | Offer a clinician of the gender she prefers | Ask before each touch
+Do not: Let her shower or change clothes | Ask for details that you do not need | Clean wounds that are not dangerous
+: Evidence matters, and so does control. Bag clothing in **paper**, each piece on its own. Follow your state's reporting law.
+Men and boys are assaulted too, and get the same care.
+!! Never judge, and never promise what you cannot keep. Say, "I am sorry that this happened. You are safe with us."
+~ Bleeding you cannot see is still bleeding. Treat belly pain with a fast pulse as you would a wound that you cannot reach.
+?q A 24-year-old has sudden pain on the right side of the belly. Her last period was 7 weeks ago. She is pale, with a pulse of 128. What do you suspect first?
+= A ruptured ectopic pregnancy
+* Appendicitis with a mild fever
+* A kidney stone
+* Normal period pain
+: A missed period, pain on one side and shock. Oxygen, warmth, and a fast ride to surgery.
+
+# faceneck | Face, eye and neck injuries
+> The face bleeds a lot and looks terrible. The airway behind it is what kills.
+## The danger is the airway
+Blood, teeth, vomit and swelling can block it. **Suction**, let the patient lean forward if there is no spine concern, or tilt the board to the side.
+[cards]
+Broken jaw :: Teeth do not line up, the mouth will not close, drooling.
+Midface fracture (Le Fort) :: The face moves when you hold the upper teeth. **No nasal airway.**
+Blowout fracture of the eye socket :: Double vision, and the eye cannot look up.
+Basilar skull fracture :: Black eyes (raccoon eyes), bruise behind the ear (Battle's sign), clear fluid from nose or ear.
+Knocked-out tooth :: Hold it by the **crown**, not the root. Do not scrub it. Put it in **milk** or a tooth saver.
+## Eyes
+[widget:eyecare]
+Cover **both** eyes in most serious injuries, because they move together. Tell the patient before you do it, and stay in touch by voice.
+!! Never press on an injured eyeball, and never remove an object stuck in it.
+**Chemicals:** flush with water for at least **20 minutes**, from the nose side outward, so nothing runs into the other eye. Hold the lids open.
+## Nose and ears
+**Nosebleed:** sit up, lean **forward**, pinch the soft part for 10 to 15 minutes. Do not pack a nose or ear that leaks clear fluid. Cover it loosely.
+## The neck
+[order] An open wound of the neck
+Cover it at once with a gloved hand
+Apply an occlusive dressing
+Press on the bleeding beside the windpipe, on one side only
+Do not wrap anything around the neck
+Give oxygen and transport
+: A large neck vein can suck in air. That bubble (**air embolism**) can stop the heart. Never press on both carotids.
+A crushed windpipe gives a **hoarse voice, stridor and air under the skin** that crackles. Go fast, and call ALS.
+~ You packed neck wounds in CLS. The same applies here, plus an occlusive cover for the air risk.
+?q A worker has lye powder in one eye and is screaming. What do you do first?
+= Brush off dry powder around the eye, then flush for at least 20 minutes
+* Patch both eyes and leave at once
+* Rinse it with vinegar to balance the lye
+* Rub the eye gently to bring out the powder
+: Water, a lot of it, and at once. Never try to neutralize a chemical in the eye.
+
+# multi | Multisystem trauma
+> Several bad injuries at once. The answer is order and speed, not more bandages.
+## The mindset
+The patient needs a **surgeon**. Fix what kills, keep the patient warm, and go. Do the rest on the road.
+[widget:platinum]
+**Golden hour** means early surgery saves lives. **Platinum 10 minutes** is the most that you should spend on scene with a critical patient, unless they are trapped.
+## What to do on scene, and what can wait
+[sort] On scene or on the road?
+On scene: Tourniquet | Open the airway | Seal a sucking chest wound
+On the road: Splint a forearm | Full head-to-toe exam | Bandage small cuts
+: The stretcher or board itself splints the whole body for the ride.
+## The deadly triangle
+[widget:diamond]
+Cold blood does not clot. Bleeding makes acid. Acid makes clotting worse. Each one feeds the next, so **keep them warm**: dry them, cover them, heat the ambulance.
+## Special patients
+| Patient | What is different |
+| **Pregnant** | Can lose 30 to 35% of her blood before the pressure falls. After 20 weeks, tilt her to the **left**. The best care for the baby is good care for the mother |
+| **Child** | Large head, soft ribs. Bad lung injury with no broken rib. Slow pulse means low oxygen |
+| **Older adult** | A fall from standing can kill. Blood thinners and beta blockers. A pressure of 110 may already be shock |
+| **Burned and injured** | Shock in the first hour is from **bleeding**, not from the burn. Look for it |
+[widget:fieldtri]
+## Reading the scene for injuries
+[cards]
+Unrestrained driver, bent wheel :: Chest: flail chest, heart and aorta.
+Knees into the dashboard :: Kneecap, femur, and hip pushed backward.
+Side impact :: Neck, ribs, spleen or liver, pelvis.
+Fall on the feet :: Heels, then knees, hips and **lower spine**.
+Adult hit by a car :: Lower leg, then hip, then head.
+~ MARCH and XABC have the same heart: massive bleeding, airway, breathing, circulation, and then keep them warm.
+?q A driver has a broken wrist, a deep cut on his arm that has stopped bleeding, and a rigid belly with a pulse of 130. What do you do?
+= Give oxygen, keep him warm and leave now, and splint on the way
+* Splint the wrist and dress the arm before you move him
+* Wait on scene for a helicopter that is 40 minutes away
+* Do a full exam on scene so that nothing is missed
+: The belly is what kills him, and only surgery helps.
+
+# newborn | The first minutes of life
+> Nine in ten newborns need only warmth and a little time. Be ready for the tenth.
+## Three questions
+At birth ask: **Is the baby full term? Is there good tone? Is the baby breathing or crying?** Three yes answers, and the baby goes to the mother's chest, skin to skin, with a dry blanket and a hat.
+## If any answer is no
+[widget:nrp]
+[order] The first minute
+Warm and dry the baby
+Position the head in a neutral, sniffing position
+Clear the airway only if it is blocked
+Rub the back or flick the soles
+Check breathing and heart rate
+Start ventilation if needed, by 60 seconds of life
+: The key word is **ventilate**. Newborns get into trouble from lack of air, and seldom from a sick heart.
+Feel the heart rate at the **base of the cord**, or listen with a stethoscope. Count for 6 seconds and multiply by 10.
+## Bag the baby well
+Use a **newborn mask** that covers mouth and nose but not the eyes. Give small puffs, just enough to see the chest rise, **30 to 60 a minute**. Start with room air for a full-term baby.
+If the chest does not rise: fix the mask seal, reposition the head, suction the mouth and then the nose, open the mouth, and give a little more pressure.
+## Compressions
+Heart rate **under 60** after 30 seconds of ventilation that moves the chest: **3 compressions to 1 breath**, about 90 compressions and 30 breaths a minute. Use **two thumbs** with your hands around the chest. Now use 100% oxygen.
+! Suction only when needed, and the **mouth before the nose**. A baby who gasps when you suction the nose would breathe in what is in the mouth.
+## Keep the baby warm
+[cards]
+Preterm baby :: Born before 37 weeks. Little fat and weak lungs. Under 32 weeks, a food-grade plastic bag up to the neck keeps heat in, if your protocol says so.
+Heat loss :: The wet head loses the most. Dry it and put on a hat.
+Meconium :: Green or brown fluid. Suction only if it blocks breathing. Ventilate if the baby is limp.
+Normal blue hands and feet :: Acrocyanosis. Fine in the first day. A blue tongue or chest is not.
+Cord clamping :: Wait at least 60 seconds if the baby is doing well.
+~ Cold kills the smallest patients first. Everything you know about hypothermia counts double here.
+?q One minute after birth a baby is limp and not breathing, with a heart rate of 70. You have dried and stimulated him. What now?
+= Ventilate with a newborn BVM and room air
+* Start chest compressions at once
+* Blow oxygen across his face
+* Give the score and wait for minute five
+: Under 100 or not breathing means ventilate. Compressions come only if the rate stays under 60.
+
+# special | Patients with special needs
+> The caregiver knows this patient best. Ask, and then listen.
+## Start with normal
+Ask, **"What is normal for you, and what is different today?"** Someone who never speaks is not "unresponsive." Speak to the patient first, and then to the caregiver.
+## Ways to communicate
+[widget:needs]
+[cards]
+Autism :: May avoid touch and eye contact. Lower the noise and light, explain each step, use few words, and let a caregiver help.
+Down syndrome :: Large tongue and small airway. The neck can be unstable, and heart defects are common.
+Cerebral palsy :: Stiff muscles, and often a **normal mind**. Pad the limbs in the position they are in. Do not force them straight.
+Spina bifida :: Often a shunt in the brain and a **latex allergy**. Use latex-free gear.
+Hearing loss :: Face the patient, write things down, use a sign language interpreter.
+Blindness :: Say who you are and what you will do. A guide dog rides along.
+## Devices at home
+[widget:devices]
+!! Do not remove or adjust what you do not know. Ask the caregiver, use the go-bag and the emergency card, and call medical control.
+**Tracheostomy trouble: DOPE.** Dislodged, Obstructed, Pneumothorax, Equipment. Suction for no longer than 10 seconds, and ventilate through the tube or through the opening in the neck. If you must use the mouth, cover the opening.
+## Hospice and poverty
+A **hospice** patient expects comfort. Ask for the DNR or POLST form, call the hospice nurse, and care for the family.
+A patient with no home gets the same care as anybody. The law (**EMTALA**) says that emergency departments must examine everyone, able to pay or not.
+~ Good soldiers learn to adapt equipment and plans to the person in front of them. This is that skill, with more patience.
+?q A child with a tracheostomy tube has trouble breathing, and you hear gurgling in the tube. What do you do first?
+= Suction the tube
+* Remove the tube and cover the hole
+* Give oxygen through the nose
+* Lay the child flat and wait
+: Mucus is the most common problem. If it does not clear, the caregiver can help you change the tube.
+
+# terror | Attacks and mass violence
+> You will probably never see one. On the day that you do, the first five minutes decide everything.
+## See it early
+[sort] Clue or coincidence?
+Clue: Five people with the same signs in one room | Dead birds and a strange cloud | A package leaking beside a crowd
+Coincidence: One person faints in the heat | One coworker has a cold
+: One sick person is a patient. Two is a coincidence. **Three or more with no clear cause is a warning.** Stay out, stay upwind, and call it in.
+**A second device** may be waiting for responders. Do not gather everybody and every vehicle in one spot.
+## Which agent?
+[widget:agents]
+| Agent | First signs | What you do |
+| **Nerve** | Pinpoint pupils, drooling, twitching, seizures | Antidote kits, decontaminate, ventilate |
+| **Blister** | Burning skin and eyes, blisters **hours later** | Decontaminate at once, treat as burns |
+| **Choking** | Cough, tight chest, fluid in the lungs | Fresh air, oxygen, rest |
+| **Cyanide** | Gasping, seizures, collapse in minutes | Fresh air, high-flow oxygen, ALS antidote |
+Decontamination comes **before** treatment and before the ambulance. Taking off the clothes removes most of what is on a person.
+## Radiation
+**Time, distance, shielding.** Less time, more distance, something heavy between you and it. A patient who was **irradiated** is not radioactive. A patient who is **contaminated** has dust on them, and needs decontamination. Do not delay lifesaving care for either.
+## Active shooter
+[widget:zones]
+[cards]
+Hot zone :: Direct threat. Police only.
+Warm zone :: Cleared, but not secure. Trained **rescue task forces** go in with police and stop bleeding.
+Cold zone :: Safe. Triage, treatment and transport happen here.
+THREAT :: Threat suppression, hemorrhage control, rapid extrication, assessment, transport.
+Run, hide, fight :: What civilians are taught. Expect people to run toward you with their hands up.
+## Blasts
+Primary: the pressure wave (ears, lungs, bowel). Secondary: flying pieces. Tertiary: the body is thrown. Quaternary: burns, crush, and everything else.
+~ You know the phases of tactical care. The names here differ, but hot, warm and cold match care under fire, tactical field care and evacuation care.
+?q You are first at an office where eight people are drooling, vomiting and twitching. What do you do first?
+= Stay back and upwind, report it, and call hazmat
+* Run in and carry out the sickest person
+* Set up treatment in the building's lobby
+* Give yourself an antidote kit and go in
+: The same signs in eight people means a poison is still in the air. You cannot help from the floor beside them.

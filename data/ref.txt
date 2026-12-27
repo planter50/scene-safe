@@ -1,3 +1,35 @@
+# start | New to EMS?
+> What an EMT does, how you become one, and how to use this site from zero.
+## What an EMT is
+An **emergency medical technician** answers 911 calls, finds and treats threats to life, and brings patients to the hospital safely. The job is about people as much as medicine: you will talk with worried families, carry patients down stairs and write a report for each call.
+| Level | What it adds |
+| **EMR** | First care with little equipment until an ambulance comes |
+| **EMT** | Basic life support: airway, oxygen, bleeding, splints, CPR and AED, a few medicines, childbirth |
+| **AEMT** | IV access and more medicines |
+| **Paramedic** | Heart monitor, advanced airways and many medicines |
+## From first class to first shift
+1. **Find a course.** It must be approved by your state. Most take 150 to 200 hours over a few months, with hospital or ambulance shifts.
+2. **Get a BLS CPR card.** Many courses include it.
+3. **Pass the course**, including the hands-on skills.
+4. **Pass the NREMT cognitive exam.** See [how the exam works](#/ref/exam).
+5. **Get your state license.** Passing the NREMT exam alone does not let you work.
+6. **Keep it up.** National certification lasts two years, and you renew it with continuing education or by taking the exam again.
+! The minimum age and the background check differ by state. Ask your state EMS office before you pay for a course.
+## How to use this site
+1. Start with [Lesson 1](#/learn/ems) and go in order. The first two units give you the words and the body, and everything later builds on them.
+2. Take the 10-question quiz at the end of each lesson.
+3. Tap any word with dots under it to see what it means. All of them are in the [glossary](#/glossary).
+4. Do your flashcards each day, even if it is only five minutes.
+5. Run a [call](#/calls) when a topic is done. It shows you how the pieces fit.
+6. Spend spare minutes in [the lab](#/drills).
+7. Two weeks before the exam, take a full [practice exam](#/exam) and work on what is tagged red.
+## If you know only first aid
+You already know more than you think: call for help, check that the scene is safe, stop bleeding, keep the patient warm. Three things will be new. You will **assess in a fixed order**, you will **give oxygen and medicines**, and you will **write down everything**.
+## Things to buy, and not to buy
+- Worth it: a watch with a second hand, a simple stethoscope, a penlight, a small notebook
+- Wait: trauma shears and a bag full of gear. Your service provides what you need
+- Skip: anything that promises real exam questions. It breaks the rules, and it is often wrong
+
 # exam | The NREMT exam
 > What the test looks like now, how it is scored, and how to walk in ready.
 ## What to expect
@@ -316,119 +348,111 @@ Hold for the time that the maker directs
 Dispose of it in a sharps container
 * Reassess the patient and record the time
 
-# glossary | Glossary
-> Terms and abbreviations that appear in class, in protocols and on the exam.
-[glossary]
-Aerobic metabolism :: Making energy with oxygen.
-Agonal breathing :: Occasional gasps in a dying patient. Not effective breathing.
-AMS :: Altered mental status.
-Anaerobic metabolism :: Making energy without oxygen, which produces acid.
-Angina :: Chest pain from too little oxygen reaching the heart.
-Aphasia :: Trouble speaking or understanding speech.
-Apnea :: No breathing.
-Ascites :: Fluid in the abdomen, often from liver disease.
-Aspiration :: Fluid or solids entering the lungs.
-Asystole :: No electrical activity in the heart. Flat line.
-Ataxia :: Poor coordination, stumbling.
-Atelectasis :: Collapsed alveoli.
-Bradycardia :: Heart rate under 60 in an adult.
-BSI :: Body substance isolation. Older term for standard precautions.
-BVM :: Bag-valve mask.
-Cardiac output :: Blood pumped per minute. Heart rate x stroke volume.
-Chief complaint :: The main reason the patient called, in their own words.
-CPAP :: Continuous positive airway pressure.
-Crepitus :: Grating of bones or crackling of air under the skin.
-Cricoid :: Ring of cartilage below the larynx.
-CSF :: Cerebrospinal fluid.
-CVA :: Cerebrovascular accident. A stroke.
-Cyanosis :: Blue skin or lips from low oxygen.
-Diaphoresis :: Heavy sweating.
-Diplopia :: Double vision.
-Distal :: Farther from the trunk.
-Dyspnea :: Difficulty breathing.
-Dysphagia :: Difficulty swallowing.
-Ecchymosis :: Bruising.
-Edema :: Swelling from fluid.
-Embolus :: A clot or other material that travels and blocks a vessel.
-Emesis :: Vomit.
-Epistaxis :: Nosebleed.
-ETA :: Estimated time of arrival.
-Eupnea :: Normal breathing.
-Exsanguination :: Fatal blood loss.
-Fontanelle :: Soft spot on an infant's skull.
-Gastric distention :: Air in the stomach, often from ventilating too hard or fast.
-GCS :: Glasgow Coma Scale, 3 to 15.
-Hematemesis :: Vomiting blood.
-Hematuria :: Blood in the urine.
-Hemoptysis :: Coughing up blood.
-Hemothorax :: Blood in the pleural space.
-Hypercapnia :: Too much carbon dioxide in the blood.
-Hyperglycemia :: High blood sugar.
-Hypoglycemia :: Low blood sugar.
-Hypoperfusion :: Shock.
-Hypotension :: Low blood pressure.
-Hypovolemia :: Low blood volume.
-Hypoxia :: Too little oxygen in the tissues.
-Hypoxemia :: Too little oxygen in the blood.
-Icterus :: Yellow skin or eyes. Jaundice.
-IM, IN, IO, IV, PO, SL :: Intramuscular, intranasal, intraosseous, intravenous, by mouth, sublingual.
-Infarction :: Tissue death from lost blood supply.
-Ischemia :: Reduced blood supply to tissue.
-JVD :: Jugular vein distention. Swollen neck veins.
-Kussmaul breathing :: Deep, fast breathing in ketoacidosis.
-KVO or TKO :: Keep vein open. A slow IV drip.
-Laceration :: A cut.
-Lividity :: Pooling of blood after death.
-LOC :: Level of consciousness, or loss of consciousness.
-Melena :: Black, tarry stool.
-Miosis :: Small pupils.
-MOI :: Mechanism of injury.
-Mydriasis :: Wide pupils.
-NOI :: Nature of illness.
-NRB :: Non-rebreather mask.
-Orthopnea :: Shortness of breath when lying flat.
-Orthostatic hypotension :: Drop in blood pressure on standing.
-Palpate :: Examine by touch.
-Paradoxical motion :: Chest segment moving opposite to the rest.
-Paresthesia :: Tingling or pins and needles.
-Patent :: Open, as in a patent airway.
-PCR :: Patient care report.
-PEA :: Pulseless electrical activity. Organized rhythm with no pulse.
-Perfusion :: Blood flow that delivers oxygen to tissue.
-PERRL :: Pupils equal, round, reactive to light.
-Petechiae :: Tiny red or purple dots under the skin.
-Pleuritic pain :: Sharp pain that worsens with breathing.
-PND :: Paroxysmal nocturnal dyspnea. Waking at night short of breath.
-Pneumothorax :: Air in the pleural space.
-Postictal :: The recovery period after a seizure.
-Priapism :: Persistent erection. A sign of spinal cord injury.
-Proximal :: Closer to the trunk.
-Pulse pressure :: Systolic minus diastolic.
-Pulsus paradoxus :: Systolic drop of more than 10 mmHg during inhalation.
-Purulent :: Containing pus.
-Rales :: Crackles.
-ROSC :: Return of spontaneous circulation.
-Sclera :: White of the eye.
-SMR :: Spinal motion restriction.
-Sputum :: Mucus from the lungs.
-STEMI :: ST-elevation myocardial infarction. A severe heart attack seen on ECG.
-Stridor :: High-pitched sound from upper airway narrowing.
-Stroke volume :: Blood pumped with each beat.
-Subcutaneous emphysema :: Air under the skin that crackles when touched.
-Syncope :: Fainting.
-Tachycardia :: Heart rate over 100 in an adult.
-Tachypnea :: Fast breathing.
-Thrombus :: A clot that stays where it formed.
-Tidal volume :: Air moved in one breath, about 500 mL in an adult.
-Tracheal deviation :: Trachea shifted to one side. Late sign of tension pneumothorax.
-Triage :: Sorting patients by priority.
-Turgor :: Skin elasticity. Poor in dehydration.
-Urticaria :: Hives.
-Varices :: Swollen veins, often in the esophagus.
-Vasoconstriction :: Vessels narrowing.
-Vasodilation :: Vessels widening.
-VF, VT :: Ventricular fibrillation, ventricular tachycardia.
-Xiphoid process :: The tip at the bottom of the breastbone.
+# parts | Word parts
+> Take a long word apart, and it explains itself. Learn a few each day.
+## Prefixes: the front
+| Part | Means | Example |
+| a-, an- | without | **a**pnea, no breathing |
+| ab- | away from | **ab**duction, moving a limb out |
+| ad- | toward | **ad**duction, moving a limb in |
+| ante- | before, in front | **ante**partum, before birth |
+| anti- | against | **anti**dote |
+| bi- | two | **bi**lateral, both sides |
+| brady- | slow | **brady**cardia |
+| contra- | against, opposite | **contra**indication |
+| dia- | through, complete | **dia**phoresis, heavy sweating |
+| dys- | difficult, painful | **dys**pnea |
+| endo- | inside | **endo**tracheal, inside the windpipe |
+| epi- | on, above | **epi**dermis, the outer skin |
+| hemi- | half | **hemi**plegia |
+| hyper- | too much, high | **hyper**tension |
+| hypo- | too little, low | **hypo**glycemia |
+| inter- | between | **inter**costal, between the ribs |
+| intra- | within | **intra**venous |
+| para- | beside, abnormal | **para**medic, **para**noia |
+| peri- | around | **peri**cardium |
+| poly- | many, much | **poly**uria |
+| post- | after | **post**ictal, after a seizure |
+| pre- | before | **pre**hospital |
+| quadri- | four | **quadri**plegia |
+| retro- | behind | **retro**peritoneal |
+| sub- | under | **sub**lingual |
+| supra- | above | **supra**ventricular |
+| tachy- | fast | **tachy**pnea |
+| trans- | across | **trans**dermal |
+| uni- | one | **uni**lateral |
+## Roots: the middle
+| Part | Means | Example |
+| arteri- | artery | **arteri**ole |
+| arthr- | joint | **arthr**itis |
+| bronch- | airway | **bronch**ospasm |
+| cardi- | heart | **cardi**ogenic |
+| cephal- | head | **cephal**ic |
+| cerebr- | brain | **cerebr**al |
+| cholecyst- | gallbladder | **cholecyst**itis |
+| cost- | rib | inter**cost**al |
+| crani- | skull | **crani**um |
+| cutane- | skin | sub**cutane**ous |
+| cyan- | blue | **cyan**osis |
+| cyst- | bladder, sac | **cyst**itis |
+| derm- | skin | **derm**atitis |
+| encephal- | brain | **encephal**itis |
+| enter- | intestine | gastro**enter**itis |
+| erythr- | red | **erythr**ocyte, a red blood cell |
+| gastr- | stomach | **gastr**itis |
+| gloss-, lingu- | tongue | sub**lingu**al |
+| gluc-, glyc- | sugar | hypo**glyc**emia |
+| gynec- | woman | **gynec**ology |
+| hem-, hemat- | blood | **hemat**uria |
+| hepat- | liver | **hepat**itis |
+| hyster- | uterus | **hyster**ectomy |
+| laryng- | voice box | **laryng**ospasm |
+| my- | muscle | **my**ocardium |
+| necr- | death | **necr**osis |
+| nephr-, ren- | kidney | **ren**al |
+| neur- | nerve | **neur**ogenic |
+| ocul-, ophthalm- | eye | **ophthalm**ologist |
+| oste- | bone | **oste**oporosis |
+| ot- | ear | **ot**itis |
+| phleb-, ven- | vein | **phleb**itis |
+| pneum-, pulmon- | lung, air | **pneum**othorax |
+| psych- | mind | **psych**osis |
+| rhin-, nas- | nose | **nas**al cannula |
+| thorac- | chest | **thorac**ic |
+| thromb- | clot | **thromb**us |
+| vas- | vessel | **vas**oconstriction |
+## Suffixes: the end
+| Part | Means | Example |
+| -algia | pain | my**algia** |
+| -centesis | puncture to drain | thora**centesis** |
+| -cyte | cell | leuko**cyte** |
+| -ectomy | removal | append**ectomy** |
+| -emia | in the blood | hypox**emia** |
+| -gram | a record | electrocardio**gram** |
+| -itis | inflammation | hepat**itis** |
+| -lysis | breaking down | hemo**lysis** |
+| -megaly | enlarged | cardio**megaly** |
+| -oma | mass, tumor | hemat**oma** |
+| -osis | condition | cyan**osis** |
+| -ostomy | an opening | trache**ostomy** |
+| -otomy | cutting into | thorac**otomy** |
+| -paresis | weakness | hemi**paresis** |
+| -pathy | disease | cardiomyo**pathy** |
+| -phasia | speech | a**phasia** |
+| -phagia | swallowing, eating | dys**phagia** |
+| -plegia | paralysis | para**plegia** |
+| -pnea | breathing | ortho**pnea** |
+| -rrhage | bursting out | hemo**rrhage** |
+| -rrhea | flow | diar**rhea** |
+| -scopy | looking with a scope | endo**scopy** |
+| -uria | urine | dys**uria** |
+## Words that look alike
+- **Dysphagia** is trouble **swallowing**. **Dysphasia** is trouble with **speech**. Think g for gulp, s for speech.
+- **Hypo**glycemia is **low**, and **hyper**glycemia is **high**. Hypo has an o, like low.
+- **Ileum** is the last part of the small intestine. **Ilium** is the hip bone.
+- **Perineal** is between the legs. **Peritoneal** is the lining of the belly.
+- **Palpation** is feeling with your hands. **Palpitation** is a patient who feels the heart beat.
+- **Ab**duction moves away, and **ad**duction moves toward. Think of being abducted.
 
 # bridge | From CLS and first aid to EMT
 > For soldiers, scouts and anyone with prior training: what carries over, what changes, and what to unlearn.
@@ -472,8 +496,9 @@ National Model EMS Clinical Guidelines :: https://nasemso.org/ :: NASEMSO publis
 Field triage guideline :: https://www.facs.org/quality-programs/trauma/systems/field-triage-guidelines/ :: The 2021 red and yellow criteria from the American College of Surgeons.
 Emergency Response Guidebook :: https://www.phmsa.dot.gov/training/hazmat/erg/emergency-response-guidebook-erg :: Free PDF and phone app.
 FEMA IS-100 and IS-700 :: https://training.fema.gov/is/ :: Free online ICS and NIMS courses. Many EMT programs and agencies require them.
+CDC, emergency needlestick information :: https://www.cdc.gov/niosh/healthcare/risk-factors/bloodborne-infectious-diseases.html :: What to do right after an exposure.
 OpenStax Anatomy and Physiology :: https://openstax.org/details/books/anatomy-and-physiology-2e :: A complete free college textbook.
 ## Worth paying for or borrowing
 Your EMT course will assign a textbook. Use the one that your program chooses, since its tests follow it. Libraries often carry the major EMT textbooks. Older editions do not include the 2025 CPR changes.
 ## Where this site gets its facts
-The lessons follow the NREMT EMT test plan (2025), the AHA guidelines for CPR and ECC (2025), the National EMS Scope of Practice Model (2019, with 2021 change notices) and the National Guideline for the Field Triage of Injured Patients (2021), together with standard EMT teaching. Practice questions were written for this site. They are not real NREMT questions, and the content has not been reviewed by a medical director. If something disagrees with your instructor, textbook or local protocol, **go with them** and please report it.
+The lessons follow the NREMT EMT test plan (2025), the AHA and AAP guidelines for CPR, emergency care and newborn resuscitation (2025), the National EMS Scope of Practice Model (2019, with 2021 change notices) and the National Guideline for the Field Triage of Injured Patients (2021), together with standard EMT teaching. Practice questions were written for this site. They are not real NREMT questions, and the content has not been reviewed by a medical director. If something disagrees with your instructor, textbook or local protocol, **go with them** and please report it.

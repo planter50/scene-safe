@@ -60,6 +60,7 @@ V, Verbal :: Responds when you speak.
 P, Pain :: Responds only to a painful stimulus, such as a trapezius pinch.
 U, Unresponsive :: No response to anything. Assume the airway is at risk.
 **Oriented x4** means the patient knows who they are, where they are, when it is and what happened. Person is usually the last to go.
+[widget:avpu]
 ## Airway
 A patient who can talk clearly has an open airway, for now. In an unresponsive patient, the tongue is the most common obstruction.
 - **No** spinal injury suspected: **head tilt-chin lift**.
@@ -124,6 +125,7 @@ Q, Quality :: What does it feel like? Let them use their own words.
 R, Region and radiation :: Where is it? Does it move?
 S, Severity :: 0 to 10.
 T, Time :: How long has it lasted? Constant or on and off?
+[widget:opqrst]
 ## The physical exam: DCAP-BTLS
 Look and feel for **D**eformities, **C**ontusions, **A**brasions, **P**unctures or penetrations, **B**urns, **T**enderness, **L**acerations, **S**welling.
 [order] Head-to-toe order for a trauma exam

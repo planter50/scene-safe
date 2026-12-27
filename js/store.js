@@ -1,6 +1,6 @@
 // All progress lives in this browser only. Nothing is sent anywhere.
 const KEY = 'scene-safe-v1';
-const blank = () => ({ v: 1, name: '', theme: 'auto', bridge: true, examDate: '', goal: 30, vibrate: true, reminder: '', sizeup: 0, lessons: {}, checks: {}, q: {}, topics: {}, dom: {}, cards: {}, days: {}, exams: [], calls: {}, drills: {}, lists: {}, flags: {}, session: null, exam: null });
+const blank = () => ({ v: 1, name: '', theme: 'auto', bridge: true, examDate: '', goal: 30, vibrate: true, reminder: '', sizeup: 0, lessons: {}, checks: {}, q: {}, topics: {}, dom: {}, cards: {}, days: {}, exams: [], calls: {}, drills: {}, lists: {}, flags: {}, terms: {}, gset: [], session: null, exam: null });
 let mem = null, canSave = true;
 
 export function load() {

@@ -8,14 +8,15 @@ No sign-up, no ads, no tracking. Progress is saved in your own browser, and the 
 
 ## What is inside
 
-- **35 lessons** in plain language, with diagrams you can click, sorting and ordering exercises, and checks as you read
-- **534 written questions** in all five NREMT item types (multiple choice, multiple response, build list, drag and drop, options table), plus **22 question generators** that create a new patient every time
+- **48 lessons** in plain language, with diagrams you can click, sorting and ordering exercises, and checks as you read
+- **641 written questions** in all five NREMT item types (multiple choice, multiple response, build list, drag and drop, options table), plus **56 question generators** that create new patients and numbers every time
 - **A triage board** that sorts topics into Immediate, Delayed and Minor from your results, and practice sets that follow it
 - **An adaptive practice exam** with the current NREMT domain mix, a timer and no going back
-- **15 simulated calls** where your choices matter
-- **Hands-on drills**: take a blood pressure by ear, find the CPR rate, count vitals, map burns, tag patients
+- **21 simulated calls** where your choices matter
+- **The lab**: hear lung sounds, name heart rhythms, read pupils, take a blood pressure by ear, find the CPR rate, work a night shift, and more than 50 small simulators and sorting games
+- **A glossary of 827 terms** with pronunciation, search, saved terms, flashcards and quizzes. Hard words in lessons have dots under them, and a tap shows what they mean
 - **310 flashcards** with spaced review
-- **Reference**: medication cards, vital signs, skill checklists, memory aids, a glossary and links to official sources
+- **Reference**: medication cards, vital signs, skill checklists, memory aids, word parts and links to official sources
 - **A study plan** built back from your exam date
 
 ## Read this first
@@ -63,3 +64,7 @@ The `app/` folder wraps the same website files in a native Android app with [Cap
 Every change to `main` builds a test APK, checks it on Android emulators and updates the [android-test release](https://github.com/planter50/scene-safe/releases/tag/android-test). The test key in this repo is public and is for test builds only. A store release needs its own private key.
 
 Fonts: Overpass and Atkinson Hyperlegible, SIL Open Font License (see `fonts/LICENSES.txt`).
+
+## Glossary format
+
+`data/glossary.txt` has one term per line under a `## Category` heading: `Term [how to say it] :: meaning`. Terms with a pronunciation, and abbreviations in capitals, can be tapped in lessons.

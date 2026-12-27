@@ -97,6 +97,7 @@ Implied consent :: An unresponsive or incapacitated patient is assumed to want l
 Minor consent :: A parent or guardian consents. If none can be reached and it is an emergency, implied consent applies.
 Emancipated minor :: Someone under 18 treated legally as an adult, for example through marriage, military service or a court order. Rules vary by state.
 Involuntary consent :: Treatment authorized by law, such as a mental health hold or a person in custody, usually with police or a court involved.
+[widget:consent]
 ## Decision-making capacity
 An adult with capacity can refuse care, even care that would save their life. To have capacity they must be able to understand the information, appreciate the consequences, and communicate a choice. Alcohol, drugs, head injury, low blood sugar, low oxygen or a psychiatric crisis can take capacity away.
 For a refusal:
@@ -141,8 +142,8 @@ Subjective: "I feel dizzy" | Pain rated 7 out of 10 | Nausea reported by the pat
 Objective: Blood pressure 98/60 | Deformed left forearm | Vomit on the shirt
 : If the patient has to tell you, it is subjective. If you can see, hear, feel or measure it, it is objective.
 
-# comms | Communication and medical terms
-> Talking with patients, giving a clear report, and decoding the vocabulary.
+# comms | Communication and radio
+> Talking with patients and giving a clear report.
 ## Talking with patients
 - Introduce yourself, ask for their name, and use it.
 - Get to eye level. Standing over someone feels threatening.
@@ -165,36 +166,13 @@ Treatment given and the patient's response
 At the hospital, give a verbal **transfer of care** report to someone of equal or higher training. Do not leave until it is done.
 **SBAR** is another handoff format: Situation, Background, Assessment, Recommendation.
 ~ A 9-line MEDEVAC request gets the aircraft to the patient. The civilian radio report is closer to your **MIST** report: mechanism, injuries, signs, treatment. Same habit, new order.
-## Medical terms in pieces
-Most terms are a prefix, a root and a suffix. Learn the pieces and you can decode words you have never seen.
-| Piece | Meaning | Example |
-| brady- / tachy- | slow / fast | bradycardia, tachypnea |
-| hypo- / hyper- | low / high | hypoglycemia, hypertension |
-| a-, an- | without | apnea (no breathing) |
-| dys- | difficult, painful | dyspnea (hard to breathe) |
-| hemi- / para- | half / beside, or both legs in paraplegia | hemiparesis |
-| cardi- / pneum- / nephr- / hepat- | heart / lung, air / kidney / liver | pneumothorax |
-| -itis | inflammation | appendicitis |
-| -emia | blood condition | hypoxemia |
-| -algia | pain | myalgia |
-| -plegia / -paresis | paralysis / weakness | hemiplegia |
-| -uria | urine | hematuria (blood in urine) |
-## Direction words
-All of these assume the **anatomical position**: standing, facing you, palms forward. Right and left are always the **patient's** right and left.
-[cards]
-Anterior and posterior :: Front and back. Ventral and dorsal mean nearly the same.
-Superior and inferior :: Toward the head and toward the feet.
-Medial and lateral :: Toward the midline and away from the midline.
-Proximal and distal :: Closer to the trunk and farther from the trunk. The elbow is proximal to the wrist.
-Supine and prone :: On the back and face down.
-Fowler position :: Sitting up at 45 to 60 degrees. Often best for trouble breathing.
-Recovery position :: On the side, so the airway drains. For unresponsive patients who are breathing well with no spinal injury suspected.
-?q A wound is on the forearm, closer to the elbow than to the wrist. How do you describe it?
-= Proximal forearm
-* Distal forearm
-* Medial forearm
-* Superior wrist
-: Proximal means closer to the trunk. On the forearm, the end near the elbow is proximal.
+~ On the radio you already know how to be brief. The new part is the hospital's order: who, what, story, numbers, treatment.
+?q Medical control tells you to give a second dose of nitroglycerin. What do you say?
+= Repeat the order back, word for word
+* "Copy," and give the dose
+* Nothing, to keep the channel free
+* "Please send it in writing"
+: Repeating it back catches a wrong drug or dose before it reaches the patient. This is closed-loop communication.
 
 # anatomy | How the body works
 > The anatomy and physiology you need to understand why treatments work.

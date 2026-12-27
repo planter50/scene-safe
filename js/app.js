@@ -7,7 +7,7 @@ import { isApp, startApp } from './native.js';
 const main = document.getElementById('main');
 document.documentElement.dataset.theme = S.theme;
 startApp();
-const ROUTES = { '': V.home, learn: (q, a) => a ? V.lessonView(a) : V.learn(), practice: V.practice, quiz: V.quiz, cards: V.cards, calls: (q, a) => a ? V.call(a) : V.calls(), drills: (q, a) => V.drills(a), exam: V.exam, ref: (q, a) => V.ref(a), search: V.search, plan: V.plan, progress: V.progress, more: V.more };
+const ROUTES = { '': V.home, learn: (q, a) => a ? V.lessonView(a) : V.learn(), practice: V.practice, quiz: V.quiz, cards: V.cards, calls: (q, a) => a ? V.call(a) : V.calls(), drills: (q, a) => V.drills(a), exam: V.exam, ref: (q, a) => V.ref(a), search: V.search, glossary: V.glossary, plan: V.plan, progress: V.progress, more: V.more };
 let cur = null, first = true;
 function route() {
   const [path, qs] = location.hash.replace(/^#\/?/, '').split('?'), [r, a] = path.split('/');
@@ -15,7 +15,7 @@ function route() {
   cur = f(new URLSearchParams(qs || ''), a); main.replaceChildren(cur);
   const t = cur.querySelector('h1'); document.title = (t && r ? t.textContent + ' | ' : '') + 'Scene Safe';
   const tab = { quiz: 'practice', '': 'home' }[r] || r;
-  document.querySelectorAll('[data-nav]').forEach(x => { const on = x.dataset.nav === tab || (x.dataset.nav === 'more' && ['cards', 'calls', 'drills', 'ref', 'plan', 'progress', 'search'].includes(tab)); on ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'); });
+  document.querySelectorAll('[data-nav]').forEach(x => { const on = x.dataset.nav === tab || (x.dataset.nav === 'more' && ['cards', 'calls', 'drills', 'ref', 'plan', 'progress', 'search', 'glossary'].includes(tab)); on ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'); });
   scrollTo(0, 0); if (!first) t?.focus({ preventScroll: true }); first = false;
 }
 addEventListener('keydown', e => { if (/INPUT|SELECT|TEXTAREA/.test(e.target.tagName) && e.target.type !== 'radio') return; cur?._key?.(e); });

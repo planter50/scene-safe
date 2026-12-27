@@ -4,7 +4,8 @@ export const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': 
 
 export const inline = s => esc(s)
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-  .replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s).,;:]|$)/g, '$1<em>$2</em>');
+  .replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s).,;:]|$)/g, '$1<em>$2</em>')
+  .replace(/\[([^\]]+)\]\((#\/[\w/?=-]*)\)/g, '<a href="$2">$1</a>');
 
 export function hash(s) {
   let h = 2166136261;
@@ -14,6 +15,7 @@ export function hash(s) {
 
 const splitPipe = s => s.split('|').map(x => x.trim()).filter(Boolean);
 
+const START = /^(\?q |!|~ |#|\[|- |\|)/; // a line that begins a new block
 export function parseLessons(text) {
   const lines = text.replace(/\r/g, '').split('\n');
   const out = [];
@@ -43,13 +45,13 @@ export function parseLessons(text) {
     if ((m = l.match(/^\[widget:(\w+)\]/))) { push({ t: 'widget', name: m[1] }); i++; continue; }
     if ((m = l.match(/^\[order\]\s*(.*)/))) {
       const b = { t: 'order', title: m[1], items: [], why: '' }; i++;
-      while (i < lines.length && lines[i].trim() && !lines[i].startsWith(': ')) b.items.push(lines[i++].trim());
+      while (i < lines.length && lines[i].trim() && !lines[i].startsWith(': ') && !START.test(lines[i])) b.items.push(lines[i++].trim());
       if (lines[i]?.startsWith(': ')) b.why = lines[i++].slice(2);
       push(b); continue;
     }
     if ((m = l.match(/^\[sort\]\s*(.*)/))) {
       const b = { t: 'sort', title: m[1], cats: [], items: [], why: '' }; i++;
-      while (i < lines.length && lines[i].trim() && !lines[i].startsWith(': ')) {
+      while (i < lines.length && lines[i].trim() && !lines[i].startsWith(': ') && !START.test(lines[i])) {
         const k = lines[i].indexOf(': '); const cat = lines[i].slice(0, k).trim();
         const ci = b.cats.push(cat) - 1;
         splitPipe(lines[i].slice(k + 2)).forEach(x => b.items.push({ text: x, cat: ci })); i++;
@@ -141,4 +143,17 @@ export function parseCalls(text) {
     }
     return c;
   });
+}
+
+// Glossary: "## Category", then "Term [pronunciation] :: meaning"
+export function parseGlossary(text) {
+  let cat = ''; const out = [];
+  for (const l of text.split('\n')) {
+    if (l.startsWith('## ')) { cat = l.slice(3).trim(); continue; }
+    const k = l.indexOf(' :: '); if (k < 0) continue;
+    const m = l.slice(0, k).match(/^(.*?)(?: \[(.+)\])?$/); out.push({ id: 'g' + hash(m[1] + cat), term: m[1], say: m[2] || '', def: l.slice(k + 4).trim(), cat });
+  }
+  // an abbreviation also gets the meaning of the full term
+  const by = new Map(out.map(t => [t.term.toLowerCase(), t])); for (const t of out) if (t.cat === 'Abbreviations') { const f = by.get(t.def.split(/[.,]/)[0].toLowerCase()); if (f && f !== t) t.more = f.def; }
+  return out.sort((a, b) => a.term.toLowerCase().localeCompare(b.term.toLowerCase()));
 }

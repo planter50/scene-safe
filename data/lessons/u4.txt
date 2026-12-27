@@ -10,6 +10,7 @@ Give the medication
 Reassess the patient and document the time and effect
 : Cross-checking out loud with a partner catches most errors.
 **The rights:** right patient, right drug, right dose, right route, right time, right documentation. Many programs add right reason and right response.
+[widget:rights]
 ## Vocabulary
 [cards]
 Indication :: The reason to give it.
@@ -169,6 +170,7 @@ Notify the stroke center early
 Transport with the head positioned per protocol
 : Always check glucose, because **low blood sugar can look exactly like a stroke**. Give nothing by mouth and no aspirin.
 A left-brain stroke affects the **right** side of the body, and often speech.
+[widget:strokeclock]
 ## Seizures
 [cards]
 Generalized tonic-clonic :: The whole body stiffens, then jerks. The patient is unresponsive and may lose bladder control.
@@ -218,6 +220,7 @@ Hypoglycemia: Sweaty and combative | Took insulin but did not eat | Sudden onset
 Hyperglycemia: Fruity breath | Deep rapid breathing | Very thirsty for two days | Warm dry skin
 : If you cannot test glucose and the patient can swallow, giving sugar is safe. It helps low sugar and does little harm in high sugar.
 **DKA** mostly affects type 1. **HHNS** mostly affects older type 2 patients: extremely high glucose and dehydration without the fruity breath or Kussmaul breathing.
+[widget:sugar2]
 ## Treating low sugar
 [order] Treat an awake diabetic with a glucose of 48
 Confirm the patient can swallow and protect the airway
@@ -252,6 +255,7 @@ Think of anaphylaxis when **two or more body systems** are involved after a like
 Mild local reaction: Itchy hives on one arm, breathing normally | Swelling around a sting site only
 Anaphylaxis: Hives with wheezing | Lip and tongue swelling with a hoarse voice | Vomiting and BP 80/50 after eating shrimp
 : Voice change and stridor mean the airway is closing. Do not wait for the blood pressure to fall.
+[widget:anaphyl]
 ## Treatment
 [order] Treat a patient in anaphylaxis
 Remove the trigger if you can
@@ -294,6 +298,7 @@ Flank to groin: Kidney stone
 - **Esophageal varices:** swollen veins in liver disease. Massive bleeding. Airway and suction first.
 - **Abdominal aortic aneurysm (AAA):** older man, sudden back or flank pain, maybe a **pulsating mass**. Do not press on it. Transport quickly.
 - **Bowel obstruction:** cramping, swelling, vomiting, no stool.
+[widget:bellypain]
 ## Kidneys and dialysis
 Kidney failure lets fluid, waste and **potassium** build up. A missed dialysis session can cause fluid in the lungs, weakness and a dangerous heart rhythm.
 !! Never take a blood pressure on the arm with a dialysis fistula or shunt. If it bleeds, press directly and firmly.
@@ -331,6 +336,7 @@ A toxidrome is a pattern of signs that points to a class of drug.
 | **Hallucinogens** (LSD, PCP) | Seeing things | Wide | Fast pulse | Calm, safety |
 **SLUDGEM** for cholinergic: **S**alivation, **L**acrimation (tears), **U**rination, **D**efecation, **G**I cramps, **E**mesis, **M**iosis (small pupils) and muscle twitching.
 **Anticholinergic:** hot as a hare, blind as a bat, dry as a bone, red as a beet, mad as a hatter.
+[widget:toxid]
 ## Opioid overdose
 [order] Treat an opioid overdose with a pulse, breathing 4 a minute
 Make sure the scene is safe and check for needles

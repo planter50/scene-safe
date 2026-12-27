@@ -16,6 +16,7 @@ Pregnancy changes vitals: heart rate goes up, blood pressure drops slightly, and
 **Supine hypotensive syndrome:** the uterus presses on the vena cava. Lay patients over 20 weeks on their **left side**, or push the uterus to the left.
 ## Stay or go?
 Prepare to deliver on scene if there is **crowning**, contractions **under 2 minutes apart**, an **urge to push**, or she says the baby is coming.
+[widget:labor]
 ## Normal delivery
 [order] Assist with a normal birth
 Put gentle pressure on the head to prevent an explosive birth
@@ -75,6 +76,7 @@ Circulation to skin :: Pale, mottled or blue.
 | Abnormal appearance, abnormal breathing | Respiratory **failure** |
 | Abnormal appearance, abnormal skin | Shock |
 | Only appearance abnormal | Brain, sugar, or poisoning |
+[widget:pat]
 ## What is different
 - Large **tongue**, small airway, floppy epiglottis. A little swelling matters a lot.
 - Large **head**: heavy heat loss, more head injuries, pad **under the shoulders** when lying flat.

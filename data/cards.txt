@@ -112,3 +112,55 @@ hazmat | Where do you park at a hazmat scene? | Uphill and upwind.
 hazmat | NFPA 704 colors | Blue health, red fire, yellow reactivity, white special.
 hazmat | Which zone do EMTs work in? | Cold.
 hazmat | Nerve agent antidotes | Atropine and pralidoxime.
+lifting | Power lift | Back locked, feet shoulder width apart, palms up, lift with the legs.
+lifting | Stair chair is for | An alert patient who can sit up, with no spine injury.
+lifting | Emergency move | Used for danger now: fire, explosion, or CPR that you cannot do where the patient lies.
+docs | Objective or subjective? | Objective: what you see, hear or measure. Subjective: what the patient tells you.
+docs | How to fix an error on paper | One line through it, the correction, your initials and the date.
+docs | Pertinent negative | A sign that you looked for and did not find, such as "denies chest pain."
+docs | Falsification | Writing something that did not happen, or leaving out an error. You can lose your certification.
+patho | Cardiac output | Heart rate x stroke volume.
+patho | Three things that perfusion needs | A working pump, enough fluid, and vessels of the right size.
+patho | Aerobic and anaerobic | With oxygen: much energy. Without oxygen: little energy, and acid.
+patho | V/Q mismatch | Air without blood flow, or blood flow without air.
+vitals | Cuff too small | The reading is too high.
+vitals | Cuff too large | The reading is too low.
+vitals | Normal end-tidal carbon dioxide | 35 to 45 mmHg.
+vitals | What can fool a pulse oximeter? | Carbon monoxide, cold fingers, nail polish, movement and poor blood flow.
+vitals | Blood pressure 118/P | Taken by palpation. Only the systolic number is known.
+sounds | Wheezing | Narrow small airways: asthma, COPD, anaphylaxis.
+sounds | Crackles | Fluid in the alveoli: heart failure, pneumonia.
+sounds | Stridor | A narrow upper airway: croup, epiglottitis, foreign body, swelling.
+sounds | Rhonchi | Mucus in the large airways.
+sounds | Silent chest | Almost no air is moving. Ventilate.
+sounds | Which rhythms does an AED shock? | Ventricular fibrillation, and ventricular tachycardia with no pulse.
+sounds | Limb leads | White right arm, black left arm, red left leg, green right leg.
+infect | Airborne diseases | Tuberculosis, measles, chickenpox, COVID-19 during aerosol procedures. N95.
+infect | Droplet diseases | Influenza, bacterial meningitis, whooping cough, mumps. Surgical mask.
+infect | Contact diseases | MRSA, C. difficile, scabies. Gown and gloves.
+infect | After a needlestick | Wash with soap and water, report it, and get medical care right away.
+infect | Sepsis in one line | Infection plus fast breathing, confusion or low blood pressure.
+gyn | Belly pain in a woman of childbearing age | Think of ectopic pregnancy until it is ruled out.
+gyn | Pelvic inflammatory disease | Fever, lower belly pain, discharge, a bent-over walk.
+gyn | After a sexual assault | Treat injuries, protect privacy, ask her not to wash, paper bags for clothing.
+faceneck | Object in the eye | Stabilize it and cover both eyes.
+faceneck | Chemical in the eye | Flush at least 20 minutes, from the nose side outward.
+faceneck | Neck vein cut | Airtight dressing and pressure. Do not wrap the neck.
+faceneck | Lost tooth | Hold the crown, do not scrub, and transport it in milk.
+multi | Lethal triad | Cold, acid and poor clotting.
+multi | Platinum ten minutes | The longest time on scene with a critical trauma patient.
+multi | Primary, secondary, tertiary blast injury | Pressure wave, flying objects, being thrown.
+newborn | First minute | Warm, dry, position, stimulate, and ventilate if needed.
+newborn | When do you ventilate a newborn? | Not breathing, gasping, or a heart rate under 100.
+newborn | When do you compress? | Heart rate under 60 after 30 seconds of good ventilation. 3 to 1.
+newborn | Newborn suction order | Mouth, and then nose. Only if blocked.
+newborn | When to clamp the cord | At least 60 seconds after birth if the baby is well.
+special | Ventilator alarm, cause unknown | Disconnect it and use a BVM.
+special | Tracheostomy trouble | Suction for 10 seconds or less, ventilate, and change the tube if needed.
+special | LVAD | A heart pump. There may be no pulse. Listen for a hum and call the LVAD center.
+special | VP shunt trouble | Headache, vomiting, sleepiness: the pressure is rising.
+special | DNR | No resuscitation. Comfort care goes on.
+terror | Nerve agent signs | SLUDGEM and tiny pupils. Atropine and pralidoxime.
+terror | Hot, warm, cold | Hot: danger. Warm: trained teams, decontamination. Cold: EMT care.
+terror | Three protections from radiation | Time, distance, shielding.
+terror | Secondary device | A second bomb aimed at rescuers.

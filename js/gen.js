@@ -1,6 +1,7 @@
 // Question generators. Each one builds a fresh question from a seed, so the
 // numbers and patients change every time but any question can be rebuilt from its id.
 import { rng, newSeed } from './rng.js';
+import { EXTRA } from './gen2.js';
 
 const mc = (good, bad) => [{ text: good, ok: true }, ...bad.map(t => ({ text: t, ok: false }))];
 const fromSet = (good, all) => mc(good, all.filter(x => x !== good).slice(0, 3));
@@ -141,7 +142,7 @@ export const GENS = {
     const good = age === 'newborn' ? '3:1' : age === 'adult' || !two ? '30:2' : '15:2';
     return { stem: `${two ? 'Two rescuers are' : 'You are alone'} doing CPR on ${age === 'adult' || age === 'infant' ? 'an' : 'a'} ${age}${age === 'newborn' ? ' minutes after birth' : ''}. No advanced airway is in place. What is the ratio of compressions to breaths?`, opts: fromSet(good, ['30:2', '15:2', '3:1', '5:1']), why: 'Adults are always 30:2. Children and infants are 30:2 with one rescuer and 15:2 with two. Newborns are 3:1.' };
   } },
-  terms: { topic: 'comms', dom: 'sa', diff: 1, name: 'Decode medical terms', make(r) {
+  terms: { topic: 'terms', dom: 'sa', diff: 1, name: 'Decode medical terms', make(r) {
     const T = [['Tachycardia', 'fast heart rate'], ['Bradypnea', 'slow breathing'], ['Hematuria', 'blood in the urine'], ['Hypoglycemia', 'low blood sugar'], ['Hemiparesis', 'weakness on one side of the body'], ['Dysphagia', 'difficulty swallowing'], ['Hepatitis', 'inflammation of the liver'], ['Hypoxemia', 'low oxygen in the blood'], ['Hematemesis', 'vomiting blood'], ['Pneumothorax', 'air in the chest cavity'], ['Nephritis', 'inflammation of the kidney'], ['Apnea', 'absence of breathing'], ['Myalgia', 'muscle pain'], ['Cardiomegaly', 'enlarged heart'], ['Hyperthermia', 'high body temperature'], ['Paraplegia', 'paralysis of both legs'], ['Hemoptysis', 'coughing up blood'], ['Dysuria', 'painful urination'], ['Polyuria', 'frequent, heavy urination'], ['Tachypnea', 'fast breathing']];
     const [a, ...o] = r.shuffle(T);
     return r.chance(.5) ? { stem: `What does "${a[0].toLowerCase()}" mean?`, opts: mc(a[1][0].toUpperCase() + a[1].slice(1), o.slice(0, 3).map(x => x[1][0].toUpperCase() + x[1].slice(1))), why: `${a[0]} means ${a[1]}. Break it into its prefix, root and suffix.` } : { stem: `Which term means "${a[1]}"?`, opts: mc(a[0], o.slice(0, 3).map(x => x[0])), why: `${a[0]} means ${a[1]}.` };
@@ -182,11 +183,12 @@ export const GENS = {
     const [a, ...o] = r.shuffle(S);
     return { stem: `You arrive and find ${a[0]}. Which resource do you need first?`, opts: mc(a[1], o.slice(0, 3).map(x => x[1])), why: 'Stay at a safe distance until the right team has controlled the hazard.' };
   } },
+  ...EXTRA,
 };
 
 export function generate(name, seed = newSeed()) {
   const g = GENS[name]; if (!g) return null;
-  const q = g.make(rng(seed));
-  return { id: `gen:${name}:${seed}`, topic: g.topic, dom: g.dom, diff: g.diff, type: 'mc', gen: name, ...q };
+  const q = g.make(rng(seed), seed);
+  return { id: `gen:${name}:${seed}`, topic: g.topic, dom: g.dom, diff: g.diff, type: 'mc', gen: name, ...q, stem: q.stem.replace(/\b([Aa]) (?=(?:8|11|18|8\d)[- ])/g, '$1n ') };
 }
 export const fromId = id => { const [, n, s] = id.split(':'); return generate(n, +s); };

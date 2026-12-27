@@ -5,6 +5,7 @@ import { generate } from './gen.js';
 import { rng, newSeed, shuffle } from './rng.js';
 import { S, save, recordAnswer } from './store.js';
 import { buzz } from './native.js';
+import { MORE, RHYTHMS, LUNGS, PUPILS, lungPic, playLung, stopLung, strip, pupilPic } from './tools.js';
 
 // --- sound ---
 let ctx = null;
@@ -13,7 +14,8 @@ export function beep(f = 880, d = .06, v = .18, type = 'sine') { try { const a =
 export function thump(v = .9) { try { const a = audio(), o = a.createOscillator(), g = a.createGain(), t = a.currentTime; o.frequency.setValueAtTime(95, t); o.frequency.exponentialRampToValueAtTime(42, t + .11); g.gain.setValueAtTime(.001, t); g.gain.exponentialRampToValueAtTime(v, t + .012); g.gain.exponentialRampToValueAtTime(.001, t + .15); o.connect(g).connect(a.destination); o.start(); o.stop(t + .17); } catch { } }
 
 const panel = (title, ...kids) => h('section.widget', { 'aria-label': title }, h('h4', null, title), ...kids);
-const best = (k, v, better = (a, b) => a > b) => { if (S.drills[k] === undefined || better(v, S.drills[k])) { S.drills[k] = v; save(); return true; } return false; };
+export { buzz };
+export const best = (k, v, better = (a, b) => a > b) => { if (S.drills[k] === undefined || better(v, S.drills[k])) { S.drills[k] = v; save(); return true; } return false; };
 
 // --- body figure ---
 const bodyParts = back => [
@@ -150,6 +152,7 @@ const W = {
   },
   medcheck: () => stream(['nitro'], 'Give it or hold it?'),
   start: () => stream(['start'], 'Practice START tags'),
+  ...MORE,
 };
 export const widget = n => W[n] ? W[n]() : h('p', null, '');
 
@@ -165,7 +168,7 @@ export function stream(names, title, { full = false } = {}) {
   const next = focus => {
     const q = generate(names[Math.floor(Math.random() * names.length)]); const go = h('button.btn', { type: 'button', disabled: true, onclick: () => grade() }, 'Check');
     const a = answerBox(q, ok => go.disabled = !ok), fb = h('div.fb', { 'aria-live': 'polite' }); let done = false;
-    const grade = () => { if (done) return next(true); done = true; const ok = a.ok(); a.reveal(); n++; if (ok) { run++; right++; } else run = 0; const nb = best(key, run); recordAnswer(q, ok); buzz(ok ? 'good' : 'bad'); fb.className = 'fb ' + (ok ? 'good' : 'bad'); fill(fb, h('strong', null, ok ? 'Correct. ' : 'Not quite. '), q.why); go.textContent = 'Next patient'; go.disabled = false; upd(nb); };
+    const grade = () => { if (done) return next(true); done = true; const ok = a.ok(); a.reveal(); n++; if (ok) { run++; right++; } else run = 0; const nb = best(key, run); recordAnswer(q, ok); buzz(ok ? 'good' : 'bad'); fb.className = 'fb ' + (ok ? 'good' : 'bad'); fill(fb, h('strong', null, ok ? 'Correct. ' : 'Not quite. '), q.why); go.textContent = 'Next one'; go.disabled = false; upd(nb); };
     fill(body, h('p.stem', null, q.stem), a.el, fb, h('div.row', null, go)); if (focus) body.querySelector('button')?.focus({ preventScroll: true });
   };
   const upd = () => score.textContent = n ? `${right} of ${n} correct. Streak ${run}, best ${S.drills[key] || 0}.` : `Best streak: ${S.drills[key] || 0}`;

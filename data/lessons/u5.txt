@@ -112,6 +112,7 @@ Compartment syndrome :: Pressure builds inside a muscle. **Pain out of proportio
 | Superficial (first degree) | Red, dry, no blisters | Painful |
 | Partial thickness (second) | **Blisters**, moist, mottled | **Very painful** |
 | Full thickness (third) | White, leathery or charred, dry | Little or no pain in the center |
+[widget:burndepth]
 ## Burn size: the rule of nines
 Count only **partial and full thickness** burns. For small or scattered burns, the patient's **palm and fingers equal about 1%**.
 [widget:nines]
@@ -187,6 +188,7 @@ Recheck pulse, movement and sensation
 : Do not let go of the head until the patient is fully secured. Torso goes before head. Stop moving the head into line if it causes pain, spasm or resistance, and splint it as found.
 **Helmets:** leave a snug helmet on if the airway is clear. Remove it when you cannot manage the airway, it fits loosely, or the patient is in cardiac arrest. Take football helmets and shoulder pads off together, or leave both on.
 ~ CLS does not have you stop for the spine under fire. As an EMT you usually have time to do it properly. Penetrating trauma is where both agree: do not delay for spinal precautions.
+[widget:smr]
 ?q After a fall, a man's BP is 82/48, pulse 58, and his skin is warm and dry below the chest. He cannot move his legs. What is this?
 = Neurogenic shock
 * Hypovolemic shock
@@ -221,6 +223,7 @@ Watch for tension pneumothorax and burp the dressing if it develops
 : If breathing gets worse after sealing, lift a corner to let the air out.
 ~ You were taught needle chest decompression in CLS. **EMTs do not do it.** Your move is to burp the seal, support ventilation, call ALS and go. A question that offers "needle decompression" to an EMT is a trap.
 Splint rib fractures by having the patient hold a pillow. Do not wrap the chest tightly.
+[widget:chestinj]
 ## Abdominal trauma
 - Solid organs **bleed**: liver, spleen, kidneys. Hollow organs **leak**: stomach, bowel, bladder.
 - **Bruising in a seat belt pattern** suggests injury underneath.
@@ -265,6 +268,7 @@ Sling and swathe: Broken collarbone | Shoulder dislocation
 Pelvic binder: Unstable pelvis with low pressure
 Rigid splint: Broken forearm
 : Do **not** use a traction splint with injury to the hip, pelvis, knee, lower leg or ankle, or with a partial amputation.
+[widget:splintpick]
 ## Injuries to respect
 - **Hip fracture:** usually an older adult after a fall. The leg is **shortened and turned outward**. Pad and support with pillows or blankets.
 - **Posterior hip dislocation:** knee against the dashboard. The leg is shortened and turned **inward**.
@@ -308,6 +312,7 @@ Transport and handle gently
 | Treatment | Rest, cool place, fluids | Cool, lie flat, fluids if alert | **Cool at once**, transport |
 !! Altered mental state in the heat is heat stroke, even if the skin is wet. For exertional heat stroke, **cold water immersion** is the best treatment: cool first, transport second.
 ~ You have seen this one at training: the soldier who stops making sense on a ruck march. Ice sheets and immersion right away are the correct civilian answer too.
+[widget:heatcold]
 ## Water
 - **Drowning:** the problem is **lack of oxygen**, so start with **ventilations**. Suspect a spine injury only with diving or trauma. Do not do abdominal thrusts to remove water. Everyone goes to the hospital, because breathing can get worse later.
 - **Rescue order:** reach, throw, row, and only then go, if trained.

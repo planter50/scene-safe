@@ -58,6 +58,7 @@ Transportation officer :: Assigns patients to ambulances and hospitals, and trac
 Staging officer :: Manages arriving vehicles and crews.
 Extrication or rescue officer :: Runs removal of trapped patients.
 **First ambulance on scene:** size up, report, set up command and ask for resources, begin triage. Do not start treating the first patient you see.
+[widget:icsroles]
 ## Triage colors
 | Tag | Meaning | Examples |
 | **Red**, immediate | Life threat that can be fixed | Airway trouble, shock, severe bleeding |
@@ -112,6 +113,7 @@ White: Special hazards, such as reacts with water
 | **Cold** | Treatment and staging | **EMTs work here** |
 Take patients only **after decontamination**. Removing clothing takes off most of the contamination, often quoted at 80 to 90%.
 **PPE levels:** A is fully sealed with its own air supply, B is the same breathing protection with less skin protection, C uses a filter mask, D is a work uniform.
+[widget:placards]
 ## Vehicle extrication
 [order] Work a crash with a trapped patient
 Size up the scene and put on protective gear

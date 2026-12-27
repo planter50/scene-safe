@@ -1,0 +1,819 @@
+@lifting
+
+op1 Which muscles should do the work when you lift a stretcher?
+= The legs
+- The lower back
+- The shoulders
+- The forearms
+: Keep the back locked and let the strong leg muscles lift.
+
+op2 You carry a patient down a staircase on a stretcher. Which end goes first?
+= The feet
+- The head
+- Either end, if you go slowly
+- The heavier end
+: Feet first going down, so that the head stays higher.
+
+sc3 A car is on fire. The driver is inside, breathing, with neck pain. What do you do?
+= Drag him out at once along the long axis of his body
+- Apply a vest device before you move him
+- Wait for the fire department to put the fire out
+- Put on a collar and slide him onto a long board
+: Fire is an immediate danger, so this is an emergency move. The spine comes second.
+
+op2 An alert patient with weak legs must come down from the fourth floor. There is no elevator. Which device is best?
+= A stair chair
+- A long backboard
+- A vest device
+- A traction splint
+: The patient can sit up and has no spine injury.
+
+tx2 Which device lets you pick up a patient with a broken hip with the least rolling?
+= Scoop stretcher
+- Stair chair
+- Basket stretcher
+- Vest device
+: It splits and closes under the patient from both sides.
+
+op1 How many people should hold a loaded wheeled stretcher while it rolls?
+= At least two
+- One is enough on a flat floor
+- Four, in every case
+- None, if the straps are tight
+: One at each end prevents a tip-over.
+
+op2 A patient weighs more than your crew can lift safely. What do you do?
+= Call for more help before you lift
+- Lift quickly, so that it is soon over
+- Ask the patient to walk to the ambulance
+- Remove the side rails and drag the stretcher
+: Know your limits and call early.
+
+sc2 Put the steps of a power lift in order.
++ Agree on a leader and the count
++ Set your feet shoulder width apart
++ Lock your back
++ Grip with the palms up
++ Lift with your legs on the count
+: Plan first, then body position, then lift.
+
+op2 Match each move with the situation.
+[Emergency move] Smoke is filling the room | Cannot reach a patient who needs CPR
+[Urgent move] Driver in shock after a crash
+[Non-urgent move] Stable patient with ankle pain
+: Danger decides the first, a life threat the second.
+
+@docs
+
+op1 Which statement in a report is objective?
+= BP 96/60 at 14:20
+- The patient seems to be faking
+- The patient is probably drunk
+- The pain is likely not serious
+: It was measured. The others are opinions.
+
+op1 "Patient denies chest pain" is an example of what?
+= A pertinent negative
+- A subjective opinion
+- A chief complaint
+- An incident report
+: Something important that is not there helps rule things out.
+
+op2 You find an error in your paper report before you hand it in. What do you do?
+= One line through it, the correction beside it, and your initials
+- Scratch it out until nobody can read it
+- Paint over it completely, and write the right number on top
+- Tear up the page and start again without telling anyone
+: The original must stay readable.
+
+op3 You realize that you never took a second blood pressure on a 20-minute transport. What do you write?
+= That a second blood pressure was not taken, and why
+- A value that is close to the first one, since little has changed
+- Nothing, so that nobody notices
+- "Vitals stable" with no numbers
+: Making up vital signs is falsification. An honest gap is defensible.
+
+op2 How do you write down what a patient tells you about the pain?
+= In the patient's own words, in quotation marks
+- In medical terms only
+- As your own conclusion
+- Only if you believe it, and in as few words as you can
+: Direct quotes are accurate and fair.
+
+op3 A patient refuses transport after a crash. Which item is most important in your report?
+= That the patient understood the risks, and how you know
+- The color and model of the car
+- Your opinion of the patient's driving
+- The names of all the people who stopped to help
+: Capacity and informed refusal protect the patient and you.
+
+op2 What comes first in a verbal handoff at the hospital?
+= Who the patient is and the main problem
+- The patient's address and insurance
+- The history of past surgeries
+- What the traffic was like
+: Lead with the headline, then the critical finding.
+
+op2 Which TWO belong in every patient care report?
+= Times of the call
+= Vital signs
+- Your opinion of the family
+- Photos for your own phone
+- The weather last week
+: Times and vitals are part of the minimum data set.
+
+sc2 You see signs of abuse in a child's home. Where do your exact observations belong?
+= In the care report, written as facts
+- On social media, to warn others
+- Only in your memory, until someone asks
+- In a note left for the parents
+: Record what you saw and heard, and make the report that your state requires.
+
+@terms
+
+op1 What does the prefix "brady-" mean?
+= Slow
+- Fast
+- Without
+- Difficult
+: Bradycardia is a slow heart rate. Tachy- means fast.
+
+sa1 A wound on the thigh is closer to the knee than to the hip. How do you describe its location?
+= Distal thigh
+- Proximal thigh
+- Medial thigh
+- Superior thigh
+: Distal means farther from the trunk.
+
+sa1 Which term means difficult or labored breathing?
+= Dyspnea
+- Apnea
+- Tachypnea
+- Eupnea
+: Dys- means difficult. Apnea is no breathing and tachypnea is fast breathing.
+
+sa2 An alert patient with trouble breathing is sitting upright on the stretcher at about 50 degrees. Which position is this?
+= Fowler
+- Supine
+- Prone
+- Trendelenburg
+: Fowler is sitting up. Supine is flat on the back and prone is face down.
+
+op1 What does "NPO" mean in a care report?
+= Nothing by mouth
+- Normal pulse oximetry
+- No previous operations
+- Not physically oriented
+: NPO comes from the Latin nil per os.
+
+sa2 What does hematuria mean?
+= Blood in the urine
+- Blood in the stool
+- Vomiting blood
+- Bruising under the skin
+: -uria refers to urine. Vomiting blood is hematemesis.
+
+sa1 What does the suffix "-itis" mean?
+= Inflammation
+- Removal
+- Pain
+- Enlargement
+: Appendicitis is an inflamed appendix.
+
+sa2 A patient's chart lists "cholecystectomy." What happened?
+= The gallbladder was removed
+- The gallbladder is inflamed
+- The bladder was looked at with a scope
+- An opening was made in the bowel
+: Cholecyst is the gallbladder, and -ectomy means cut out.
+
+sa2 What does "orthopnea" tell you?
+= The patient breathes badly when lying flat
+- The patient breathes too slowly
+- The patient stops breathing at night
+- The patient breathes through the mouth
+: It is typical of heart failure. Ask how many pillows the patient uses.
+
+sa2 Which term means difficulty with speech?
+= Dysphasia
+- Dysphagia
+- Dyspnea
+- Dysuria
+: Dysphagia, with a g, is trouble swallowing.
+
+pa1 A patient has tachypnea. What do you see?
+= Fast breathing
+- A fast heart rate
+- Slow breathing
+- No breathing
+: Tachy- is fast, and -pnea is breathing.
+
+sa1 What does "bilateral" mean?
+= On both sides
+- On one side
+- In the middle
+- Below the waist
+: Crackles on both sides are bilateral.
+
+sa2 The knee is ____ to the ankle.
+= Proximal
+- Distal
+- Lateral
+- Inferior
+: It is closer to the trunk.
+
+sa3 A report says, "Pt. has anuria and is hypotensive." What does this suggest?
+= The kidneys are getting too little blood
+- The patient has a bladder infection
+- The patient drank too much water
+- The patient has high blood sugar
+: No urine and low blood pressure point to shock.
+
+sa2 Match each word part with its meaning.
+[Slow] brady-
+[Fast] tachy-
+[Blood] hemat-
+[Liver] hepat-
+: Four parts that you will see every week.
+
+@patho
+
+pa2 What do cells make when they run without oxygen?
+= Acid
+- Extra energy
+- Oxygen
+- Water only
+: Anaerobic metabolism makes little energy and a lot of lactic acid.
+
+pa2 Cardiac output is the heart rate multiplied by what?
+= The stroke volume
+- The blood pressure
+- The breathing rate
+- The pulse pressure
+: The amount pushed out with each beat, times the beats per minute.
+
+pa3 A patient breathes 36 times a minute with very small breaths. Why is oxygen by mask not enough?
+= Too little air reaches the alveoli
+- The oxygen is too dry
+- The mask cools the lungs
+- Fast breathing destroys oxygen
+: Small breaths mostly fill the dead space. Ventilate with a BVM.
+
+pa2 In early shock the skin is pale and cool. Why?
+= Vessels in the skin close, to save blood for the vital organs
+- The heart has already stopped sending blood out to the body
+- The blood has lost all of its oxygen
+- The sweat has washed out the color
+: The body sends blood to the heart, brain and lungs.
+
+pa3 Which patient has a perfusion problem and not a ventilation problem?
+= A man with a clot in the lung and clear breath sounds
+- A child who wheezes loudly in a severe asthma attack
+- A woman who chokes on a piece of meat
+- A man with pneumonia in both lungs
+: Air gets in, but blood cannot flow past it.
+
+pa2 Which sign of blood loss usually comes last?
+= Low blood pressure
+- Fast pulse
+- Pale skin
+- Anxiety
+: The body holds the pressure up until it cannot any longer.
+
+sa3 An 82-year-old on a beta blocker has a bleeding ulcer. Why may the pulse be normal?
+= The drug keeps the heart from speeding up
+- Older people do not go into shock
+- Ulcers bleed only into the skin
+- The pulse slows down in all bleeding
+: Do not be fooled by a pulse of 74. Look at skin, mind and pressure.
+
+pa1 How long can the brain go without oxygen before damage begins?
+= 4 to 6 minutes
+- 15 to 20 minutes
+- 30 to 40 minutes
+- About 1 hour
+: This is why the airway and CPR cannot wait.
+
+@vitals
+
+sa1 How often do you repeat vital signs in an unstable patient?
+= Every 5 minutes
+- Every 15 minutes
+- Every 30 minutes
+- Once, on arrival
+: Stable patients are every 15.
+
+sa2 The cuff is too small for the patient's arm. What happens to the reading?
+= It is falsely high
+- It is falsely low
+- It is not affected
+- Only the bottom number changes
+: A cuff that is too large reads too low.
+
+pa3 A man from a house fire has a headache and nausea. SpO2 reads 100%. What do you do?
+= Give high-flow oxygen anyway
+- Give no oxygen, as the number is perfect
+- Give 2 liters by cannula
+- Wait until the number falls below 94%
+: The sensor cannot tell carbon monoxide from oxygen.
+
+sa2 You take a blood pressure by palpation. What do you get?
+= Only the systolic pressure
+- Only the diastolic pressure
+- Both numbers
+- The pulse pressure
+: You feel when the pulse returns. Write it as 110/P.
+
+pa2 Which finding can cause a false SpO2 reading?
+= Cold fingers
+- A fever
+- A recent meal
+- Contact lenses
+: Little blood flows in cold fingers. Nail polish and movement also interfere.
+
+pa3 During CPR the carbon dioxide reading jumps from 12 to 42. What does this suggest?
+= The heart is pumping again
+- The oxygen has run out
+- You are ventilating too slowly
+- The patient has a blocked airway
+: Blood is carrying carbon dioxide to the lungs again. Check for a pulse.
+
+pa2 A patient has pinpoint pupils and breathes 6 times a minute. What do you suspect?
+= Opioid overdose
+- Cocaine use
+- A concussion
+- Heat stroke
+: Ventilate first, and then give naloxone.
+
+sa3 After a head injury one pupil is much larger than the other. What does this mean?
+= Pressure may be rising in the skull
+- The patient needs reading glasses
+- The patient is in pain
+- The patient used eye drops for allergies
+: In a patient who is not fully alert, this is an emergency.
+
+sa2 On which arm do you avoid taking a blood pressure?
+= The arm with a dialysis fistula
+- The arm with a wristwatch
+- The left arm, always
+- The arm that the patient writes with
+: Pressure can damage or clot the fistula.
+
+@sounds
+
+pa2 You hear a high-pitched sound at the neck when a child breathes in. What is it?
+= Stridor
+- Wheezing
+- Crackles
+- Rhonchi
+: Stridor is an upper airway sound.
+
+pa3 A man with severe asthma was wheezing loudly. Now he is drowsy, and you hear almost nothing. What do you do?
+= Ventilate him with a BVM and call for ALS
+- Relax, because the attack has passed
+- Ask him to use his inhaler again in 10 minutes
+- Lay him flat and let him sleep
+: A silent chest means that hardly any air is moving.
+
+sa2 Crackles in both lungs of a patient who cannot lie flat suggest what?
+= Heart failure
+- Asthma
+- A collapsed lung
+- Choking
+: Fluid has backed up into the alveoli.
+
+sa2 Where do you listen to compare breath sounds?
+= The same level on the left and right side
+- Only over the heart
+- Only at the back of the neck
+- Over the clothes, to respect privacy
+: Side to side, on bare skin.
+
+pa2 Which rhythm does an AED shock?
+= Ventricular fibrillation
+- Asystole
+- Sinus bradycardia
+- Pulseless electrical activity
+: A shock can stop the chaos. It cannot start a flat line.
+
+pa3 The monitor shows a neat, regular rhythm, but the patient has no pulse. What do you do?
+= Start CPR
+- Check the blood pressure
+- Wait, because the heart is working
+- Move the leads to other places
+: This is PEA. Treat the patient and not the screen.
+
+sa1 Which part of the heart is its normal pacemaker?
+= The SA node
+- The AV node
+- The left ventricle
+- The aorta
+: It sits in the right atrium and fires 60 to 100 times a minute.
+
+op2 You place limb leads. Where does the white one go?
+= On the right arm
+- On the left arm
+- On the right leg
+- On the left leg
+: White on right, black on the left arm, red on the left leg, green on the right leg.
+
+@infect
+
+sc2 A patient has had a cough for five weeks, night sweats and bloody sputum. What do you put on before you go near him?
+= A fit-tested N95
+- A surgical mask only
+- Two pairs of gloves only
+- A face shield only
+: Think of tuberculosis, which is airborne.
+
+sc2 A college student has a fever, a severe headache and a stiff neck. What protects you?
+= A mask, for you and for the patient
+- A hazmat suit
+- Gloves only
+- Nothing, since it does not spread
+: Bacterial meningitis spreads by droplets.
+
+sc1 After caring for a patient with *C. difficile*, how do you clean your hands?
+= Soap and water
+- Alcohol gel
+- A dry towel
+- New gloves over the old ones
+: Alcohol does not kill the spores.
+
+op2 You stick yourself with a used needle. After you put it in the sharps container, what is next?
+= Wash the wound with soap and water
+- Finish your report, and then look at the wound
+- Suck on the wound
+- Wait to see if you get sick
+: Then report it and get medical care right away.
+
+pa3 A nursing home patient is confused. Pulse 118, breathing 28, BP 88/50, temperature 102.6 F, with a foul-smelling wound. What do you do?
+= Oxygen, ALS, fast transport and a "possible sepsis" call to the hospital
+- Clean the wound well before you leave
+- Give aspirin for the fever, let him rest, and come back in about one hour
+- Ask the staff to call the family doctor
+: Infection plus poor perfusion is septic shock.
+
+sc1 Which bloodborne disease has a vaccine that EMTs should get?
+= Hepatitis B
+- Hepatitis C
+- HIV
+- Malaria
+: Get the full series before you work with patients.
+
+op2 How do you lower the risk of infection in the back of the ambulance?
+= Open the vents and run the exhaust fan
+- Close all of the windows and vents
+- Turn off the heat
+- Spray perfume
+: Moving air carries germs out.
+
+sa2 Which sign fits sepsis and is often missed in the very old?
+= A low body temperature
+- A strong appetite
+- A slow, deep sleep at night
+- Dry hair
+: Sepsis can cause a high or a low temperature.
+
+@gyn
+
+pa3 A 26-year-old has sudden pain in the lower right belly and feels faint. Her last period was 7 weeks ago. Pulse 126, BP 88/60. What do you suspect?
+= Ruptured ectopic pregnancy
+- Bladder infection
+- Normal period pain
+- Food poisoning
+: Missed period, one-sided pain and shock.
+
+tx2 How do you manage heavy vaginal bleeding?
+= Pads on the outside, oxygen as needed, treat for shock, transport
+- Pack the vagina with gauze
+- A tourniquet on each thigh
+- Ask her to walk around the room, because standing slows the bleeding
+: Never place anything inside. Count the pads.
+
+op3 You care for a woman who was sexually assaulted. She has no serious injury. What do you ask her not to do?
+= Shower or change her clothes
+- Speak with the police
+- Drink water after the exam
+- Call her sister
+: Washing destroys evidence. Explain why, and let her decide.
+
+op2 In what do you put the clothing of an assault patient?
+= Paper bags, one for each piece
+- One large plastic bag
+- The ambulance's trash
+- A sealed bag that is filled with ice
+: Plastic traps moisture and destroys evidence.
+
+sa2 Which question matters most in a woman of childbearing age with belly pain?
+= When was your last period?
+- What is your blood type?
+- Do you wear glasses?
+- How tall are you?
+: Consider pregnancy until it is ruled out.
+
+sa2 Fever, lower belly pain for a week and vaginal discharge suggest what?
+= Pelvic inflammatory disease
+- Ectopic pregnancy
+- Appendicitis
+- Kidney stones
+: An infection of the uterus and tubes.
+
+pa2 A pregnant patient at 9 weeks has cramps and is passing clots. What do you do with any tissue that passes?
+= Take it to the hospital
+- Flush it away
+- Leave it at the house
+- Put it in the trash and say nothing
+: The hospital needs to see it. Be gentle in what you say.
+
+@faceneck
+
+pa2 A patient has a badly broken face with a lot of blood in the mouth. What is your first concern?
+= The airway
+- The broken nose
+- The loss of teeth
+- The scars
+: Suction, and position the patient so that blood drains out.
+
+tx1 For how long do you flush an eye after a chemical splash?
+= At least 20 minutes
+- 1 minute
+- 5 minutes
+- Until it stops hurting
+: Flush from the nose side outward, and keep going on the way.
+
+tx2 A nail is stuck in a man's right eye. What do you do?
+= Stabilize it, cover both eyes and transport
+- Pull it out and press on the eye
+- Flush the eye for 20 minutes
+- Cover the right eye with a tight bandage
+: The eyes move together, so cover both. Never press on the eyeball.
+
+tx3 A woman has a deep cut in the side of her neck, with dark blood flowing. Which dressing do you use?
+= An occlusive dressing, taped down
+- A dry gauze pad, held loosely
+- A pressure bandage around the neck
+- A tourniquet
+: A neck vein can suck in air. Never wrap the neck.
+
+pa3 After a blow to the throat a man is hoarse, and the skin of his neck crackles. What do you suspect?
+= A broken larynx or windpipe
+- A sore throat
+- A nosebleed
+- An allergic reaction
+: Air has leaked under the skin. The airway may close.
+
+tx2 A child's permanent tooth was knocked out. How do you transport it?
+= In milk or a tooth saver
+- Wrapped in dry gauze
+- In hot water
+- In alcohol
+: Hold it by the crown and do not scrub the root.
+
+pa2 Clear fluid drips from the ear after a fall. What do you do?
+= Cover it loosely and do not stop the flow
+- Pack the ear tightly with gauze until it stops
+- Flush the ear with water
+- Insert a nasal airway
+: It may be spinal fluid from a skull base fracture.
+
+pa3 A patient's upper teeth and the middle of the face move when you check them. Which airway tool do you avoid?
+= The nasal airway
+- Suction
+- The jaw thrust
+- The BVM
+: In a midface fracture it could enter the skull.
+
+@multi
+
+tx2 What is the longest that you should stay on scene with a critical trauma patient who is not trapped?
+= 10 minutes
+- 20 minutes
+- 30 minutes
+- 1 hour
+: Definitive care is in the operating room.
+
+tx3 A crash patient has a rigid belly, a pulse of 132 and a broken forearm. When do you splint the forearm?
+= On the way to the trauma center
+- Before you do anything else
+- Before you load the patient
+- Only at the hospital, and never earlier
+: The belly can kill him, and the arm cannot.
+
+pa2 Why do you keep a bleeding trauma patient warm?
+= Cold blood does not clot well
+- Warm skin hides the bruises
+- Heat raises the oxygen level
+- Cold makes the bones break
+: Cold, acid and poor clotting feed each other.
+
+tx3 A woman who is 32 weeks pregnant was in a crash. She is on a long board and feels faint. What do you do?
+= Tilt the board to her left
+- Raise her legs
+- Sit her straight up
+- Tilt the board to her right
+: The uterus presses on the large vein. Tilt the board 15 to 30 degrees.
+
+pa3 A burned man from an explosion has a pulse of 136 and a BP of 80/50 after 15 minutes. What is the likely cause of the shock?
+= Bleeding from another injury
+- Fluid loss from the burn
+- Smoke in the eyes
+- Pain from the burn
+: Burn shock takes hours. Look for hidden bleeding.
+
+sc2 A driver's knees hit the dashboard. Which injury do you look for?
+= A hip pushed out of place backward
+- A broken collarbone
+- A ruptured eardrum
+- A sprain of the wrist and the thumb
+: The force runs up the thigh bone into the hip. Check the kneecap and femur as well.
+
+pa2 Put these in order for a trauma patient.
++ Stop massive bleeding
++ Open the airway
++ Assist the breathing
++ Check circulation and skin
++ Keep the patient warm and go
+: XABC, and then warmth and speed.
+
+sc2 A man fell 20 feet and landed on his feet. Besides the heels, what do you suspect?
+= A fracture of the lower spine
+- A broken jaw
+- A bruise around one of the eyes
+- A dislocated finger
+: The force travels up the legs to the spine.
+
+@newborn
+
+pa2 A newborn is crying, with good tone and full term. What do you do?
+= Dry the baby and place it skin to skin with the mother
+- Start ventilation with a BVM
+- Suction the nose and mouth deeply
+- Hold the baby upside down
+: Most newborns need only warmth.
+
+pa3 A newborn has a heart rate of 50 after 30 seconds of good ventilation. What is next?
+= Compressions and breaths, 3 to 1
+- Wait one more minute
+- Blow oxygen across the face
+- Slap the soles harder
+: Under 60 after effective ventilation means compressions.
+
+pa2 You must suction a newborn. Which comes first?
+= The mouth
+- The nose
+- Both at the same time
+- The ears
+: A baby who gasps when the nose is suctioned could breathe in what is in the mouth.
+
+pa3 You ventilate a newborn, but the chest does not rise. What do you do first?
+= Reseat the mask and reposition the head
+- Start compressions
+- Squeeze the bag as hard as you can
+- Stop, because the baby is breathing alone
+: A poor seal and a poor head position are the most common causes.
+
+tx1 For a newborn who is doing well, how long do you wait before you clamp the cord?
+= At least 60 seconds
+- 5 seconds
+- 10 minutes
+- Until you reach the hospital
+: The baby gets extra blood from the placenta.
+
+pa2 A baby is pink, but the hands and feet are blue. What does this mean?
+= It is normal in the first hours
+- The baby needs compressions
+- The baby has a heart defect
+- The baby is too warm
+: Acrocyanosis. A blue chest or tongue is not normal.
+
+sa2 Where is the easiest place to feel a newborn's pulse?
+= At the base of the umbilical cord
+- At the wrist
+- Behind the knee
+- At the ankle
+: Count for 6 seconds and multiply by 10.
+
+pa2 Put the first steps for a limp newborn in order.
++ Warm and dry
++ Position the head
++ Clear the airway if it is blocked
++ Stimulate
++ Ventilate if still not breathing
+: All of this within the first minute.
+
+@special
+
+pa3 A child on a home ventilator turns blue, and the machine's alarm is sounding. You cannot find the reason. What do you do?
+= Disconnect the ventilator and use a BVM
+- Turn off the alarm and watch
+- Restart the machine and wait 5 minutes
+- Remove the tracheostomy tube
+: When in doubt, ventilate by hand.
+
+pa2 A patient with a tracheostomy tube has noisy breathing and mucus in the tube. What do you do first?
+= Suction the tube
+- Remove the tube
+- Place an oral airway
+- Give oxygen by cannula in the nose
+: Mucus is the most common cause of trouble.
+
+sa3 A patient with an LVAD is awake and pink, but you cannot feel a pulse. What do you do?
+= Listen for the hum, and talk with the caregiver and the LVAD center
+- Start CPR at once
+- Attach the AED and press shock
+- Take off the battery and put in a new one yourself
+: The pump gives a steady flow. A missing pulse may be normal.
+
+sa2 A child with a shunt from the brain has a headache, vomits and is very sleepy. What do you suspect?
+= The shunt is blocked
+- A stomach virus
+- A blocked feeding tube
+- Low blood sugar only
+: Pressure is rising in the skull.
+
+pa2 How do you approach a teenager with autism who covers his ears?
+= Lower the noise, speak calmly and let the caregiver help
+- Hold him down and work quickly
+- Speak louder, so that he can hear you
+- Have several people talk to him
+: Too much noise and touch make it worse.
+
+tx2 Which patient is most likely to have a latex allergy?
+= A person with spina bifida
+- A person with a broken wrist
+- A person with high blood pressure
+- A person with asthma who smokes
+: Many operations and catheters early in life. Use latex-free gear.
+
+sa1 What is the best first question for the caregiver of a patient with a severe disability?
+= What is different from normal today?
+- What is wrong with him?
+- Why did you call us?
+- Does he always look like this in public?
+: You need the baseline to see the change.
+
+op3 A hospice patient is short of breath, and the wife shows you a valid DNR order. What do you do?
+= Give comfort care, such as oxygen and a better position
+- Refuse to treat him
+- Start CPR before he gets worse
+- Tear up the order, because she called 911
+: A DNR limits resuscitation. It does not mean "do not treat."
+
+@terror
+
+sc3 You are the first at a mall where twelve people are coughing and have burning eyes. What do you do?
+= Stop at a distance, upwind and uphill, and call for hazmat
+- Go in with gloves and a surgical mask
+- Bring them all into your ambulance
+- Look for the source of the smell
+: Many people with the same signs and no clear cause means a hazard.
+
+sc2 Why do you look for a second device after a bombing?
+= It may be aimed at rescuers
+- It proves who did it
+- It is needed for the report
+- It keeps the crowd calm
+: Keep watching, and do not park everything in one place.
+
+tx2 A farmer sprayed insecticide. He is drooling, his pupils are tiny and he is twitching. Which treatment fits?
+= Atropine and pralidoxime
+- Naloxone
+- Epinephrine
+- Activated charcoal
+: Organophosphates act like nerve agents. Decontaminate first.
+
+sc1 Which zone does an ordinary EMT crew work in at an active shooter scene?
+= The cold zone
+- The hot zone
+- The warm zone, alone
+- Any zone with injured people
+: Trained teams enter the warm zone with police.
+
+sc2 What removes most of a contaminant from a person?
+= Taking off the clothes
+- Wiping the face
+- A dose of oxygen
+- A cold drink
+: Then rinse with a lot of water.
+
+tx2 What are the three ways to protect yourself from radiation?
+= Time, distance and shielding
+- Gloves, gown and goggles
+- Water, soap and heat
+- Speed, noise and light
+: Less time near it, more distance from it, and something heavy between.
+
+pa3 Which blast injury comes from flying glass and metal?
+= Secondary
+- Primary
+- Tertiary
+- Quaternary
+: Primary is the pressure wave. Tertiary is being thrown.
+
+sc2 Match each agent with its first signs.
+[Nerve] Drooling and tiny pupils
+[Blister] Burns that appear hours later
+[Choking] Cough and tight chest
+[Cyanide] Gasping and sudden collapse
+: The signs tell you which antidote to ask for.
