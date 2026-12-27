@@ -185,3 +185,5 @@ details.review, details.skill, details.drug { background: var(--paper); border-r
 .cap { display: block; width: 100%; max-width: 640px; } .cap path, .cw { fill: none; stroke: var(--btn); stroke-width: 3.5; stroke-linejoin: round; } .grid2, .cap .grid2 { fill: none; stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 5 5; }
 .trid path, .trid polygon { fill: none; stroke: var(--soft); stroke-width: 5; } .trid circle { fill: var(--red); stroke: var(--paper); stroke-width: 3; cursor: pointer; } .trid text { font: 800 15px var(--head); fill: #fff; pointer-events: none; }
 .widget .row + .spot-info { margin-top: 1rem; }
+@media (min-width: 761px) and (max-width: 1160px) { .topin { gap: .8rem; padding-inline: 1rem; } .nav { gap: 0; } .nav a { padding: .5rem .48rem; font-size: .95rem; } }
+@media (min-width: 761px) and (max-width: 960px) { .topin { flex-wrap: wrap; row-gap: .2rem; } .nav { margin-left: -.48rem; flex-wrap: wrap; } }
