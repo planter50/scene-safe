@@ -62,11 +62,11 @@ function lineHunt(title, sets, hint) {
 }
 // --- rhythm strips: 6 seconds, one small box is 0.04 s ---
 const wave = (t, c, a, w) => a * Math.exp(-((t - c) ** 2) / (2 * w * w));
-const beat = (t, r, o = {}) => { const w = o.wide ? 3.6 : 1, d = t - r; if (d < -.4 || d > .6) return 0; return (o.noP ? 0 : wave(d, -(o.pr || .16), .16, .024)) + wave(d, -.028 * w, -.09, .008 * w) + wave(d, 0, o.tall || 1, .011 * w) + wave(d, .03 * w, o.wide ? -.5 : -.24, .011 * w) + wave(d, o.wide ? .3 : .26, o.t ?? (o.wide ? -.32 : .27), o.tw || .042) + (o.st ? wave(d, .12, o.st, .055) : 0); };
+const beat = (t, r, o = {}) => { const w = o.wide ? 3.6 : 1, d = t - r; if (d < -.4 || d > .6) return 0; return (o.noP ? 0 : wave(d, -(o.pr || .16), .16, .024)) + wave(d, -.028 * w, -.09, .008 * w) + wave(d, 0, o.tall || 1, .011 * w) + wave(d, .03 * w, o.wide ? -.5 : -.24, .011 * w) + wave(d, o.wide ? .3 : o.tc || .26, o.t ?? (o.wide ? -.32 : .27), o.tw || .042) + (o.st ? wave(d, .12, o.st, .055) : 0); };
 function ecg(kind, seed = 5) {
   const r = rng(seed), N = 900, f = [], P = [], end = 6.4; let t0 = .3 + r() * .25;
   const add = (t, o) => f.push(x => beat(x, t, o)), every = (dt, o) => { for (let t = t0; t < end; t += dt) add(t, o); };
-  if (kind === 'sinus') every(.82); if (kind === 'brady') every(1.36); if (kind === 'tachy') every(.47, { t: .2 }); if (kind === 'svt') every(.33, { noP: 1, t: .15, tw: .03 });
+  if (kind === 'sinus') every(.82); if (kind === 'brady') every(1.36); if (kind === 'tachy') every(.5, { t: .2, tc: .18, tw: .028, pr: .13 }); if (kind === 'svt') every(.33, { noP: 1, t: .15, tw: .03 });
   if (kind === 'af') { for (let t = t0; t < end; t += .42 + r() * .72) add(t, { noP: 1 }); const a = r() * 6; f.push(x => .035 * Math.sin(x * 41 + a) + .03 * Math.sin(x * 57 + 2 * a) + .02 * Math.sin(x * 33)); }
   if (kind === 'vt') f.push(x => { const p = 2 * Math.PI * x / .36; return .78 * Math.sin(p) + .2 * Math.sin(2 * p + .7); }); if (kind === 'vf') { const a = r() * 5; f.push(x => (.42 + .2 * Math.sin(x * 1.7 + a)) * (Math.sin(x * 27 + 2.4 * Math.sin(x * 2.1)) * .7 + .5 * Math.sin(x * 39 + a))); }
   if (kind === 'stemi') every(.78, { st: .42, t: .42, tw: .06 }); if (kind === 'pea') every(1.05, { tall: .7 }); if (kind === 'asystole') f.push(x => .012 * Math.sin(x * 3) + .008 * Math.sin(x * 11));
